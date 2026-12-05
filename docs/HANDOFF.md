@@ -50,7 +50,7 @@ Nota para retomar el trabajo en una conversación nueva. Leer junto con
 2. Build: `node tools/build-site.mjs` → `web/site/` (termina con el chequeo de
    privacidad FORBIDDEN; no publicar si falla).
 3. Si el build da EPERM al borrar: pedir permiso de borrado para la carpeta
-   "The GalleriaApartment" (hay que volver a pedirlo en cada sesión).
+   "Marketing" (device_request_delete_permission; hay que volver a pedirlo en cada sesión).
 4. Vista previa: empaquetar `web/site` → staging al contenedor → servidor local
    + Playwright para capturas → artifact de prueba (publish_files, modo patch).
 5. Publicar (solo con aprobación): dry run → rsync real → verificar URLs 200
@@ -158,3 +158,61 @@ Pendientes de News:
   segunda vez para confirmar que el flujo es cómodo para Javier.
 - Cómo añadir una noticia nueva: mismo patrón que Library (ver `docs/ARCHITECTURE.md` §11);
   falta documentar una sección equivalente para News (§12).
+
+## Reorganización: la web sale de "The GalleriaApartment" (05-12-2026)
+Hecho: todo el código y los datos de la web (home, Library, News y el tour de
+The Galleria) se copiaron de `The GalleriaApartment/tour/` a esta nueva
+ubicación, `Marketing/Web/`. Estructura interna sin cambios (`web/`, `data/`,
+`assets/`, `tools/`, `src/`, `docs/`, `tourstudio/`). La carpeta ya no cuelga
+del proyecto del apartamento: es su propio proyecto, hermano de Library y News
+(de donde ambas ya tomaban sus fuentes).
+
+Verificado tras el traslado:
+- Copia íntegra: 1324 archivos / 205 MB en origen y destino, coincide.
+- Build desde la nueva ruta (`node tools/build-site.mjs`): OK — 530 archivos,
+  88.4 MB; 35 vistas / 180 puntos / 49 productos del tour; 1 publicación en
+  Library; 1 noticia en News. Mismos números que antes del traslado.
+- `docs/DEPLOY.md` actualizado: el rsync ahora parte de
+  `$HOME/mnt/Marketing/Web/web/site/`.
+- `docs/ARCHITECTURE.md` actualizado: el proyecto ya no es
+  `The GalleriaApartment/tour/`, es `Marketing/Web/`. Las fotos originales del
+  apartamento (en bruto) siguen en `The GalleriaApartment/` — eso NO se movió,
+  solo el código y los datos ya procesados.
+- Repositorio Git local inicializado en `Marketing/Web/` (primer commit hecho).
+  Decisión pendiente de confirmar con Javier: NO se creó repositorio en GitHub
+  (no hay `gh` instalado/autenticado en su Mac); se asumió Git local por ahora,
+  a la espera de confirmación. Recomendado crear el remoto en GitHub cuando se
+  pase a trabajar con Claude Code.
+
+Pendiente de decisión de Javier:
+- Borrar o no la copia original en `The GalleriaApartment/tour/` (205 MB,
+  redundante tras la verificación). No se ha borrado sin su confirmación
+  explícita.
+- Confirmar (o cambiar) la decisión de Git local vs. Git+GitHub.
+
+## Problema detectado y pendiente de resolver: porcelanosavietnam.com sin "www" (05-12-2026)
+FACT (verificado con `dig` y captura de pantalla de Javier):
+- `porcelanosavietnam.com` (ápex) → A record `103.77.162.35` → sirve una
+  página "Account Suspended" de un hosting cPanel (`/cgi-sys/suspendedpage.cgi`).
+- `www.porcelanosavietnam.com` → A record `27.0.15.162` → el VPS real (aaPanel),
+  donde vive la web actual. Funciona correctamente.
+- Servidores DNS (NS) del dominio: `dnssec1.pavietnam.vn`, `dnssec2.pavietnam.vn`,
+  `dnssecbak.pavietnam.net` → la zona DNS se gestiona en P.A Vietnam.
+
+INTERPRETACIÓN (no verificado, muy probable): el registro A del dominio raíz
+apunta todavía a un hosting compartido (cPanel) antiguo/no usado, probablemente
+el que se incluyó al registrar el dominio en P.A Vietnam, y ese hosting está
+suspendido (impago, caducidad de prueba, etc.). Es independiente del VPS donde
+vive la web real.
+
+RECOMENDACIÓN (2 pasos, no ejecutados — requieren acción de Javier/acceso a
+paneles a los que Claude no tiene credenciales):
+1. En el panel de P.A Vietnam donde se gestiona la zona DNS del dominio,
+   cambiar el registro A del dominio raíz (`@`) de `103.77.162.35` a
+   `27.0.15.162` (el mismo que usa `www`).
+2. Una vez propague el DNS, en aaPanel: añadir `porcelanosavietnam.com` (sin
+   www) como alias del sitio o crear una regla de redirección 301 hacia
+   `https://www.porcelanosavietnam.com`, y emitir/ampliar el certificado SSL
+   para que cubra también el dominio raíz.
+Pendiente: Javier decide cuándo hacer el cambio de DNS; Claude puede preparar
+el paso 2 en aaPanel cuando se reconecte.
