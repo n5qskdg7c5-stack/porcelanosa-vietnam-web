@@ -1,0 +1,324 @@
+{
+  "_about": "How this tour is copied into Tour Studio (projects.porcelanosavietnam.com). This app is the source of truth: edit here, run tools/export-tourstudio.mjs, then re-run the importer in Tour Studio. Only Porcelanosa Grupo products with a product code are copied. Quantities come from the specification Excel (03-11-2025); prices are entered in Tour Studio.",
+  "project": {
+    "name": "The Galleria Residences · A11.12A",
+    "description": "Interactive material tour of apartment A11.12A: Dry Kitchen, Dining, Living Area, Corridor, Master Bedroom and Master Bathroom. Source: The Galleria tour app (kept separately).",
+    "tourStudioId": "the-galleria-residences-a11-12a"
+  },
+  "tourStudioOwnedIds": [
+    "MAT-130",
+    "MAT-131",
+    "MAT-132",
+    "MAT-133",
+    "MAT-134",
+    "MAT-135",
+    "MAT-136",
+    "MAT-137",
+    "MAT-138",
+    "MAT-139",
+    "MAT-140",
+    "MAT-141",
+    "MAT-142",
+    "MAT-143",
+    "MAT-144",
+    "MAT-145",
+    "MAT-146",
+    "MAT-147",
+    "MAT-148",
+    "MAT-149",
+    "MAT-150",
+    "MAT-151",
+    "MAT-152",
+    "MAT-153",
+    "MAT-154"
+  ],
+  "photoKeys": {
+    "k01": "01",
+    "k02": "02",
+    "k03": "03",
+    "k04": "04",
+    "l01": "05",
+    "l02": "06",
+    "l03": "07",
+    "l04": "08",
+    "c01": "09",
+    "c02": "10",
+    "c03": "11",
+    "m01": "12",
+    "m02": "13",
+    "m03": "14",
+    "m04": "15",
+    "m05": "16",
+    "b01": "17",
+    "b02": "18",
+    "b03": "19",
+    "b04": "20",
+    "b05": "21",
+    "b06": "22",
+    "b07": "23",
+    "d01": "24",
+    "d02": "25",
+    "d03": "26"
+  },
+  "materials": [
+    {
+      "key": "TL-07",
+      "code": "100347279",
+      "from": [
+        "mat-tl07"
+      ],
+      "qty": 71.68,
+      "unit": "m2",
+      "info": "TL-07 · Polished · 1600 × 3200 × 6 mm, cut to 1600 × 1600 mm · Grout: Butech Epotech Aqua Gris 1.5 kg (100182208)"
+    },
+    {
+      "key": "TL-03",
+      "code": "100364410",
+      "from": [
+        "mat-tl03"
+      ],
+      "qty": 12.96,
+      "unit": "m2",
+      "info": "TL-03 · Polished · 1200 × 2700 × 6 mm · Book-matched set of 4 pieces: 100364410 (01), 100364411 (02), 100364413 (04), 100364414 (05) · Grout: Butech Epotech Aqua Cemento 1.5 kg (100278329) · Edge profile: Butech Pro-Part Cast Iron 7 mm (100285068)"
+    },
+    {
+      "key": "TL-04B",
+      "code": "100342009",
+      "from": [
+        "mat-tl04b"
+      ],
+      "qty": 5.12,
+      "unit": "m2",
+      "info": "TL-04B · Nature · 1600 × 3200 × 12 mm · Kitchen island worktop · Grout: Butech Epotech Aqua Negro 1.5 kg (100278500)"
+    },
+    {
+      "key": "TL-04A",
+      "code": "100333912",
+      "from": [
+        "mat-tl04a"
+      ],
+      "qty": 20.48,
+      "unit": "m2",
+      "info": "TL-04A · Nature · 1600 × 3200 × 6 mm · Kitchen backsplash · Grout: Butech Epotech Aqua Negro 1.5 kg (100278500)"
+    },
+    {
+      "key": "TL-05",
+      "code": "100339637",
+      "from": [
+        "prd-dining-table",
+        "prd-coffee-table"
+      ],
+      "qty": 10.24,
+      "unit": "m2",
+      "info": "TL-05 · Polished · 1600 × 3200 × 12 mm · Set of 2 pieces: 100339637 (01), 100339641 (02) · Dining and coffee table tops (ID-711, ID-712)"
+    },
+    {
+      "key": "TL-06",
+      "code": "100373982",
+      "from": [
+        "mat-tl06",
+        "prd-tv-base"
+      ],
+      "qty": 35.84,
+      "unit": "m2",
+      "info": "TL-06 · Texture · 1600 × 3200 × 6 mm · Set of 4 pieces: 100373982 (01, ×2), 100373983 (02, ×2), 100373984 (03, ×2), 100373985 (04) · Living walls, TV base, bathroom countertops · Grout: Butech Colorstuk Rapid Marfil 5 kg (100236794)"
+    },
+    {
+      "key": "TL-23",
+      "code": "100348349",
+      "from": [
+        "mat-tl23"
+      ],
+      "qty": 16.2,
+      "unit": "m2",
+      "info": "TL-23 · Nature · 1200 × 2700 × 6 mm · Set of 4 pieces: 100348349 (01, ×2), 100348350 (02), 100348351 (03), 100348352 (04) · Master bed head wall (ID-304) and master bathroom vanity cladding (ID-610) · Grout: Butech Colorstuk Rapid Perla 5 kg (100275760)"
+    },
+    {
+      "key": "WD-01",
+      "code": "100350164",
+      "from": [
+        "mat-wd01"
+      ],
+      "qty": 26.11,
+      "unit": "m2",
+      "info": "WD-01 · Engineered wood parquet, herringbone · 127 × 635 × 15 mm · 326 pieces, 54 boxes · Master bedroom floor"
+    },
+    {
+      "key": "WP-01",
+      "code": "100332370",
+      "from": [
+        "mat-wp01"
+      ],
+      "qty": 7,
+      "unit": "unit",
+      "info": "WP-01 · Wallpaper, 700 mm × 10 m rolls · Foyer, living room, corridor, wet kitchen"
+    },
+    {
+      "key": "WC-01",
+      "code": "100293356",
+      "from": [
+        "mat-wc01"
+      ],
+      "qty": 4,
+      "unit": "unit",
+      "info": "WC-01 · Krion Fitwall panel 1185 × 3290 mm · Master bedroom side wall"
+    },
+    {
+      "key": "NOKEN-ROUND-INOX",
+      "code": "100284536",
+      "from": [
+        "prd-sink-tap"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Kitchen sink mixer with pull-out shower"
+    },
+    {
+      "key": "TL-12",
+      "code": "100347293",
+      "from": [
+        "mat-tl12"
+      ],
+      "qty": 15.36,
+      "unit": "m2",
+      "info": "TL-12 · Nature · 1600 × 3200 × 6 mm · Set of 3 pieces: 100347293 (02), 100347294 (03), 100347295 (04) · Master bathroom floor (ID-607) · Grout: Butech Epotech Aqua Gris 1.5 kg (100182208)"
+    },
+    {
+      "key": "TL-13",
+      "code": "100347287",
+      "from": [
+        "mat-tl13"
+      ],
+      "qty": 15.36,
+      "unit": "m2",
+      "info": "TL-13 · Polished · 1600 × 3200 × 6 mm · Set of 3 pieces: 100347287 (01), 100347288 (02), 100347289 (03) · Master bathroom shower and vanity walls, tile shelves (ID-608) · Grout: Butech Epotech Aqua Gris 1.5 kg (100182208)"
+    },
+    {
+      "key": "TL-14",
+      "code": "100370350",
+      "from": [
+        "mat-tl14"
+      ],
+      "qty": 15.36,
+      "unit": "m2",
+      "info": "TL-14 · Matt, striped · 1600 × 3200 × 6 mm · Set of 3 pieces: 100370350 (01), 100370351 (02), 100370352 (03) · Master bathroom bath and WC walls (ID-608) · Grout: Butech Epotech Aqua Gris 1.5 kg (100182208)"
+    },
+    {
+      "key": "BUTECH-DRAIN-80",
+      "code": "100148595",
+      "from": [
+        "mat-butech-drain80"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Butech · Tile-in linear drain kit with frame, 80 × 9.3 cm · Master bathroom shower",
+      "fallback": {
+        "name": "KIT REJILLA LINEAL CERÁMICA CON MARCO",
+        "description": "Tile-in linear drain kit with frame, 80 × 9.3 cm."
+      }
+    },
+    {
+      "key": "NOKEN-CROSS-BASIN",
+      "code": "100379592",
+      "from": [
+        "prd-n-cross-basin"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Lignage N Cross · Master bathroom vanity · With Universal clicker basin waste (100299400) and Round bottle trap (100201538) · Code confirmed by the project team; the specification lists 100379596 (Lignage N Luxe)",
+      "previousCodes": [
+        "100379596"
+      ]
+    },
+    {
+      "key": "NOKEN-CROSS-BATH",
+      "code": "100311367",
+      "from": [
+        "prd-n-cross-bath"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Master bathroom bath filler"
+    },
+    {
+      "key": "NOKEN-BATHTUB-OVAL",
+      "code": "100311341",
+      "from": [
+        "prd-n-bathtub"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Freestanding bathtub Oval 150 × 75 · With bath trap NEXT D40 (100304809)"
+    },
+    {
+      "key": "NOKEN-RONDO",
+      "code": "100308056",
+      "from": [
+        "prd-n-rondo"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Master bathroom ceiling rain shower head"
+    },
+    {
+      "key": "NOKEN-THERMO",
+      "code": "100327526",
+      "from": [
+        "prd-n-thermo"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Master bathroom shower control · With Smart Box Slim body (100238318) and internal thermostatic component 3 exits (100238407)"
+    },
+    {
+      "key": "NOKEN-HANDSHOWER",
+      "code": "100330776",
+      "from": [
+        "prd-n-handshower"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Minimal hand shower · With Lignage wall bracket (100299391), Lignage outlet elbow (100299357) and 150 cm hose (100299356)"
+    },
+    {
+      "key": "NOKEN-SQUARE-SANITARY",
+      "code": "100304821",
+      "from": [
+        "prd-n-bidet"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Master bathroom sanitary shower · With single lever for sanitary shower (100357087)"
+    },
+    {
+      "key": "NOKEN-LOUNGE-N",
+      "code": "100311255",
+      "from": [
+        "prd-n-lounge"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Rimless wall-hung pan · With soft-close seat (100283412) and concealed cistern with frame (100159557)"
+    },
+    {
+      "key": "NOKEN-TONO",
+      "code": "100274895",
+      "from": [
+        "prd-n-tono"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Master bathroom double flush button"
+    },
+    {
+      "key": "NOKEN-ROLL-HOLDER",
+      "code": "100299344",
+      "from": [
+        "prd-n-rollholder"
+      ],
+      "qty": 1,
+      "unit": "unit",
+      "info": "Noken · Master bathroom roll holder with cover"
+    }
+  ]
+}

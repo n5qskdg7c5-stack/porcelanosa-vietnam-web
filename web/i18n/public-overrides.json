@@ -1,0 +1,20 @@
+{
+  "en": {
+    "app.errorHint": "Please try again in a moment.",
+    "app.scope": "This tour covers the Dry Kitchen, the Dining, the Living Area, the Corridor, the Master Bedroom, the Master Bathroom, the Common Bathroom, the Bedroom and the En-suite Bathroom.",
+    "landing.confirmed": "{n} Porcelanosa Grupo products",
+    "map.scale": "Floor plan",
+    "status.confirmed": "Specified for this project",
+    "lib.subtitle": "Porcelanosa Grupo finishes and fittings in this residence.",
+    "field.code": "Project code"
+  },
+  "es": {
+    "app.errorHint": "Inténtelo de nuevo en unos instantes.",
+    "app.scope": "Este recorrido cubre Dry Kitchen, Dining, Living Area, Corridor, Master Bedroom, Master Bathroom, Common Bathroom, Bedroom y En-suite Bathroom.",
+    "landing.confirmed": "{n} productos de Porcelanosa Grupo",
+    "map.scale": "Plano",
+    "status.confirmed": "Especificado para este proyecto",
+    "lib.subtitle": "Acabados y equipamiento de Porcelanosa Grupo en esta vivienda.",
+    "field.code": "Código del proyecto"
+  }
+}

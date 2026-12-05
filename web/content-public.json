@@ -1,0 +1,426 @@
+{
+  "_about": "Public website version of the tour (www.porcelanosavietnam.com/projects/the-galleria/). Anonymous: no unit number, owner, contractor, drawings or internal sources. Vietnamese texts need review by a native speaker.",
+  "project": {
+    "id": "galleria-residence",
+    "name": "The Galleria Residences",
+    "unit": {
+      "en": "Private residence",
+      "vi": "Căn hộ tư nhân",
+      "es": "Vivienda privada"
+    },
+    "kicker": {
+      "en": "Interactive material experience",
+      "vi": "Trải nghiệm vật liệu tương tác",
+      "es": "Experiencia interactiva de materiales"
+    },
+    "intro": {
+      "en": "Walk through nine spaces of a private residence and discover the Porcelanosa Grupo surfaces and bathroom equipment chosen for each one.",
+      "vi": "Tham quan chín không gian của một căn hộ tư nhân và khám phá các bề mặt Porcelanosa Grupo cùng thiết bị phòng tắm được chọn cho từng không gian.",
+      "es": "Recorra nueve espacios de una vivienda privada y descubra las superficies y el equipamiento de baño de Porcelanosa Grupo elegidos para cada uno."
+    }
+  },
+  "spaces": {
+    "dry-kitchen": {
+      "name": {
+        "en": "Dry Kitchen",
+        "vi": "Bếp khô"
+      },
+      "summary": {
+        "en": "Island 2800 × 850 mm facing a full-height run of tall units.",
+        "vi": "Đảo bếp 2800 × 850 mm đối diện dãy tủ cao kịch trần."
+      }
+    },
+    "dining": {
+      "name": {
+        "en": "Dining",
+        "vi": "Phòng ăn"
+      },
+      "summary": {
+        "en": "Custom dining table with a Liem Dark top against the Navona Texture wall, with the full-height cabinet and built-in wine cabinet at the end of the room.",
+        "vi": "Bàn ăn thiết kế riêng với mặt Liem Dark trước vách Navona Texture; cuối phòng là tủ cao kịch trần và tủ rượu âm tường."
+      }
+    },
+    "living-area": {
+      "name": {
+        "en": "Living Area",
+        "vi": "Phòng khách"
+      },
+      "summary": {
+        "en": "Open living room between the feature TV wall and the glazed façade.",
+        "vi": "Phòng khách mở giữa vách TV điểm nhấn và mặt kính."
+      }
+    },
+    "corridor": {
+      "name": {
+        "en": "Corridor",
+        "vi": "Hành lang"
+      },
+      "summary": {
+        "en": "Corridor from the living room towards the master suite, lined with Skins wallpaper.",
+        "vi": "Hành lang từ phòng khách đến khu phòng ngủ chính, ốp giấy dán tường Skins."
+      }
+    },
+    "master-bedroom": {
+      "name": {
+        "en": "Master Bedroom",
+        "vi": "Phòng ngủ chính"
+      },
+      "planLabel": {
+        "en": "MASTER BEDROOM",
+        "vi": "PHÒNG NGỦ"
+      },
+      "summary": {
+        "en": "Corner bedroom with glazing on two sides, herringbone oak floor and a Vendome bed head wall.",
+        "vi": "Phòng ngủ góc với kính hai mặt, sàn gỗ sồi lát xương cá và vách đầu giường Vendome."
+      }
+    },
+    "master-bathroom": {
+      "name": {
+        "en": "Master Bathroom",
+        "vi": "Phòng tắm chính"
+      },
+      "planLabel": {
+        "en": "M. BATHROOM",
+        "vi": "PHÒNG TẮM"
+      },
+      "summary": {
+        "en": "Calacatta Antico bathroom with freestanding bath, walk-in shower and Noken brassware in brushed gold.",
+        "vi": "Phòng tắm Calacatta Antico với bồn tắm đặt sàn, khu tắm đứng và thiết bị Noken màu vàng chải xước."
+      }
+    },
+    "common-bathroom": {
+      "name": {
+        "en": "Common Bathroom",
+        "vi": "Phòng tắm chung"
+      },
+      "planLabel": {
+        "en": "BATHROOM",
+        "vi": "PHÒNG TẮM"
+      },
+      "summary": {
+        "en": "Taranto Bianco walls and floor, a copper Gravity mosaic in the shower and Noken fittings in brushed titanium.",
+        "vi": "Tường và sàn Taranto Bianco, mosaic đồng Gravity trong khu tắm và thiết bị Noken màu titan chải xước."
+      }
+    },
+    "bedroom": {
+      "name": {
+        "en": "Bedroom",
+        "vi": "Phòng ngủ"
+      },
+      "planLabel": {
+        "en": "BEDROOM",
+        "vi": "PHÒNG NGỦ"
+      },
+      "summary": {
+        "en": "Treccia Natural walls with a Deco Treccia leaf pattern behind the bed, on a Nobu Arce wood-look floor.",
+        "vi": "Tường Treccia Natural với họa tiết lá Deco Treccia sau đầu giường, sàn Nobu Arce vân gỗ."
+      }
+    },
+    "ensuite-bathroom": {
+      "name": {
+        "en": "En-suite Bathroom",
+        "vi": "Phòng tắm riêng"
+      },
+      "planLabel": {
+        "en": "EN-SUITE",
+        "vi": "PT RIÊNG"
+      },
+      "summary": {
+        "en": "Cancun Caliza walls and floor, a Sphere Copper mosaic in the shower and Noken Oxo fittings in matt black.",
+        "vi": "Tường và sàn Cancun Caliza, mosaic Sphere Copper trong khu tắm và thiết bị Noken Oxo màu đen mờ."
+      }
+    }
+  },
+  "sceneTitles": {
+    "Island and tall units": "Đảo bếp và tủ cao",
+    "From the living room": "Nhìn từ phòng khách",
+    "Island towards dining": "Đảo bếp hướng về phòng ăn",
+    "Island worktop detail": "Chi tiết mặt đảo bếp",
+    "Sofa wall": "Vách sau sofa",
+    "Façade and TV wall": "Mặt kính và vách TV",
+    "TV wall towards kitchen": "Vách TV hướng về bếp",
+    "Evening, river view": "Buổi tối, hướng sông",
+    "Into the corridor": "Vào hành lang",
+    "Afternoon light": "Nắng chiều",
+    "Back to the living room": "Quay lại phòng khách",
+    "From the door": "Nhìn từ cửa",
+    "Towards the bridge": "Hướng về cây cầu",
+    "Bed head wall": "Vách đầu giường",
+    "Window corner": "Góc cửa sổ",
+    "Krion Arco wall": "Vách Krion Arco",
+    "Entrance view": "Nhìn từ lối vào",
+    "WC and bath": "Bồn cầu và bồn tắm",
+    "Freestanding bath": "Bồn tắm đặt sàn",
+    "Walk-in shower": "Khu tắm đứng",
+    "Vanity": "Bàn lavabo",
+    "WC wall": "Vách bồn cầu",
+    "Bath and river view": "Bồn tắm hướng sông",
+    "Table and Navona wall": "Bàn ăn và vách Navona",
+    "Evening, table set": "Buổi tối, bàn đã bày",
+    "Wine cabinet corner": "Góc tủ rượu",
+    "Copper mosaic shower": "Khu tắm mosaic đồng",
+    "Shower column": "Cột sen",
+    "Bed and window": "Giường và cửa sổ",
+    "Towards the wardrobes": "Hướng về tủ áo",
+    "Deco Treccia wall": "Vách Deco Treccia",
+    "From the bedroom": "Nhìn từ phòng ngủ",
+    "Sphere Copper shower": "Khu tắm mosaic Sphere Copper"
+  },
+  "labels": {
+    "Back to the bedroom": "Quay lại phòng ngủ",
+    "Back to the door": "Quay lại cửa",
+    "Back to the entrance": "Quay lại lối vào",
+    "Backsplash": "Ốp tường bếp",
+    "Basin": "Lavabo",
+    "Basin mixer": "Vòi lavabo",
+    "Bath shower mixer": "Vòi bồn tắm",
+    "Bathroom floor": "Sàn phòng tắm",
+    "Bed head wall": "Vách đầu giường",
+    "Beside the bed": "Cạnh giường",
+    "Closer to the shower column": "Lại gần cột sen",
+    "Coffee table": "Bàn trà",
+    "Copper mosaic wall": "Vách mosaic đồng",
+    "Countertop": "Mặt bàn lavabo",
+    "Dining table": "Bàn ăn",
+    "Feature wall porcelain": "Vách điểm nhấn",
+    "Floor porcelain": "Gạch lát sàn",
+    "Flush button": "Nút xả",
+    "Freestanding bathtub": "Bồn tắm đặt sàn",
+    "Go to Corridor": "Đến hành lang",
+    "Go to Dining": "Đến phòng ăn",
+    "Go to Dry Kitchen": "Đến bếp khô",
+    "Go to Living Area": "Đến phòng khách",
+    "Go to Master Bedroom": "Đến phòng ngủ chính",
+    "Go to the en-suite bathroom": "Đến phòng tắm riêng",
+    "Go to the shower": "Đến khu tắm đứng",
+    "Hand shower": "Sen tay",
+    "Hand shower set": "Bộ sen tay",
+    "Herringbone floor": "Sàn gỗ xương cá",
+    "Island cladding": "Ốp đảo bếp",
+    "Island worktop": "Mặt đảo bếp",
+    "Krion Arco wall": "Vách Krion Arco",
+    "Linear drain": "Thoát sàn dạng dài",
+    "Rain shower head": "Bát sen mưa",
+    "Relief wall porcelain": "Gạch ốp vân nổi",
+    "Roll holder": "Lô giấy vệ sinh",
+    "Sanitary shower": "Vòi xịt vệ sinh",
+    "Shower column": "Cột sen",
+    "Sink and tap": "Chậu rửa và vòi",
+    "Skins wallpaper": "Giấy dán tường Skins",
+    "Step back": "Lùi lại",
+    "Striped wall porcelain": "Gạch ốp vân sọc",
+    "TV base cabinet": "Kệ TV",
+    "Table top porcelain": "Mặt bàn",
+    "Thermostatic shower control": "Bộ điều khiển sen nhiệt độ",
+    "Tile shelf": "Hốc kệ ốp gạch",
+    "Towards the window": "Về phía cửa sổ",
+    "Turn to the WC": "Quay về phía bồn cầu",
+    "Turn to the wardrobes": "Quay về phía tủ áo",
+    "Vanity cladding": "Ốp bàn lavabo",
+    "Walk down the corridor": "Đi dọc hành lang",
+    "Walk to the island": "Đến đảo bếp",
+    "Wall porcelain": "Gạch ốp tường",
+    "Wall-hung WC": "Bồn cầu treo tường"
+  },
+  "guided": {
+    "title": {
+      "en": "Guided tour",
+      "vi": "Tham quan có hướng dẫn"
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "sceneId": "k02",
+        "title": {
+          "en": "Welcome",
+          "vi": "Chào mừng"
+        },
+        "text": {
+          "en": "Nine spaces of a private residence at The Galleria Residences, finished with XTONE, XLIGHT, L'Antic Colonial and KRION surfaces and Noken bathroom fittings.",
+          "vi": "Chín không gian của một căn hộ tư nhân tại The Galleria Residences, hoàn thiện với bề mặt XTONE, XLIGHT, L'Antic Colonial, KRION và thiết bị phòng tắm Noken."
+        }
+      },
+      {
+        "id": "s2",
+        "sceneId": "k01",
+        "hotspotId": "hs-k01-counter",
+        "title": {
+          "en": "Dry Kitchen",
+          "vi": "Bếp khô"
+        },
+        "text": {
+          "en": "The island worktop is XTONE Liem Dark Nature, 12 mm thick.",
+          "vi": "Mặt đảo bếp là XTONE Liem Dark Nature, dày 12 mm."
+        }
+      },
+      {
+        "id": "s3",
+        "sceneId": "k04",
+        "hotspotId": "hs-k04-tap",
+        "title": {
+          "en": "Island worktop",
+          "vi": "Mặt đảo bếp"
+        },
+        "text": {
+          "en": "The sink mixer is Noken Round Inox in brushed stainless steel.",
+          "vi": "Vòi rửa là Noken Round Inox, thép không gỉ chải xước."
+        }
+      },
+      {
+        "id": "s4",
+        "sceneId": "k02",
+        "hotspotId": "hs-k02-floor",
+        "title": {
+          "en": "Floor",
+          "vi": "Sàn"
+        },
+        "text": {
+          "en": "XTONE Calacatta Antico Polished, cut to 1600 × 1600 mm, runs through the kitchen, dining, living room and corridor.",
+          "vi": "XTONE Calacatta Antico Polished, cắt khổ 1600 × 1600 mm, trải liền từ bếp, phòng ăn, phòng khách đến hành lang."
+        }
+      },
+      {
+        "id": "s-dining",
+        "sceneId": "d01",
+        "hotspotId": "hs-d01-tl05",
+        "title": {
+          "en": "Dining",
+          "vi": "Phòng ăn"
+        },
+        "text": {
+          "en": "The dining table top is XTONE Liem Dark Polished, 12 mm, in front of the XTONE Navona Texture wall.",
+          "vi": "Mặt bàn ăn là XTONE Liem Dark Polished dày 12 mm, đặt trước vách XTONE Navona Texture."
+        }
+      },
+      {
+        "id": "s5",
+        "sceneId": "l03",
+        "hotspotId": "hs-l03-tl03",
+        "title": {
+          "en": "Towards the Living Area",
+          "vi": "Hướng về phòng khách"
+        },
+        "text": {
+          "en": "The feature wall is XLIGHT Nuit Polished, book-matched across four slabs.",
+          "vi": "Vách điểm nhấn là XLIGHT Nuit Polished, ghép vân đối xứng từ bốn tấm."
+        }
+      },
+      {
+        "id": "s6",
+        "sceneId": "l01",
+        "hotspotId": "hs-l01-tl06",
+        "title": {
+          "en": "Living Area",
+          "vi": "Phòng khách"
+        },
+        "text": {
+          "en": "XTONE Navona Texture, a vein-cut travertine look, lines the long wall behind the sofa.",
+          "vi": "XTONE Navona Texture với vân travertine cắt dọc ốp toàn bộ vách dài phía sau sofa."
+        }
+      },
+      {
+        "id": "s7",
+        "sceneId": "l01",
+        "hotspotId": "hs-l01-coffee",
+        "title": {
+          "en": "Coffee table",
+          "vi": "Bàn trà"
+        },
+        "text": {
+          "en": "The coffee table top is the same XTONE Liem Dark Polished as the dining table.",
+          "vi": "Mặt bàn trà dùng cùng vật liệu XTONE Liem Dark Polished với bàn ăn."
+        }
+      },
+      {
+        "id": "s8",
+        "sceneId": "c01",
+        "hotspotId": "hs-c01-wp01",
+        "title": {
+          "en": "Corridor",
+          "vi": "Hành lang"
+        },
+        "text": {
+          "en": "L'Antic Colonial Skins Empyreal Fizzy Marfil wallpaper lines the corridor.",
+          "vi": "Hành lang được ốp giấy dán tường L'Antic Colonial Skins Empyreal Fizzy Marfil."
+        }
+      },
+      {
+        "id": "s9",
+        "sceneId": "m03",
+        "hotspotId": "hs-m03-tl23",
+        "title": {
+          "en": "Master Bedroom",
+          "vi": "Phòng ngủ chính"
+        },
+        "text": {
+          "en": "L'Antic Colonial Forest Herringbone oak floor, an XLIGHT Vendome bed head wall and a waved KRION Arco White Sand wall.",
+          "vi": "Sàn gỗ sồi xương cá L'Antic Colonial Forest, vách đầu giường XLIGHT Vendome và vách lượn sóng KRION Arco White Sand."
+        }
+      },
+      {
+        "id": "s10",
+        "sceneId": "b01",
+        "hotspotId": "hs-b01-filler",
+        "title": {
+          "en": "Master Bathroom",
+          "vi": "Phòng tắm chính"
+        },
+        "text": {
+          "en": "XTONE Calacatta Antico on the floor and walls, with Noken fittings in brushed gold.",
+          "vi": "XTONE Calacatta Antico trên sàn và tường, cùng thiết bị Noken màu vàng chải xước."
+        }
+      },
+      {
+        "id": "s-common-bathroom",
+        "sceneId": "cb02",
+        "hotspotId": "hs-cb02-mosaic",
+        "title": {
+          "en": "Common Bathroom",
+          "vi": "Phòng tắm chung"
+        },
+        "text": {
+          "en": "In the shower, a copper Gravity mosaic by L'Antic Colonial stands against Taranto Bianco walls and a Noken Lounge column in brushed titanium.",
+          "vi": "Trong khu tắm, mosaic đồng Gravity của L'Antic Colonial nổi bật trên nền tường Taranto Bianco cùng cột sen Noken Lounge màu titan chải xước."
+        }
+      },
+      {
+        "id": "s-bedroom",
+        "sceneId": "bd01",
+        "hotspotId": "hs-bd01-deco",
+        "title": {
+          "en": "Bedroom",
+          "vi": "Phòng ngủ"
+        },
+        "text": {
+          "en": "Behind the bed, Deco Treccia Natural adds a pale leaf pattern to the braided texture of the Treccia walls.",
+          "vi": "Sau đầu giường, Deco Treccia Natural thêm họa tiết lá nhạt lên bề mặt đan của tường Treccia."
+        }
+      },
+      {
+        "id": "s-ensuite",
+        "sceneId": "eb02",
+        "hotspotId": "hs-eb02-mosaic",
+        "title": {
+          "en": "En-suite Bathroom",
+          "vi": "Phòng tắm riêng"
+        },
+        "text": {
+          "en": "In the en-suite shower, the round copper pieces of L'Antic Colonial Sphere meet Canal Cancun relief and Noken Oxo fittings in matt black.",
+          "vi": "Trong khu tắm riêng, mosaic đồng tròn Sphere của L'Antic Colonial kết hợp với gạch Canal Cancun và thiết bị Noken Oxo màu đen mờ."
+        }
+      },
+      {
+        "id": "s11",
+        "sceneId": "l04",
+        "title": {
+          "en": "Evening",
+          "vi": "Buổi tối"
+        },
+        "text": {
+          "en": "The living room at dusk.",
+          "vi": "Phòng khách lúc chạng vạng."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<title>News · Porcelanosa Vietnam</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Porcelanosa Vietnam news: event participation, trade fairs and product updates.">
+<link rel="canonical" href="https://www.porcelanosavietnam.com/news/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Porcelanosa Vietnam">
+<meta property="og:title" content="News · Porcelanosa Vietnam">
+<meta property="og:description" content="Event participation, trade fairs and product updates from Porcelanosa Vietnam.">
+<meta property="og:url" content="https://www.porcelanosavietnam.com/news/">
+<meta property="og:image" content="https://www.porcelanosavietnam.com/news/{{OG_IMAGE}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#24272c">
+<link rel="icon" href="../brand/favicon.png">
+<link rel="preload" as="font" type="font/woff2" href="../brand/lato-regular.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../brand/lato-light.woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Shared with the home page: the build copies the home page styles here (one source of truth). */
+{{HOME_CSS}}
+</style>
+</head>
+<body>
+<header class="top is-solid">
+  <div class="wrap">
+    <a class="logo" href="../index.html" aria-label="Porcelanosa Vietnam"><img src="../brand/logo-horizontal-slate.png" width="250" height="18" alt="PORCELANOSA Vietnam"></a>
+    <nav class="nav" aria-label="Sections">
+      <a class="u" href="../index.html#project"><span lang="en">Projects</span><span lang="vi">Dự án</span></a>
+      <a class="u" href="../index.html#brands"><span lang="en">Brands</span><span lang="vi">Thương hiệu</span></a>
+      <a class="u" href="../library/index.html"><span lang="en">Library</span><span lang="vi">Thư viện</span></a>
+      <a class="u" href="index.html" aria-current="page"><span lang="en">News</span><span lang="vi">Tin tức</span></a>
+      <a class="u" href="../index.html#contact"><span lang="en">Contact</span><span lang="vi">Liên hệ</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-vi" aria-pressed="false">VI</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="news-intro">
+    <div class="wrap" data-reveal>
+      <p class="eyebrow"><span lang="en">News</span><span lang="vi">Tin tức</span></p>
+      <h1><span lang="en">News</span><span lang="vi">Tin tức</span></h1>
+      <p class="lead"><span lang="en">Event participation, trade fairs and product updates from Porcelanosa Vietnam.</span><span lang="vi">Các hoạt động sự kiện, hội chợ và sản phẩm mới từ Porcelanosa Việt Nam.</span></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="news-list">
+{{POSTS}}
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="../brand/logo-horizontal-slate.png" width="195" height="14" alt="PORCELANOSA Vietnam">
+    <span>© 2026 Porcelanosa Vietnam</span>
+  </div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const buttons = { en: document.getElementById('lang-en'), vi: document.getElementById('lang-vi') };
+  const setLang = (lang) => {
+    root.dataset.lang = lang;
+    root.lang = lang;
+    for (const [id, b] of Object.entries(buttons)) b.setAttribute('aria-pressed', String(id === lang));
+    try { localStorage.setItem('pv.lang', lang); } catch (e) { /* storage unavailable */ }
+  };
+  let start = 'en';
+  try { start = localStorage.getItem('pv.lang') || ((navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en'); } catch (e) { /* default */ }
+  setLang(start === 'vi' ? 'vi' : 'en');
+  buttons.en.addEventListener('click', () => setLang('en'));
+  buttons.vi.addEventListener('click', () => setLang('vi'));
+}
+{
+  const items = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach((el) => io.observe(el));
+  } else items.forEach((el) => el.classList.add('in'));
+}
+</script>
+</body>
+</html>

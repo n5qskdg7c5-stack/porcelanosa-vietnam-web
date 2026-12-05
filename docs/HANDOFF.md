@@ -1,0 +1,160 @@
+# Handoff — www.porcelanosavietnam.com (estado al 05-12-2026)
+
+Nota para retomar el trabajo en una conversación nueva. Leer junto con
+`docs/DEPLOY.md`, `docs/ARCHITECTURE.md` y `README.md`.
+
+## Normas de trabajo (acordadas con Javier)
+- Todo cambio se revisa primero en el artifact privado de prueba; solo se
+  publica en vivo con aprobación explícita de Javier.
+- Respuestas en español formal y concisas; no inventar datos; distinguir
+  hechos verificados de inferencias.
+- Publicación: SIEMPRE dry run primero (`rsync -n -i`) y revisar cualquier
+  línea `*deleting` antes del envío real. Comando completo en `docs/DEPLOY.md`.
+- Exclusiones obligatorias en el rsync (carpetas subidas a mano al servidor):
+  `/javier/`, `/ngoc/`, `/tarjeta-assets/` (tarjetas de contacto digitales),
+  además de `.ssh/`, `.cache/`, `.well-known/`, `.user.ini`, `.htaccess`,
+  `404.html`, `502.html`, `.DS_Store`. Cualquier carpeta nueva subida a mano
+  al servidor debe añadirse a esta lista.
+
+## Estado publicado (verificado en vivo el 05-12-2026)
+- Home: `web/home/index.html` → build en `web/site/index.html`.
+  Pase de diseño premium (recomendaciones 1–4) y pin interactivo C1 en el hero
+  (Noken Lignage N Cross → `#product-prd-n-cross-bath`). Incluye ahora el
+  menú y las bandas de Library y News (ver más abajo).
+- Tour: `/projects/the-galleria/` — 9 espacios, 35 vistas, 49 productos
+  públicos ("49 from Porcelanosa Grupo" en la home).
+  Últimos añadidos: Common Bathroom (cb01–03), Bedroom (bd01–03),
+  En-suite Bathroom (eb01–03).
+- **Library** (`/library/`): catálogo digital Asia 2026 (HTML interactivo +
+  PDF descargable), con banda en home y enlace de menú. EN/VI. Publicado y
+  verificado en vivo el 05-12-2026 (ver detalle más abajo).
+- **News** (`/news/`): listado + ficha de noticia, con banda en home y enlace
+  de menú. Primera noticia: "Noken at the H2X Studio Summit, Hanoi" (3 de
+  diciembre de 2026, Fairmont Hanoi), 8 fotos. EN/VI. Publicado y verificado
+  en vivo el 05-12-2026 (ver detalle más abajo).
+- Datos publicados idénticos a los locales (comprobación LIVE_MATCHES_LOCAL).
+- Clave de despliegue vigente: `~/.ssh/pv_deploy` (generada e instalada en
+  `authorized_keys` de `pvdeploy` el 05-12-2026 vía aaPanel). Recordar que no
+  persiste entre sesiones: si falta, regenerar y reinstalar (paso 2 de
+  `docs/DEPLOY.md`).
+- Verificación post-publicación (05-12-2026, Playwright contra producción):
+  home, listado de News, ficha de noticia, Library e interactivo del
+  catálogo — 200 OK, sin errores de consola ni recursos fallidos, en
+  desktop y móvil, EN y VI. Galería de la ficha (8 fotos, con fade-in al
+  hacer scroll) y pila de fotos de cabecera confirmadas con el contenido
+  correcto.
+
+## Flujo técnico resumido
+1. Editar fuentes: `data/project.json`, `data/catalog.json`,
+   `web/content-public.json`, `web/i18n/*`, `web/home/index.html`.
+2. Build: `node tools/build-site.mjs` → `web/site/` (termina con el chequeo de
+   privacidad FORBIDDEN; no publicar si falla).
+3. Si el build da EPERM al borrar: pedir permiso de borrado para la carpeta
+   "The GalleriaApartment" (hay que volver a pedirlo en cada sesión).
+4. Vista previa: empaquetar `web/site` → staging al contenedor → servidor local
+   + Playwright para capturas → artifact de prueba (publish_files, modo patch).
+5. Publicar (solo con aprobación): dry run → rsync real → verificar URLs 200
+   (incluidas `/javier/` y `/ngoc/`) con Playwright contra producción.
+
+## Pendientes
+- Cuadrícula "Explore by space" de la home: sigue con 6 espacios; propuesta de
+  ampliar a 3×3 con los 9 (pendiente de decisión).
+- Recomendación 5 (cierre y contacto): falta decidir Zalo/teléfono, dirección
+  del showroom y si se ofrecen visitas con cita.
+- Fase 3 del audit de diseño: por valorar.
+- Dominio sin www (apex): corregir DNS.
+- Revisión por hablante nativo de los textos en vietnamita (titular,
+  "Khám phá sản phẩm", nombres de espacios y etiquetas nuevas; además de los
+  textos nuevos de Library y News, ver abajo).
+- Confirmar el nombre "En-suite Bathroom".
+- Confirmar acabados inferidos: Noken Lounge Fluid; acabado negro mate de los
+  elementos Oxo.
+- Elementos sin vincular: colgador negro en MDT_7350; ducha Square, colgador y
+  toallero del Bathroom 2; Butech Pro-Part Caliza.
+- Copia de Tour Studio sin actualizar (export/import según README).
+- `_claude_review/` puede borrarse cuando Javier quiera.
+- Aprobación de HQ del logo "PORCELANOSA Vietnam" (Brand Kit) y del uso de
+  marca en la web — pendiente.
+- Licencia del fotógrafo para uso web — pendiente de confirmar.
+- Indexación: `robots.txt` permite motores de búsqueda; decidir si se cambia
+  a `Disallow: /` mientras el sitio no esté listo para buscadores.
+
+## Sección "Library" — PUBLICADA en vivo el 05-12-2026
+Decisiones de Javier (04-12-2026): contenido inicial el catálogo digital Asia 2026 en HTML;
+formato decidido caso por caso (HTML interactivo, PDF o enlace); acceso abierto sin registro;
+EN/VI como el resto de la web. Aprobación de la vista previa: 05-12-2026.
+
+Qué se ha hecho:
+- Página `/library/` (EN/VI) generada por el build desde `web/library/library.json`
+  y la plantilla `web/library/index.html` (reutiliza los estilos de la home: una sola fuente).
+- Catálogo en `/library/stock-catalogue-asia-2026/` = "versión carpeta" del catálogo digital
+  (index.html + assets/, imágenes bajo demanda) + PDF original (46 MB) con botón de descarga.
+- Home: enlace "Library" en el menú y banda "Catalogues and publications" entre Brands y Contact,
+  generada desde el mismo JSON (publicación con `featured: true`).
+- Sitemap: /library/ y /library/stock-catalogue-asia-2026/.
+- Chequeo de privacidad: `.pdf` permitido solo dentro de library/; bloqueo de listas de
+  precios / documentos internos (nombre de archivo y texto) en library/.
+- Comprobado con Playwright: desktop y móvil, EN y VI, sin errores de consola ni recursos 404
+  (vista previa y, el 05-12-2026, también en producción).
+
+Pendientes de la Library:
+- Revisión nativa de los textos en vietnamita nuevos (Thư viện, Catalogue và ấn phẩm, etc.).
+- El catálogo solo existe en inglés (se indica "English / Tiếng Anh" en la ficha).
+- Enlace de vuelta "← Library" en la cabecera fija del catálogo: lo inyecta el build
+  solo en la copia publicada (campo `back` en library.json); el original de Marketing/Library no cambia.
+  En móvil (≤520 px) solo se ve la flecha.
+- Cómo añadir una publicación: ver `docs/ARCHITECTURE.md` §11.
+
+## Sección "News" — PUBLICADA en vivo el 05-12-2026
+Decisiones de Javier (05-12-2026): scroll cronológico tipo blog (no fichas tipo Library);
+fotos ampliables con zoom (lightbox); 3 destacados en home; URL propia por noticia
+(compartible en redes/WhatsApp); EN/VI como el resto de la web.
+
+Qué se ha hecho:
+- Página `/news/` (listado, EN/VI) + una página propia por noticia
+  (`/news/<id>/index.html`), generadas por el build desde `web/news/news.json` y las
+  plantillas `web/news/index.html` (listado) y `web/news/post.html` (ficha), reutilizando
+  los estilos de la home (una sola fuente, como Library).
+- Home: enlace "News" en el menú (entre Library y Contact) y banda "Latest news" entre
+  Library y Contact, con las 3 noticias más recientes (sin campo `featured` manual, a
+  diferencia de Library: siempre las 3 últimas por fecha).
+- Ficha de noticia: breadcrumb "← News" sobre el titular, categoría · fecha · ubicación
+  opcional, título, resumen, pila de hasta 4 fotos de cabecera (portada = foto elegida por
+  Javier), cuerpo en párrafos, y debajo del cuerpo la galería completa de fotos (8 fotos en
+  la primera noticia) con lightbox propio (JS vanilla, sin dependencias): clic para ampliar,
+  flechas anterior/siguiente, teclado, cierre con Esc, bloqueo de scroll y leyenda bilingüe
+  por foto.
+- Portada (home / listado / pila de cabecera): fichero independiente hecho a mano
+  (`web/news/covers/<id>-{640,960}.webp` + `<id>-og.jpg`), no derivado automáticamente del
+  array de fotos — para cambiarla hay que regenerar estos 3 ficheros (recorte con
+  ImageMagick, gravity elegido a ojo) y actualizar `p.cover` en news.json (solo afecta al
+  texto alternativo, no a qué fichero se usa).
+- Metadatos Open Graph y URL canónica por noticia (título, resumen, imagen de portada
+  dedicada 1200×630).
+- Sitemap: /news/ y una entrada por noticia.
+- Convención de recursos por noticia: `web/news/covers/<id>-{640,960}.webp` + `<id>-og.jpg`
+  (portadas, se preparan a mano como en Library) y `web/news/photos/<id>/NN-{640,1280,1920}.webp`
+  (fotos de la galería, varios tamaños para `srcset`).
+- Primera noticia: "Noken at the H2X Studio Summit, Hanoi" (3 de diciembre de 2026, Fairmont
+  Hanoi), 8 fotos. Texto EN/VI redactado por Claude a partir de las fotos y de la nota ya
+  guardada sobre el evento; aprobado por Javier el 05-12-2026 tal cual estaba.
+- Comprobado con Playwright: desktop y móvil, EN y VI, home + listado + ficha + lightbox
+  (abrir, anterior/siguiente, cerrar), sin errores de consola ni recursos 404 (vista previa
+  y, el 05-12-2026, también en producción).
+
+Decisiones técnicas tomadas sin consultar (aplicando criterio razonable; a confirmar o
+corregir por Javier):
+- Lightbox simple con navegación anterior/siguiente dentro de las fotos de esa misma
+  noticia (no carrusel entre noticias distintas).
+- Los 3 destacados de home son siempre las 3 noticias más recientes (sin campo `featured`
+  manual); si Javier prefiere elegir a mano cuáles aparecen, es un cambio sencillo.
+- Sin paginación en el listado `/news/` (scroll único); a revisar si el listado crece mucho.
+
+Pendientes de News:
+- Revisión por hablante nativo del texto en vietnamita de la primera noticia.
+- Flujo de publicación de noticias futuras: carpeta decidida en
+  `Javier Carda - Claude/Porcelanosa Vietnam/Marketing/News/<fecha>_<slug>/` con fotos y,
+  opcionalmente, un `notas.txt` (o se dicta el texto en el chat); pendiente de usarlo una
+  segunda vez para confirmar que el flujo es cómodo para Javier.
+- Cómo añadir una noticia nueva: mismo patrón que Library (ver `docs/ARCHITECTURE.md` §11);
+  falta documentar una sección equivalente para News (§12).

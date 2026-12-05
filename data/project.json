@@ -1,0 +1,5033 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "id": "galleria-a1112a",
+    "name": "The Galleria Residences",
+    "unit": "Apartment A11.12A",
+    "kicker": "Interactive material experience",
+    "intro": "Explore the Dry Kitchen, the Dining, the Living Area, the Corridor, the Master Bedroom, the Master Bathroom, the Common Bathroom, the Bedroom and its En-suite Bathroom through the project photography, the construction drawings and the finishes specified for the apartment.",
+    "heroSceneId": "l01",
+    "credits": [
+      {
+        "role": "Interior contractor (per drawing cover)",
+        "name": "AA Decor Corporation",
+        "source": "Drawing set cover, 05-03-2026"
+      },
+      {
+        "role": "Finishes and brassware",
+        "name": "Porcelanosa Grupo (XTONE, XLIGHT, L'Antic Colonial), Noken, Butech",
+        "source": "Specification 03-11-2025"
+      }
+    ],
+    "sources": {
+      "drawings": "260305_A11.22_BAN VE UPDATE.pdf (36 sheets, dated 05-03-2026)",
+      "photography": "Project photography, Sep–Oct 2026",
+      "specification": "Material specification, Porcelanosa & Butech, 03-11-2025"
+    },
+    "location": null
+  },
+  "floors": [
+    {
+      "id": "floor-a1112a",
+      "name": "Apartment level",
+      "plan": {
+        "image": "assets/plan/layout.webp",
+        "width": 1343,
+        "height": 1600,
+        "source": "ID-101 New Layout Plan, SC 1:75",
+        "northUp": null
+      }
+    }
+  ],
+  "spaces": [
+    {
+      "id": "dry-kitchen",
+      "slug": "dry-kitchen",
+      "floorId": "floor-a1112a",
+      "name": "Dry Kitchen",
+      "status": "active",
+      "order": 1,
+      "summary": "Island 2800 × 850 mm (ID-101) facing a full-height run of tall units.",
+      "defaultSceneId": "k01",
+      "planPolygon": [
+        [
+          0.262,
+          0.41
+        ],
+        [
+          0.445,
+          0.41
+        ],
+        [
+          0.445,
+          0.665
+        ],
+        [
+          0.262,
+          0.665
+        ]
+      ],
+      "labelAt": [
+        0.35,
+        0.54
+      ]
+    },
+    {
+      "id": "living-area",
+      "slug": "living-area",
+      "floorId": "floor-a1112a",
+      "name": "Living Area",
+      "status": "active",
+      "order": 3,
+      "summary": "Open living room between the feature TV wall and the glazed façade.",
+      "defaultSceneId": "l01",
+      "planPolygon": [
+        [
+          0.045,
+          0.18
+        ],
+        [
+          0.405,
+          0.18
+        ],
+        [
+          0.405,
+          0.41
+        ],
+        [
+          0.045,
+          0.41
+        ]
+      ],
+      "labelAt": [
+        0.22,
+        0.3
+      ]
+    },
+    {
+      "id": "corridor",
+      "slug": "corridor",
+      "floorId": "floor-a1112a",
+      "name": "Corridor",
+      "status": "active",
+      "order": 4,
+      "summary": "Corridor from the living room towards the master suite, lined with Skins wallpaper.",
+      "defaultSceneId": "c01",
+      "planPolygon": [
+        [
+          0.445,
+          0.385
+        ],
+        [
+          0.655,
+          0.385
+        ],
+        [
+          0.655,
+          0.455
+        ],
+        [
+          0.445,
+          0.455
+        ]
+      ],
+      "labelAt": [
+        0.52,
+        0.432
+      ]
+    },
+    {
+      "id": "master-bedroom",
+      "slug": "master-bedroom",
+      "floorId": "floor-a1112a",
+      "name": "Master Bedroom",
+      "status": "active",
+      "order": 5,
+      "summary": "Corner bedroom with glazing on two sides, herringbone oak floor and a Vendome bed head wall.",
+      "defaultSceneId": "m01",
+      "planPolygon": [
+        [
+          0.655,
+          0.04
+        ],
+        [
+          0.935,
+          0.04
+        ],
+        [
+          0.935,
+          0.335
+        ],
+        [
+          0.655,
+          0.335
+        ]
+      ],
+      "labelAt": [
+        0.755,
+        0.205
+      ]
+    },
+    {
+      "id": "master-bathroom",
+      "slug": "master-bathroom",
+      "floorId": "floor-a1112a",
+      "name": "Master Bathroom",
+      "planLabel": "M. BATHROOM",
+      "status": "active",
+      "order": 6,
+      "summary": "Calacatta Antico bathroom with freestanding bath, walk-in shower and Noken brassware in brushed gold.",
+      "defaultSceneId": "b01",
+      "planPolygon": [
+        [
+          0.452,
+          0.035
+        ],
+        [
+          0.645,
+          0.035
+        ],
+        [
+          0.645,
+          0.245
+        ],
+        [
+          0.452,
+          0.245
+        ]
+      ],
+      "labelAt": [
+        0.548,
+        0.062
+      ]
+    },
+    {
+      "id": "dining",
+      "slug": "dining",
+      "floorId": "floor-a1112a",
+      "name": "Dining",
+      "status": "active",
+      "order": 2,
+      "summary": "Custom dining table detailed by the contractor (ID-711) against the Navona Texture wall, with the full-height cabinet and built-in wine cabinet at the end of the room.",
+      "defaultSceneId": "d01",
+      "planPolygon": [
+        [
+          0.045,
+          0.41
+        ],
+        [
+          0.262,
+          0.41
+        ],
+        [
+          0.262,
+          0.665
+        ],
+        [
+          0.045,
+          0.665
+        ]
+      ],
+      "labelAt": [
+        0.15,
+        0.54
+      ]
+    },
+    {
+      "id": "common-bathroom",
+      "slug": "common-bathroom",
+      "floorId": "floor-a1112a",
+      "name": "Common Bathroom",
+      "planLabel": "BATHROOM",
+      "status": "active",
+      "order": 7,
+      "summary": "Taranto Bianco walls and floor, a copper Gravity mosaic in the shower and Noken fittings in brushed titanium.",
+      "defaultSceneId": "cb01",
+      "planPolygon": [
+        [
+          0.443,
+          0.455
+        ],
+        [
+          0.567,
+          0.455
+        ],
+        [
+          0.567,
+          0.612
+        ],
+        [
+          0.443,
+          0.612
+        ]
+      ],
+      "labelAt": [
+        0.52,
+        0.505
+      ]
+    },
+    {
+      "id": "bedroom",
+      "slug": "bedroom",
+      "floorId": "floor-a1112a",
+      "name": "Bedroom",
+      "planLabel": "BEDROOM",
+      "status": "active",
+      "order": 8,
+      "summary": "Treccia Natural walls with a Deco Treccia leaf pattern behind the bed, on a Nobu Arce wood-look floor.",
+      "defaultSceneId": "bd01",
+      "planPolygon": [
+        [
+          0.585,
+          0.7
+        ],
+        [
+          0.925,
+          0.7
+        ],
+        [
+          0.925,
+          0.885
+        ],
+        [
+          0.585,
+          0.885
+        ]
+      ],
+      "labelAt": [
+        0.75,
+        0.72
+      ]
+    },
+    {
+      "id": "ensuite-bathroom",
+      "slug": "ensuite-bathroom",
+      "floorId": "floor-a1112a",
+      "name": "En-suite Bathroom",
+      "planLabel": "EN-SUITE",
+      "status": "active",
+      "order": 9,
+      "summary": "Cancun Caliza walls and floor, a Sphere Copper mosaic in the shower and Noken Oxo fittings in matt black.",
+      "defaultSceneId": "eb01",
+      "planPolygon": [
+        [
+          0.445,
+          0.615
+        ],
+        [
+          0.565,
+          0.615
+        ],
+        [
+          0.565,
+          0.785
+        ],
+        [
+          0.445,
+          0.785
+        ]
+      ],
+      "labelAt": [
+        0.505,
+        0.64
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "k01",
+      "slug": "view-01",
+      "spaceId": "dry-kitchen",
+      "order": 1,
+      "title": "Island and tall units",
+      "image": {
+        "base": "assets/scenes/k01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 4639
+      },
+      "sourceFile": "Galleria-1977.JPG",
+      "alt": "Frontal view of the dark stone kitchen island with three copper pendants and a full-height run of dark stone tall units with glass display cabinets.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.205,
+        "y": 0.54,
+        "direction": 90,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "k02",
+      "slug": "view-02",
+      "spaceId": "dry-kitchen",
+      "order": 2,
+      "title": "From the living room",
+      "image": {
+        "base": "assets/scenes/k02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Galleria-1928.JPG",
+      "alt": "View from the living room towards the dry kitchen island, the dining table and the long travertine-look wall with framed drawings.",
+      "focal": {
+        "x": 0.45,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.25,
+        "y": 0.265,
+        "direction": 180,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "k03",
+      "slug": "view-03",
+      "spaceId": "dry-kitchen",
+      "order": 3,
+      "title": "Island towards dining",
+      "image": {
+        "base": "assets/scenes/k03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "MDT_6651.JPG",
+      "alt": "From the end of the island looking towards the dining table, the linear glass pendant and the built-in wine cabinet.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.33,
+        "y": 0.6,
+        "direction": 250,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "k04",
+      "slug": "view-04",
+      "spaceId": "dry-kitchen",
+      "order": 4,
+      "title": "Island worktop detail",
+      "image": {
+        "base": "assets/scenes/k04",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "MDT_6487.JPG",
+      "alt": "Close view of the island worktop with a flush cooktop slot, and the back run with built-in oven and sink.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "viewpoint": {
+        "x": 0.225,
+        "y": 0.555,
+        "direction": 95,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "l01",
+      "slug": "view-01",
+      "spaceId": "living-area",
+      "order": 1,
+      "title": "Sofa wall",
+      "image": {
+        "base": "assets/scenes/l01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8021,
+        "height": 5504
+      },
+      "sourceFile": "Galleria-1908-2.JPG",
+      "alt": "Living room facing the backlit travertine-look wall with two framed city drawings, a cream sectional sofa, a dark stone coffee table and a brass side table.",
+      "focal": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.36,
+        "y": 0.3,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "l02",
+      "slug": "view-02",
+      "spaceId": "living-area",
+      "order": 2,
+      "title": "Façade and TV wall",
+      "image": {
+        "base": "assets/scenes/l02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "MDT_7390.jpg",
+      "alt": "Living room in daylight with the full-height glazing and river view on the left and the grey veined feature wall with TV on the right.",
+      "focal": {
+        "x": 0.55,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.1,
+        "y": 0.395,
+        "direction": 40,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "l03",
+      "slug": "view-03",
+      "spaceId": "living-area",
+      "order": 3,
+      "title": "TV wall towards kitchen",
+      "image": {
+        "base": "assets/scenes/l03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "MDT_6264.jpg",
+      "alt": "The veined feature wall with TV and low base cabinet, with the dark stone kitchen and copper pendants beyond on the right.",
+      "focal": {
+        "x": 0.45,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.1,
+        "y": 0.27,
+        "direction": 100,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "l04",
+      "slug": "view-04",
+      "spaceId": "living-area",
+      "order": 4,
+      "title": "Evening, river view",
+      "image": {
+        "base": "assets/scenes/l04",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 7327,
+        "height": 4944
+      },
+      "sourceFile": "Galleria-2053.JPG",
+      "alt": "Living room at dusk with the sectional sofa, framed drawings and the illuminated cable-stayed bridge seen through the glazing.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.33,
+        "y": 0.385,
+        "direction": 330,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "c01",
+      "slug": "view-01",
+      "spaceId": "corridor",
+      "order": 1,
+      "title": "Into the corridor",
+      "image": {
+        "base": "assets/scenes/c01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 3782,
+        "height": 5197
+      },
+      "sourceFile": "Living & Kitchen/MDT_6277.JPG",
+      "alt": "Corridor seen from the living room: the edge of the veined TV wall on the left, dark kitchen tall units on the right, light wallpapered walls and a large black and white portrait artwork at the end.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.425,
+        "y": 0.415,
+        "direction": 90,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "c02",
+      "slug": "view-02",
+      "spaceId": "corridor",
+      "order": 2,
+      "title": "Afternoon light",
+      "image": {
+        "base": "assets/scenes/c02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5199,
+        "height": 7137
+      },
+      "sourceFile": "Living & Kitchen/MDT_7438.JPG",
+      "alt": "The same corridor in afternoon light, framed by the veined TV wall and its travertine-look base on the left and the dark kitchen tall units with built-in oven on the right.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.385,
+        "y": 0.42,
+        "direction": 88,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "c03",
+      "slug": "view-03",
+      "spaceId": "corridor",
+      "order": 3,
+      "title": "Back to the living room",
+      "image": {
+        "base": "assets/scenes/c03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5080,
+        "height": 6350
+      },
+      "sourceFile": "Living & Kitchen/MDT_7447.JPG",
+      "alt": "From the corridor looking back to the living room: the sofa, a disc table lamp and a framed city drawing on the travertine-look wall, between a dark kitchen column and a light wall.",
+      "focal": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.625,
+        "y": 0.42,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "m01",
+      "slug": "view-01",
+      "spaceId": "master-bedroom",
+      "order": 1,
+      "title": "From the door",
+      "image": {
+        "base": "assets/scenes/m01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Master bedroom/MDT_7000 2.jpg",
+      "alt": "Master bedroom seen from the door: bed with ivory headboard, corner glazing with river view, armchair and brass side table by the window.",
+      "focal": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.675,
+        "y": 0.315,
+        "direction": 35,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "m02",
+      "slug": "view-02",
+      "spaceId": "master-bedroom",
+      "order": 2,
+      "title": "Towards the bridge",
+      "image": {
+        "base": "assets/scenes/m02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Master bedroom/MDT_7080.jpg",
+      "alt": "Bedroom corner with the waved Krion Arco wall, black leather bench, plaid armchair and the cable-stayed bridge through the glazing.",
+      "focal": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.86,
+        "y": 0.3,
+        "direction": 340,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "m03",
+      "slug": "view-03",
+      "spaceId": "master-bedroom",
+      "order": 3,
+      "title": "Bed head wall",
+      "image": {
+        "base": "assets/scenes/m03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Master bedroom/MDT_7097.JPG",
+      "alt": "Vendome porcelain bed head wall behind a quilted ivory bed, with the dressing area beyond.",
+      "focal": {
+        "x": 0.36,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.8,
+        "y": 0.08,
+        "direction": 180,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "m04",
+      "slug": "view-04",
+      "spaceId": "master-bedroom",
+      "order": 4,
+      "title": "Window corner",
+      "image": {
+        "base": "assets/scenes/m04",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Master bedroom/MDT_7010.jpg",
+      "alt": "Window corner with plaid armchair, brass side table and leather bench at the foot of the bed.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "viewpoint": {
+        "x": 0.7,
+        "y": 0.12,
+        "direction": 95,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "m05",
+      "slug": "view-05",
+      "spaceId": "master-bedroom",
+      "order": 5,
+      "title": "Krion Arco wall",
+      "image": {
+        "base": "assets/scenes/m05",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5411,
+        "height": 6763
+      },
+      "sourceFile": "Master bedroom/MDT_7099.JPG",
+      "alt": "Waved Krion Arco wall along the side of the bedroom, armchair and side table, herringbone floor in sunlight.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.88,
+        "y": 0.2,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "b01",
+      "slug": "view-01",
+      "spaceId": "master-bathroom",
+      "order": 1,
+      "title": "Entrance view",
+      "image": {
+        "base": "assets/scenes/b01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Master Bathroom/MDT_7216.jpg",
+      "alt": "Master bathroom from the door: WC wall with gold flush plate on the left, freestanding bath and walk-in shower ahead with the river and bridge beyond, Vendome-clad vanity with gold tap on the right.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.545,
+        "y": 0.27,
+        "direction": 0,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "b02",
+      "slug": "view-02",
+      "spaceId": "master-bathroom",
+      "order": 2,
+      "title": "WC and bath",
+      "image": {
+        "base": "assets/scenes/b02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 7887,
+        "height": 5504
+      },
+      "sourceFile": "Master Bathroom/MDT_6884.jpg",
+      "alt": "Wall-hung WC with gold flush plate and sanitary shower, and the freestanding bath with floor-standing filler in front of the window and the cable-stayed bridge.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.575,
+        "y": 0.235,
+        "direction": 325,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "b03",
+      "slug": "view-03",
+      "spaceId": "master-bathroom",
+      "order": 3,
+      "title": "Freestanding bath",
+      "image": {
+        "base": "assets/scenes/b03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5116,
+        "height": 7674
+      },
+      "sourceFile": "Master Bathroom/MDT_7191.JPG",
+      "alt": "Oval freestanding bath with gold floor-standing filler against a Calacatta Antico wall with a tile shelf, window on the right.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "viewpoint": {
+        "x": 0.57,
+        "y": 0.1,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "b04",
+      "slug": "view-04",
+      "spaceId": "master-bathroom",
+      "order": 4,
+      "title": "Walk-in shower",
+      "image": {
+        "base": "assets/scenes/b04",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5504,
+        "height": 7491
+      },
+      "sourceFile": "Master Bathroom/MDT_6939.JPG",
+      "alt": "Walk-in shower with gold ceiling rain head, thermostatic controls and hand shower on a Calacatta Antico wall, linear floor drain, window on the left.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "viewpoint": {
+        "x": 0.5,
+        "y": 0.1,
+        "direction": 90,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "b05",
+      "slug": "view-05",
+      "spaceId": "master-bathroom",
+      "order": 5,
+      "title": "Vanity",
+      "image": {
+        "base": "assets/scenes/b05",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5140,
+        "height": 6746
+      },
+      "sourceFile": "Master Bathroom/MDT_6857.JPG",
+      "alt": "Vanity clad in Vendome porcelain with two drawers, three-hole gold wall tap and mirror cabinet above.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.53,
+        "y": 0.205,
+        "direction": 90,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "b06",
+      "slug": "view-06",
+      "spaceId": "master-bathroom",
+      "order": 6,
+      "title": "WC wall",
+      "image": {
+        "base": "assets/scenes/b06",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5504,
+        "height": 7132
+      },
+      "sourceFile": "Master Bathroom/MDT_6840.JPG",
+      "alt": "Wall-hung WC with gold flush plate, sanitary shower and roll holder on a striped Calacatta Antico wall with a recessed niche.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.575,
+        "y": 0.205,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "b07",
+      "slug": "view-07",
+      "spaceId": "master-bathroom",
+      "order": 7,
+      "title": "Bath and river view",
+      "image": {
+        "base": "assets/scenes/b07",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Master Bathroom/MDT_7211.jpg",
+      "alt": "Freestanding bath and gold filler beside the full-height window overlooking the river and the cable-stayed bridge.",
+      "focal": {
+        "x": 0.45,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.58,
+        "y": 0.13,
+        "direction": 315,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "d01",
+      "slug": "view-01",
+      "spaceId": "dining",
+      "order": 1,
+      "title": "Table and Navona wall",
+      "image": {
+        "base": "assets/scenes/d01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 7900,
+        "height": 4508
+      },
+      "sourceFile": "Living & Kitchen/MDT_6657.JPG",
+      "alt": "The dining table seen from the kitchen island, in front of the Navona Texture wall with a framed city drawing and the linear glass pendant.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.345,
+        "y": 0.555,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "d02",
+      "slug": "view-02",
+      "spaceId": "dining",
+      "order": 2,
+      "title": "Evening, table set",
+      "image": {
+        "base": "assets/scenes/d02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "Living & Kitchen/Galleria-1703.JPG",
+      "alt": "The dining table set for dinner in the evening, lit by the linear pendant and the vertical light slot, with the dark full-height cabinet and wine cabinet on the left.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.27,
+        "y": 0.43,
+        "direction": 225,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "d03",
+      "slug": "view-03",
+      "spaceId": "dining",
+      "order": 3,
+      "title": "Wine cabinet corner",
+      "image": {
+        "base": "assets/scenes/d03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5166,
+        "height": 6747
+      },
+      "sourceFile": "Living & Kitchen/MDT_6643.JPG",
+      "alt": "End of the dining table with the built-in wine cabinet behind it and the Calacatta Antico floor in the foreground.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.23,
+        "y": 0.6,
+        "direction": 245,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "cb01",
+      "slug": "view-01",
+      "spaceId": "common-bathroom",
+      "order": 1,
+      "title": "From the door",
+      "image": {
+        "base": "assets/scenes/cb01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5504,
+        "height": 8256
+      },
+      "sourceFile": "Common bathroom/MDT_7358.JPG",
+      "alt": "The common bathroom seen through its door: wall-hung WC with a titanium flush button, roll holder, Navona Texture basin with a Lounge Fluid mixer and a mirror cabinet, on Taranto Bianco walls and floor.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.63
+      },
+      "viewpoint": {
+        "x": 0.6,
+        "y": 0.495,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "cb02",
+      "slug": "view-02",
+      "spaceId": "common-bathroom",
+      "order": 2,
+      "title": "Copper mosaic shower",
+      "image": {
+        "base": "assets/scenes/cb02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 4662,
+        "height": 6992
+      },
+      "sourceFile": "Common bathroom/MDT_7376.JPG",
+      "alt": "Walk-in shower with a copper Gravity mosaic on the back wall, a Lounge shower column in brushed titanium and a tile-in linear drain.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.505,
+        "y": 0.54,
+        "direction": 180,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "cb03",
+      "slug": "view-03",
+      "spaceId": "common-bathroom",
+      "order": 3,
+      "title": "Shower column",
+      "image": {
+        "base": "assets/scenes/cb03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5504,
+        "height": 8256
+      },
+      "sourceFile": "Common bathroom/MDT_7378.JPG",
+      "alt": "Lounge thermostatic shower column in brushed titanium on the Deco Taranto relief wall, beside the copper Gravity mosaic.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.485,
+        "y": 0.56,
+        "direction": 215,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "bd01",
+      "slug": "view-01",
+      "spaceId": "bedroom",
+      "order": 1,
+      "title": "Bed and window",
+      "image": {
+        "base": "assets/scenes/bd01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "bedroom/MDT_7233.jpg",
+      "alt": "Bedroom with an upholstered bed against the Deco Treccia leaf wall, Treccia Natural on the side wall and a full-height window to the city.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.68,
+        "y": 0.79,
+        "direction": 90,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "bd02",
+      "slug": "view-02",
+      "spaceId": "bedroom",
+      "order": 2,
+      "title": "Towards the wardrobes",
+      "image": {
+        "base": "assets/scenes/bd02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "bedroom/MDT_7279.JPG",
+      "alt": "Bed head wall in Deco Treccia Natural, full-height wardrobes and the door to the en-suite bathroom.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.88,
+        "y": 0.76,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "bd03",
+      "slug": "view-03",
+      "spaceId": "bedroom",
+      "order": 3,
+      "title": "Deco Treccia wall",
+      "image": {
+        "base": "assets/scenes/bd03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 8256,
+        "height": 5504
+      },
+      "sourceFile": "bedroom/MDT_7261.JPG",
+      "alt": "Close view of the Deco Treccia leaf pattern beside the bed head and a bedside lamp.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "viewpoint": {
+        "x": 0.72,
+        "y": 0.8,
+        "direction": 160,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "eb01",
+      "slug": "view-01",
+      "spaceId": "ensuite-bathroom",
+      "order": 1,
+      "title": "From the bedroom",
+      "image": {
+        "base": "assets/scenes/eb01",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5504,
+        "height": 8256
+      },
+      "sourceFile": "bedroom/MDT_7316.JPG",
+      "alt": "En-suite bathroom seen from the bedroom: Slender countertop basin with an Oxo mixer on Navona Texture, mirror cabinet and Canal Cancun relief.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "viewpoint": {
+        "x": 0.6,
+        "y": 0.74,
+        "direction": 270,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "eb02",
+      "slug": "view-02",
+      "spaceId": "ensuite-bathroom",
+      "order": 2,
+      "title": "Sphere Copper shower",
+      "image": {
+        "base": "assets/scenes/eb02",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5504,
+        "height": 8256
+      },
+      "sourceFile": "bedroom/MDT_7338.JPG",
+      "alt": "Shower with a Sphere Copper mosaic wall, Oxo Cascada shower head, thermostatic control and Minimal hand shower in matt black on Canal Cancun relief.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewpoint": {
+        "x": 0.505,
+        "y": 0.7,
+        "direction": 0,
+        "confidence": "approximate"
+      }
+    },
+    {
+      "id": "eb03",
+      "slug": "view-03",
+      "spaceId": "ensuite-bathroom",
+      "order": 3,
+      "title": "WC wall",
+      "image": {
+        "base": "assets/scenes/eb03",
+        "sizes": [
+          640,
+          1280,
+          2400
+        ],
+        "width": 5125,
+        "height": 8218
+      },
+      "sourceFile": "bedroom/MDT_7350.JPG",
+      "alt": "Wall-hung WC with a black glass flush button, Square sanitary shower and Oxo roll holder on Cancun Caliza walls.",
+      "focal": {
+        "x": 0.5,
+        "y": 0.62
+      },
+      "viewpoint": {
+        "x": 0.505,
+        "y": 0.65,
+        "direction": 180,
+        "confidence": "approximate"
+      }
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "hs-k01-counter",
+      "sceneId": "k01",
+      "type": "MATERIAL",
+      "x": 0.62,
+      "y": 0.665,
+      "label": "Island worktop",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-cladding",
+      "sceneId": "k01",
+      "type": "MATERIAL",
+      "x": 0.36,
+      "y": 0.82,
+      "label": "Island cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-pendant",
+      "sceneId": "k01",
+      "type": "LIGHTING",
+      "x": 0.495,
+      "y": 0.31,
+      "label": "Copper pendants",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-copper"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-tall",
+      "sceneId": "k01",
+      "type": "FURNITURE",
+      "x": 0.62,
+      "y": 0.42,
+      "label": "Tall units with glass display",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-oven",
+      "sceneId": "k01",
+      "type": "PRODUCT",
+      "x": 0.345,
+      "y": 0.54,
+      "label": "Built-in oven",
+      "target": {
+        "kind": "product",
+        "id": "prd-oven"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-tap",
+      "sceneId": "k01",
+      "type": "PRODUCT",
+      "x": 0.558,
+      "y": 0.555,
+      "label": "Sink and tap",
+      "target": {
+        "kind": "product",
+        "id": "prd-sink-tap"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-tl03",
+      "sceneId": "k01",
+      "type": "MATERIAL",
+      "x": 0.13,
+      "y": 0.27,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-wd03",
+      "sceneId": "k01",
+      "type": "MATERIAL",
+      "x": 0.885,
+      "y": 0.5,
+      "label": "Laminate wall finish",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-floor",
+      "sceneId": "k01",
+      "type": "MATERIAL",
+      "x": 0.07,
+      "y": 0.9,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-nav-living",
+      "sceneId": "k01",
+      "type": "NAVIGATION",
+      "x": 0.08,
+      "y": 0.6,
+      "label": "Go to Living Area",
+      "target": {
+        "kind": "scene",
+        "id": "l03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-island",
+      "sceneId": "k02",
+      "type": "MATERIAL",
+      "x": 0.41,
+      "y": 0.7,
+      "label": "Island cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-tall",
+      "sceneId": "k02",
+      "type": "FURNITURE",
+      "x": 0.1,
+      "y": 0.46,
+      "label": "Tall units",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-pendant",
+      "sceneId": "k02",
+      "type": "LIGHTING",
+      "x": 0.33,
+      "y": 0.355,
+      "label": "Copper pendants",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-copper"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-linear",
+      "sceneId": "k02",
+      "type": "LIGHTING",
+      "x": 0.62,
+      "y": 0.43,
+      "label": "Linear dining pendant",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-linear"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-table",
+      "sceneId": "k02",
+      "type": "FURNITURE",
+      "x": 0.6,
+      "y": 0.62,
+      "label": "Dining table",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-tl06",
+      "sceneId": "k02",
+      "type": "MATERIAL",
+      "x": 0.79,
+      "y": 0.3,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-wd03",
+      "sceneId": "k02",
+      "type": "MATERIAL",
+      "x": 0.455,
+      "y": 0.38,
+      "label": "Laminate wall finish",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-floor",
+      "sceneId": "k02",
+      "type": "MATERIAL",
+      "x": 0.22,
+      "y": 0.86,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-sofa",
+      "sceneId": "k02",
+      "type": "FURNITURE",
+      "x": 0.86,
+      "y": 0.8,
+      "label": "Sectional sofa",
+      "target": {
+        "kind": "product",
+        "id": "prd-sofa"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-nav-island",
+      "sceneId": "k02",
+      "type": "NAVIGATION",
+      "x": 0.4,
+      "y": 0.555,
+      "label": "Walk to the island",
+      "target": {
+        "kind": "scene",
+        "id": "k01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-counter",
+      "sceneId": "k03",
+      "type": "MATERIAL",
+      "x": 0.26,
+      "y": 0.8,
+      "label": "Island worktop",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-table",
+      "sceneId": "k03",
+      "type": "FURNITURE",
+      "x": 0.6,
+      "y": 0.6,
+      "label": "Dining table",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-chair",
+      "sceneId": "k03",
+      "type": "FURNITURE",
+      "x": 0.86,
+      "y": 0.74,
+      "label": "Dining chair",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-chair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-linear",
+      "sceneId": "k03",
+      "type": "LIGHTING",
+      "x": 0.43,
+      "y": 0.205,
+      "label": "Linear dining pendant",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-linear"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-tl06",
+      "sceneId": "k03",
+      "type": "MATERIAL",
+      "x": 0.86,
+      "y": 0.3,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-wine",
+      "sceneId": "k03",
+      "type": "PRODUCT",
+      "x": 0.22,
+      "y": 0.34,
+      "label": "Built-in wine cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-wine-cabinet"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-art",
+      "sceneId": "k03",
+      "type": "INFORMATION",
+      "x": 0.66,
+      "y": 0.32,
+      "label": "Framed city drawings",
+      "target": {
+        "kind": "product",
+        "id": "prd-artwork"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k04-counter",
+      "sceneId": "k04",
+      "type": "MATERIAL",
+      "x": 0.3,
+      "y": 0.45,
+      "label": "Island worktop",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k04-cladding",
+      "sceneId": "k04",
+      "type": "MATERIAL",
+      "x": 0.5,
+      "y": 0.8,
+      "label": "Island cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k04-hob",
+      "sceneId": "k04",
+      "type": "PRODUCT",
+      "x": 0.6,
+      "y": 0.555,
+      "label": "Flush cooktop slot",
+      "target": {
+        "kind": "product",
+        "id": "prd-cooktop"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k04-oven",
+      "sceneId": "k04",
+      "type": "PRODUCT",
+      "x": 0.32,
+      "y": 0.13,
+      "label": "Built-in oven",
+      "target": {
+        "kind": "product",
+        "id": "prd-oven"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k04-tap",
+      "sceneId": "k04",
+      "type": "PRODUCT",
+      "x": 0.8,
+      "y": 0.12,
+      "label": "Sink and tap",
+      "target": {
+        "kind": "product",
+        "id": "prd-sink-tap"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k04-base",
+      "sceneId": "k04",
+      "type": "FURNITURE",
+      "x": 0.62,
+      "y": 0.29,
+      "label": "Base units",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k04-floor",
+      "sceneId": "k04",
+      "type": "MATERIAL",
+      "x": 0.035,
+      "y": 0.72,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-tl06",
+      "sceneId": "l01",
+      "type": "MATERIAL",
+      "x": 0.505,
+      "y": 0.4,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-led",
+      "sceneId": "l01",
+      "type": "LIGHTING",
+      "x": 0.252,
+      "y": 0.42,
+      "label": "Recessed LED profile",
+      "target": {
+        "kind": "material",
+        "id": "mat-led-u3535"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-art",
+      "sceneId": "l01",
+      "type": "INFORMATION",
+      "x": 0.385,
+      "y": 0.4,
+      "label": "Framed city drawings",
+      "target": {
+        "kind": "product",
+        "id": "prd-artwork"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-sofa",
+      "sceneId": "l01",
+      "type": "FURNITURE",
+      "x": 0.62,
+      "y": 0.6,
+      "label": "Sectional sofa",
+      "target": {
+        "kind": "product",
+        "id": "prd-sofa"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-coffee",
+      "sceneId": "l01",
+      "type": "FURNITURE",
+      "x": 0.47,
+      "y": 0.82,
+      "label": "Coffee table",
+      "target": {
+        "kind": "product",
+        "id": "prd-coffee-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-side",
+      "sceneId": "l01",
+      "type": "FURNITURE",
+      "x": 0.765,
+      "y": 0.8,
+      "label": "Brass side table",
+      "target": {
+        "kind": "product",
+        "id": "prd-side-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-lamp",
+      "sceneId": "l01",
+      "type": "LIGHTING",
+      "x": 0.3,
+      "y": 0.5,
+      "label": "Table lamp",
+      "target": {
+        "kind": "product",
+        "id": "prd-table-lamp"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-floor",
+      "sceneId": "l01",
+      "type": "MATERIAL",
+      "x": 0.14,
+      "y": 0.86,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-glazing",
+      "sceneId": "l01",
+      "type": "ARCHITECTURE",
+      "x": 0.9,
+      "y": 0.42,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l01-nav-dining",
+      "sceneId": "l01",
+      "type": "NAVIGATION",
+      "x": 0.06,
+      "y": 0.66,
+      "label": "Go to Dining",
+      "target": {
+        "kind": "scene",
+        "id": "d01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-tl03",
+      "sceneId": "l02",
+      "type": "MATERIAL",
+      "x": 0.88,
+      "y": 0.31,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-tv",
+      "sceneId": "l02",
+      "type": "PRODUCT",
+      "x": 0.72,
+      "y": 0.47,
+      "label": "Television",
+      "target": {
+        "kind": "product",
+        "id": "prd-tv"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-base",
+      "sceneId": "l02",
+      "type": "FURNITURE",
+      "x": 0.83,
+      "y": 0.745,
+      "label": "TV base cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-tv-base"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-armchair",
+      "sceneId": "l02",
+      "type": "FURNITURE",
+      "x": 0.545,
+      "y": 0.645,
+      "label": "Lounge armchair",
+      "target": {
+        "kind": "product",
+        "id": "prd-armchair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-sofa",
+      "sceneId": "l02",
+      "type": "FURNITURE",
+      "x": 0.2,
+      "y": 0.78,
+      "label": "Sectional sofa",
+      "target": {
+        "kind": "product",
+        "id": "prd-sofa"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-coffee",
+      "sceneId": "l02",
+      "type": "FURNITURE",
+      "x": 0.5,
+      "y": 0.87,
+      "label": "Coffee table",
+      "target": {
+        "kind": "product",
+        "id": "prd-coffee-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-side",
+      "sceneId": "l02",
+      "type": "FURNITURE",
+      "x": 0.43,
+      "y": 0.73,
+      "label": "Brass side table",
+      "target": {
+        "kind": "product",
+        "id": "prd-side-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-glazing",
+      "sceneId": "l02",
+      "type": "ARCHITECTURE",
+      "x": 0.3,
+      "y": 0.42,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l02-floor",
+      "sceneId": "l02",
+      "type": "MATERIAL",
+      "x": 0.66,
+      "y": 0.84,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-tl03",
+      "sceneId": "l03",
+      "type": "MATERIAL",
+      "x": 0.07,
+      "y": 0.3,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-tv",
+      "sceneId": "l03",
+      "type": "PRODUCT",
+      "x": 0.25,
+      "y": 0.47,
+      "label": "Television",
+      "target": {
+        "kind": "product",
+        "id": "prd-tv"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-base",
+      "sceneId": "l03",
+      "type": "FURNITURE",
+      "x": 0.31,
+      "y": 0.715,
+      "label": "TV base cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-tv-base"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-pendant",
+      "sceneId": "l03",
+      "type": "LIGHTING",
+      "x": 0.78,
+      "y": 0.4,
+      "label": "Copper pendants",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-copper"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-island",
+      "sceneId": "l03",
+      "type": "MATERIAL",
+      "x": 0.73,
+      "y": 0.62,
+      "label": "Island cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-coffee",
+      "sceneId": "l03",
+      "type": "FURNITURE",
+      "x": 0.6,
+      "y": 0.86,
+      "label": "Coffee table",
+      "target": {
+        "kind": "product",
+        "id": "prd-coffee-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-wd03",
+      "sceneId": "l03",
+      "type": "MATERIAL",
+      "x": 0.88,
+      "y": 0.34,
+      "label": "Laminate wall finish",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-floor",
+      "sceneId": "l03",
+      "type": "MATERIAL",
+      "x": 0.12,
+      "y": 0.82,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-nav-kitchen",
+      "sceneId": "l03",
+      "type": "NAVIGATION",
+      "x": 0.58,
+      "y": 0.67,
+      "label": "Go to Dry Kitchen",
+      "target": {
+        "kind": "scene",
+        "id": "k01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-tl06",
+      "sceneId": "l04",
+      "type": "MATERIAL",
+      "x": 0.3,
+      "y": 0.2,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-art",
+      "sceneId": "l04",
+      "type": "INFORMATION",
+      "x": 0.31,
+      "y": 0.44,
+      "label": "Framed city drawings",
+      "target": {
+        "kind": "product",
+        "id": "prd-artwork"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-sofa",
+      "sceneId": "l04",
+      "type": "FURNITURE",
+      "x": 0.26,
+      "y": 0.66,
+      "label": "Sectional sofa",
+      "target": {
+        "kind": "product",
+        "id": "prd-sofa"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-coffee",
+      "sceneId": "l04",
+      "type": "FURNITURE",
+      "x": 0.4,
+      "y": 0.79,
+      "label": "Coffee table",
+      "target": {
+        "kind": "product",
+        "id": "prd-coffee-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-side",
+      "sceneId": "l04",
+      "type": "FURNITURE",
+      "x": 0.64,
+      "y": 0.76,
+      "label": "Brass side table",
+      "target": {
+        "kind": "product",
+        "id": "prd-side-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-armchair",
+      "sceneId": "l04",
+      "type": "FURNITURE",
+      "x": 0.79,
+      "y": 0.72,
+      "label": "Lounge armchair",
+      "target": {
+        "kind": "product",
+        "id": "prd-armchair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-glazing",
+      "sceneId": "l04",
+      "type": "ARCHITECTURE",
+      "x": 0.6,
+      "y": 0.4,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l04-floor",
+      "sceneId": "l04",
+      "type": "MATERIAL",
+      "x": 0.18,
+      "y": 0.92,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k01-backsplash",
+      "sceneId": "k01",
+      "type": "MATERIAL",
+      "x": 0.7,
+      "y": 0.505,
+      "label": "Backsplash",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04a"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-floor",
+      "sceneId": "m01",
+      "type": "MATERIAL",
+      "x": 0.27,
+      "y": 0.86,
+      "label": "Herringbone floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-bed",
+      "sceneId": "m01",
+      "type": "FURNITURE",
+      "x": 0.58,
+      "y": 0.74,
+      "label": "Upholstered bed",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-arm",
+      "sceneId": "m01",
+      "type": "FURNITURE",
+      "x": 0.46,
+      "y": 0.575,
+      "label": "Lounge armchair",
+      "target": {
+        "kind": "product",
+        "id": "prd-armchair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-side",
+      "sceneId": "m01",
+      "type": "FURNITURE",
+      "x": 0.413,
+      "y": 0.62,
+      "label": "Brass side table",
+      "target": {
+        "kind": "product",
+        "id": "prd-side-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-bench",
+      "sceneId": "m01",
+      "type": "FURNITURE",
+      "x": 0.5,
+      "y": 0.645,
+      "label": "Leather bed bench",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed-bench"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-curt",
+      "sceneId": "m01",
+      "type": "FURNITURE",
+      "x": 0.79,
+      "y": 0.45,
+      "label": "Window curtains",
+      "target": {
+        "kind": "product",
+        "id": "prd-curtains"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-glaz",
+      "sceneId": "m01",
+      "type": "ARCHITECTURE",
+      "x": 0.62,
+      "y": 0.42,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m01-tl23",
+      "sceneId": "m01",
+      "type": "MATERIAL",
+      "x": 0.965,
+      "y": 0.28,
+      "label": "Bed head wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl23"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-wave",
+      "sceneId": "m02",
+      "type": "MATERIAL",
+      "x": 0.15,
+      "y": 0.4,
+      "label": "Krion Arco wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-wc01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-curt",
+      "sceneId": "m02",
+      "type": "FURNITURE",
+      "x": 0.395,
+      "y": 0.42,
+      "label": "Window curtains",
+      "target": {
+        "kind": "product",
+        "id": "prd-curtains"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-glaz",
+      "sceneId": "m02",
+      "type": "ARCHITECTURE",
+      "x": 0.63,
+      "y": 0.33,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-arm",
+      "sceneId": "m02",
+      "type": "FURNITURE",
+      "x": 0.79,
+      "y": 0.66,
+      "label": "Lounge armchair",
+      "target": {
+        "kind": "product",
+        "id": "prd-armchair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-side",
+      "sceneId": "m02",
+      "type": "FURNITURE",
+      "x": 0.645,
+      "y": 0.74,
+      "label": "Brass side table",
+      "target": {
+        "kind": "product",
+        "id": "prd-side-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-bench",
+      "sceneId": "m02",
+      "type": "FURNITURE",
+      "x": 0.5,
+      "y": 0.775,
+      "label": "Leather bed bench",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed-bench"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-floor",
+      "sceneId": "m02",
+      "type": "MATERIAL",
+      "x": 0.84,
+      "y": 0.88,
+      "label": "Herringbone floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m02-bed",
+      "sceneId": "m02",
+      "type": "FURNITURE",
+      "x": 0.22,
+      "y": 0.88,
+      "label": "Upholstered bed",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m03-tl23",
+      "sceneId": "m03",
+      "type": "MATERIAL",
+      "x": 0.34,
+      "y": 0.22,
+      "label": "Bed head wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl23"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m03-bed",
+      "sceneId": "m03",
+      "type": "FURNITURE",
+      "x": 0.2,
+      "y": 0.6,
+      "label": "Upholstered bed",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m03-lamp",
+      "sceneId": "m03",
+      "type": "LIGHTING",
+      "x": 0.483,
+      "y": 0.565,
+      "label": "Bedside lamp",
+      "target": {
+        "kind": "product",
+        "id": "prd-bedside-lamp"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m03-wave",
+      "sceneId": "m03",
+      "type": "MATERIAL",
+      "x": 0.86,
+      "y": 0.45,
+      "label": "Krion Arco wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-wc01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m03-floor",
+      "sceneId": "m03",
+      "type": "MATERIAL",
+      "x": 0.62,
+      "y": 0.72,
+      "label": "Herringbone floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-glaz",
+      "sceneId": "m04",
+      "type": "ARCHITECTURE",
+      "x": 0.13,
+      "y": 0.4,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-arm",
+      "sceneId": "m04",
+      "type": "FURNITURE",
+      "x": 0.34,
+      "y": 0.64,
+      "label": "Lounge armchair",
+      "target": {
+        "kind": "product",
+        "id": "prd-armchair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-side",
+      "sceneId": "m04",
+      "type": "FURNITURE",
+      "x": 0.46,
+      "y": 0.73,
+      "label": "Brass side table",
+      "target": {
+        "kind": "product",
+        "id": "prd-side-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-bench",
+      "sceneId": "m04",
+      "type": "FURNITURE",
+      "x": 0.6,
+      "y": 0.8,
+      "label": "Leather bed bench",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed-bench"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-floor",
+      "sceneId": "m04",
+      "type": "MATERIAL",
+      "x": 0.4,
+      "y": 0.9,
+      "label": "Herringbone floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-curt",
+      "sceneId": "m04",
+      "type": "FURNITURE",
+      "x": 0.86,
+      "y": 0.4,
+      "label": "Window curtains",
+      "target": {
+        "kind": "product",
+        "id": "prd-curtains"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-bed",
+      "sceneId": "m04",
+      "type": "FURNITURE",
+      "x": 0.82,
+      "y": 0.8,
+      "label": "Upholstered bed",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m04-tl23",
+      "sceneId": "m04",
+      "type": "MATERIAL",
+      "x": 0.97,
+      "y": 0.38,
+      "label": "Bed head wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl23"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m05-wave",
+      "sceneId": "m05",
+      "type": "MATERIAL",
+      "x": 0.4,
+      "y": 0.45,
+      "label": "Krion Arco wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-wc01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m05-arm",
+      "sceneId": "m05",
+      "type": "FURNITURE",
+      "x": 0.68,
+      "y": 0.64,
+      "label": "Lounge armchair",
+      "target": {
+        "kind": "product",
+        "id": "prd-armchair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m05-side",
+      "sceneId": "m05",
+      "type": "FURNITURE",
+      "x": 0.515,
+      "y": 0.7,
+      "label": "Brass side table",
+      "target": {
+        "kind": "product",
+        "id": "prd-side-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m05-bench",
+      "sceneId": "m05",
+      "type": "FURNITURE",
+      "x": 0.3,
+      "y": 0.88,
+      "label": "Leather bed bench",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed-bench"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m05-floor",
+      "sceneId": "m05",
+      "type": "MATERIAL",
+      "x": 0.75,
+      "y": 0.88,
+      "label": "Herringbone floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-wd01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m05-curt",
+      "sceneId": "m05",
+      "type": "FURNITURE",
+      "x": 0.86,
+      "y": 0.5,
+      "label": "Window curtains",
+      "target": {
+        "kind": "product",
+        "id": "prd-curtains"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-m05-bed",
+      "sceneId": "m05",
+      "type": "FURNITURE",
+      "x": 0.1,
+      "y": 0.82,
+      "label": "Upholstered bed",
+      "target": {
+        "kind": "product",
+        "id": "prd-bed"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-wp01",
+      "sceneId": "c01",
+      "type": "MATERIAL",
+      "x": 0.255,
+      "y": 0.42,
+      "label": "Skins wallpaper",
+      "target": {
+        "kind": "material",
+        "id": "mat-wp01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-wp01b",
+      "sceneId": "c01",
+      "type": "MATERIAL",
+      "x": 0.735,
+      "y": 0.4,
+      "label": "Skins wallpaper",
+      "target": {
+        "kind": "material",
+        "id": "mat-wp01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-art",
+      "sceneId": "c01",
+      "type": "INFORMATION",
+      "x": 0.51,
+      "y": 0.47,
+      "label": "Portrait artwork",
+      "target": {
+        "kind": "product",
+        "id": "prd-corridor-art"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-tl03",
+      "sceneId": "c01",
+      "type": "MATERIAL",
+      "x": 0.07,
+      "y": 0.24,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-tall",
+      "sceneId": "c01",
+      "type": "FURNITURE",
+      "x": 0.92,
+      "y": 0.25,
+      "label": "Kitchen tall units",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-oven",
+      "sceneId": "c01",
+      "type": "PRODUCT",
+      "x": 0.93,
+      "y": 0.49,
+      "label": "Built-in oven",
+      "target": {
+        "kind": "product",
+        "id": "prd-oven"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-tvbase",
+      "sceneId": "c01",
+      "type": "FURNITURE",
+      "x": 0.08,
+      "y": 0.86,
+      "label": "TV base cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-tv-base"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-floor",
+      "sceneId": "c01",
+      "type": "MATERIAL",
+      "x": 0.5,
+      "y": 0.92,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-nav-mb",
+      "sceneId": "c01",
+      "type": "NAVIGATION",
+      "x": 0.325,
+      "y": 0.6,
+      "label": "Go to Master Bedroom",
+      "target": {
+        "kind": "scene",
+        "id": "m01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c01-nav-back",
+      "sceneId": "c01",
+      "type": "NAVIGATION",
+      "x": 0.5,
+      "y": 0.79,
+      "label": "Walk down the corridor",
+      "target": {
+        "kind": "scene",
+        "id": "c03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-wp01",
+      "sceneId": "c02",
+      "type": "MATERIAL",
+      "x": 0.315,
+      "y": 0.42,
+      "label": "Skins wallpaper",
+      "target": {
+        "kind": "material",
+        "id": "mat-wp01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-wp01b",
+      "sceneId": "c02",
+      "type": "MATERIAL",
+      "x": 0.665,
+      "y": 0.42,
+      "label": "Skins wallpaper",
+      "target": {
+        "kind": "material",
+        "id": "mat-wp01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-art",
+      "sceneId": "c02",
+      "type": "INFORMATION",
+      "x": 0.51,
+      "y": 0.44,
+      "label": "Portrait artwork",
+      "target": {
+        "kind": "product",
+        "id": "prd-corridor-art"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-tl03",
+      "sceneId": "c02",
+      "type": "MATERIAL",
+      "x": 0.12,
+      "y": 0.3,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-tvbase",
+      "sceneId": "c02",
+      "type": "FURNITURE",
+      "x": 0.12,
+      "y": 0.76,
+      "label": "TV base cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-tv-base"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-tall",
+      "sceneId": "c02",
+      "type": "FURNITURE",
+      "x": 0.86,
+      "y": 0.2,
+      "label": "Kitchen tall units",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-oven",
+      "sceneId": "c02",
+      "type": "PRODUCT",
+      "x": 0.9,
+      "y": 0.52,
+      "label": "Built-in oven",
+      "target": {
+        "kind": "product",
+        "id": "prd-oven"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-island",
+      "sceneId": "c02",
+      "type": "MATERIAL",
+      "x": 0.95,
+      "y": 0.8,
+      "label": "Island cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-floor",
+      "sceneId": "c02",
+      "type": "MATERIAL",
+      "x": 0.45,
+      "y": 0.93,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c02-nav-mb",
+      "sceneId": "c02",
+      "type": "NAVIGATION",
+      "x": 0.375,
+      "y": 0.56,
+      "label": "Go to Master Bedroom",
+      "target": {
+        "kind": "scene",
+        "id": "m01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-wp01",
+      "sceneId": "c03",
+      "type": "MATERIAL",
+      "x": 0.07,
+      "y": 0.36,
+      "label": "Skins wallpaper",
+      "target": {
+        "kind": "material",
+        "id": "mat-wp01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-tall",
+      "sceneId": "c03",
+      "type": "FURNITURE",
+      "x": 0.21,
+      "y": 0.3,
+      "label": "Kitchen tall units",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-tl06",
+      "sceneId": "c03",
+      "type": "MATERIAL",
+      "x": 0.41,
+      "y": 0.33,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-art",
+      "sceneId": "c03",
+      "type": "INFORMATION",
+      "x": 0.6,
+      "y": 0.44,
+      "label": "Framed city drawings",
+      "target": {
+        "kind": "product",
+        "id": "prd-artwork"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-lamp",
+      "sceneId": "c03",
+      "type": "LIGHTING",
+      "x": 0.47,
+      "y": 0.565,
+      "label": "Table lamp",
+      "target": {
+        "kind": "product",
+        "id": "prd-table-lamp"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-sofa",
+      "sceneId": "c03",
+      "type": "FURNITURE",
+      "x": 0.7,
+      "y": 0.63,
+      "label": "Sectional sofa",
+      "target": {
+        "kind": "product",
+        "id": "prd-sofa"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-floor",
+      "sceneId": "c03",
+      "type": "MATERIAL",
+      "x": 0.66,
+      "y": 0.9,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-c03-nav-living",
+      "sceneId": "c03",
+      "type": "NAVIGATION",
+      "x": 0.5,
+      "y": 0.78,
+      "label": "Go to Living Area",
+      "target": {
+        "kind": "scene",
+        "id": "l01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-l03-nav-corridor",
+      "sceneId": "l03",
+      "type": "NAVIGATION",
+      "x": 0.49,
+      "y": 0.48,
+      "label": "Go to Corridor",
+      "target": {
+        "kind": "scene",
+        "id": "c01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-tono",
+      "sceneId": "b01",
+      "type": "PRODUCT",
+      "x": 0.08,
+      "y": 0.6,
+      "label": "Flush button",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-tono"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-roll",
+      "sceneId": "b01",
+      "type": "PRODUCT",
+      "x": 0.215,
+      "y": 0.81,
+      "label": "Roll holder",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-rollholder"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-tl14",
+      "sceneId": "b01",
+      "type": "MATERIAL",
+      "x": 0.12,
+      "y": 0.15,
+      "label": "Striped wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl14"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-bath",
+      "sceneId": "b01",
+      "type": "PRODUCT",
+      "x": 0.31,
+      "y": 0.71,
+      "label": "Freestanding bathtub",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-bathtub"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-filler",
+      "sceneId": "b01",
+      "type": "PRODUCT",
+      "x": 0.405,
+      "y": 0.6,
+      "label": "Bath shower mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-cross-bath"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-rondo",
+      "sceneId": "b01",
+      "type": "PRODUCT",
+      "x": 0.587,
+      "y": 0.168,
+      "label": "Rain shower head",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-rondo"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-thermo",
+      "sceneId": "b01",
+      "type": "PRODUCT",
+      "x": 0.67,
+      "y": 0.53,
+      "label": "Thermostatic shower control",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-thermo"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-tl13",
+      "sceneId": "b01",
+      "type": "MATERIAL",
+      "x": 0.695,
+      "y": 0.37,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl13"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-drain",
+      "sceneId": "b01",
+      "type": "MATERIAL",
+      "x": 0.61,
+      "y": 0.74,
+      "label": "Linear drain",
+      "target": {
+        "kind": "material",
+        "id": "mat-butech-drain80"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-vanity",
+      "sceneId": "b01",
+      "type": "MATERIAL",
+      "x": 0.75,
+      "y": 0.83,
+      "label": "Vanity cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl23"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-basin",
+      "sceneId": "b01",
+      "type": "PRODUCT",
+      "x": 0.915,
+      "y": 0.63,
+      "label": "Basin mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-cross-basin"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-floor",
+      "sceneId": "b01",
+      "type": "MATERIAL",
+      "x": 0.52,
+      "y": 0.9,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl12"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-glaz",
+      "sceneId": "b01",
+      "type": "ARCHITECTURE",
+      "x": 0.48,
+      "y": 0.33,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-tono",
+      "sceneId": "b02",
+      "type": "PRODUCT",
+      "x": 0.26,
+      "y": 0.34,
+      "label": "Flush button",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-tono"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-bidet",
+      "sceneId": "b02",
+      "type": "PRODUCT",
+      "x": 0.17,
+      "y": 0.54,
+      "label": "Sanitary shower",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-bidet"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-roll",
+      "sceneId": "b02",
+      "type": "PRODUCT",
+      "x": 0.37,
+      "y": 0.565,
+      "label": "Roll holder",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-rollholder"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-wc",
+      "sceneId": "b02",
+      "type": "PRODUCT",
+      "x": 0.33,
+      "y": 0.72,
+      "label": "Wall-hung WC",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-lounge"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-tl14",
+      "sceneId": "b02",
+      "type": "MATERIAL",
+      "x": 0.36,
+      "y": 0.44,
+      "label": "Striped wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl14"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-bath",
+      "sceneId": "b02",
+      "type": "PRODUCT",
+      "x": 0.5,
+      "y": 0.62,
+      "label": "Freestanding bathtub",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-bathtub"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-filler",
+      "sceneId": "b02",
+      "type": "PRODUCT",
+      "x": 0.575,
+      "y": 0.52,
+      "label": "Bath shower mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-cross-bath"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-floor",
+      "sceneId": "b02",
+      "type": "MATERIAL",
+      "x": 0.6,
+      "y": 0.86,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl12"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b02-glaz",
+      "sceneId": "b02",
+      "type": "ARCHITECTURE",
+      "x": 0.74,
+      "y": 0.28,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b03-bath",
+      "sceneId": "b03",
+      "type": "PRODUCT",
+      "x": 0.45,
+      "y": 0.78,
+      "label": "Freestanding bathtub",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-bathtub"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b03-filler",
+      "sceneId": "b03",
+      "type": "PRODUCT",
+      "x": 0.86,
+      "y": 0.6,
+      "label": "Bath shower mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-cross-bath"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b03-tl14",
+      "sceneId": "b03",
+      "type": "MATERIAL",
+      "x": 0.35,
+      "y": 0.3,
+      "label": "Striped wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl14"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b03-shelf",
+      "sceneId": "b03",
+      "type": "MATERIAL",
+      "x": 0.42,
+      "y": 0.535,
+      "label": "Tile shelf",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl13"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b03-floor",
+      "sceneId": "b03",
+      "type": "MATERIAL",
+      "x": 0.3,
+      "y": 0.93,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl12"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b03-glaz",
+      "sceneId": "b03",
+      "type": "ARCHITECTURE",
+      "x": 0.94,
+      "y": 0.35,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b04-rondo",
+      "sceneId": "b04",
+      "type": "PRODUCT",
+      "x": 0.51,
+      "y": 0.07,
+      "label": "Rain shower head",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-rondo"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b04-hand",
+      "sceneId": "b04",
+      "type": "PRODUCT",
+      "x": 0.445,
+      "y": 0.6,
+      "label": "Hand shower set",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-handshower"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b04-thermo",
+      "sceneId": "b04",
+      "type": "PRODUCT",
+      "x": 0.565,
+      "y": 0.545,
+      "label": "Thermostatic shower control",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-thermo"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b04-tl13",
+      "sceneId": "b04",
+      "type": "MATERIAL",
+      "x": 0.68,
+      "y": 0.3,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl13"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b04-drain",
+      "sceneId": "b04",
+      "type": "MATERIAL",
+      "x": 0.55,
+      "y": 0.855,
+      "label": "Linear drain",
+      "target": {
+        "kind": "material",
+        "id": "mat-butech-drain80"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b04-floor",
+      "sceneId": "b04",
+      "type": "MATERIAL",
+      "x": 0.45,
+      "y": 0.94,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl12"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b04-glaz",
+      "sceneId": "b04",
+      "type": "ARCHITECTURE",
+      "x": 0.06,
+      "y": 0.45,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b05-basin",
+      "sceneId": "b05",
+      "type": "PRODUCT",
+      "x": 0.48,
+      "y": 0.37,
+      "label": "Basin mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-cross-basin"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b05-vanity",
+      "sceneId": "b05",
+      "type": "MATERIAL",
+      "x": 0.5,
+      "y": 0.72,
+      "label": "Vanity cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl23"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b05-tl13",
+      "sceneId": "b05",
+      "type": "MATERIAL",
+      "x": 0.9,
+      "y": 0.45,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl13"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b05-floor",
+      "sceneId": "b05",
+      "type": "MATERIAL",
+      "x": 0.55,
+      "y": 0.93,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl12"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b06-tono",
+      "sceneId": "b06",
+      "type": "PRODUCT",
+      "x": 0.6,
+      "y": 0.41,
+      "label": "Flush button",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-tono"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b06-bidet",
+      "sceneId": "b06",
+      "type": "PRODUCT",
+      "x": 0.465,
+      "y": 0.55,
+      "label": "Sanitary shower",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-bidet"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b06-wc",
+      "sceneId": "b06",
+      "type": "PRODUCT",
+      "x": 0.48,
+      "y": 0.78,
+      "label": "Wall-hung WC",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-lounge"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b06-roll",
+      "sceneId": "b06",
+      "type": "PRODUCT",
+      "x": 0.8,
+      "y": 0.645,
+      "label": "Roll holder",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-rollholder"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b06-tl14",
+      "sceneId": "b06",
+      "type": "MATERIAL",
+      "x": 0.87,
+      "y": 0.45,
+      "label": "Striped wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl14"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b06-floor",
+      "sceneId": "b06",
+      "type": "MATERIAL",
+      "x": 0.25,
+      "y": 0.93,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl12"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b07-bath",
+      "sceneId": "b07",
+      "type": "PRODUCT",
+      "x": 0.2,
+      "y": 0.82,
+      "label": "Freestanding bathtub",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-bathtub"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b07-filler",
+      "sceneId": "b07",
+      "type": "PRODUCT",
+      "x": 0.475,
+      "y": 0.68,
+      "label": "Bath shower mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-cross-bath"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b07-tl14",
+      "sceneId": "b07",
+      "type": "MATERIAL",
+      "x": 0.12,
+      "y": 0.3,
+      "label": "Striped wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl14"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b07-shelf",
+      "sceneId": "b07",
+      "type": "MATERIAL",
+      "x": 0.3,
+      "y": 0.565,
+      "label": "Tile shelf",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl13"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b07-glaz",
+      "sceneId": "b07",
+      "type": "ARCHITECTURE",
+      "x": 0.72,
+      "y": 0.25,
+      "label": "Façade glazing",
+      "target": {
+        "kind": "product",
+        "id": "arc-glazing"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b01-nav-window",
+      "sceneId": "b01",
+      "type": "NAVIGATION",
+      "x": 0.55,
+      "y": 0.63,
+      "label": "Towards the window",
+      "target": {
+        "kind": "scene",
+        "id": "b07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-b07-nav-back",
+      "sceneId": "b07",
+      "type": "NAVIGATION",
+      "x": 0.15,
+      "y": 0.6,
+      "label": "Back to the entrance",
+      "target": {
+        "kind": "scene",
+        "id": "b01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-tl06",
+      "sceneId": "d01",
+      "type": "MATERIAL",
+      "x": 0.22,
+      "y": 0.42,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-art",
+      "sceneId": "d01",
+      "type": "INFORMATION",
+      "x": 0.55,
+      "y": 0.38,
+      "label": "Framed city drawings",
+      "target": {
+        "kind": "product",
+        "id": "prd-artwork"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-linear",
+      "sceneId": "d01",
+      "type": "LIGHTING",
+      "x": 0.33,
+      "y": 0.285,
+      "label": "Linear dining pendant",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-linear"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-tl05",
+      "sceneId": "d01",
+      "type": "MATERIAL",
+      "x": 0.3,
+      "y": 0.675,
+      "label": "Table top porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl05"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-table",
+      "sceneId": "d01",
+      "type": "FURNITURE",
+      "x": 0.8,
+      "y": 0.665,
+      "label": "Dining table",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-chair",
+      "sceneId": "d01",
+      "type": "FURNITURE",
+      "x": 0.4,
+      "y": 0.78,
+      "label": "Dining chair",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-chair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-wine",
+      "sceneId": "d01",
+      "type": "PRODUCT",
+      "x": 0.035,
+      "y": 0.5,
+      "label": "Built-in wine cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-wine-cabinet"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-led",
+      "sceneId": "d01",
+      "type": "LIGHTING",
+      "x": 0.812,
+      "y": 0.45,
+      "label": "Recessed LED profile",
+      "target": {
+        "kind": "material",
+        "id": "mat-led-u3535"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-island",
+      "sceneId": "d01",
+      "type": "MATERIAL",
+      "x": 0.2,
+      "y": 0.92,
+      "label": "Island worktop",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d01-nav-living",
+      "sceneId": "d01",
+      "type": "NAVIGATION",
+      "x": 0.87,
+      "y": 0.3,
+      "label": "Go to Living Area",
+      "target": {
+        "kind": "scene",
+        "id": "l01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-tall",
+      "sceneId": "d02",
+      "type": "FURNITURE",
+      "x": 0.17,
+      "y": 0.33,
+      "label": "Tall cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-wine",
+      "sceneId": "d02",
+      "type": "PRODUCT",
+      "x": 0.3,
+      "y": 0.45,
+      "label": "Built-in wine cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-wine-cabinet"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-linear",
+      "sceneId": "d02",
+      "type": "LIGHTING",
+      "x": 0.4,
+      "y": 0.33,
+      "label": "Linear dining pendant",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-linear"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-art",
+      "sceneId": "d02",
+      "type": "INFORMATION",
+      "x": 0.62,
+      "y": 0.44,
+      "label": "Framed city drawings",
+      "target": {
+        "kind": "product",
+        "id": "prd-artwork"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-tl06",
+      "sceneId": "d02",
+      "type": "MATERIAL",
+      "x": 0.8,
+      "y": 0.35,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-led",
+      "sceneId": "d02",
+      "type": "LIGHTING",
+      "x": 0.89,
+      "y": 0.55,
+      "label": "Recessed LED profile",
+      "target": {
+        "kind": "material",
+        "id": "mat-led-u3535"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-tl05",
+      "sceneId": "d02",
+      "type": "MATERIAL",
+      "x": 0.66,
+      "y": 0.645,
+      "label": "Table top porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl05"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-table",
+      "sceneId": "d02",
+      "type": "FURNITURE",
+      "x": 0.55,
+      "y": 0.8,
+      "label": "Dining table",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-chair",
+      "sceneId": "d02",
+      "type": "FURNITURE",
+      "x": 0.79,
+      "y": 0.72,
+      "label": "Dining chair",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-chair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-island",
+      "sceneId": "d02",
+      "type": "MATERIAL",
+      "x": 0.25,
+      "y": 0.68,
+      "label": "Island worktop",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-cladding",
+      "sceneId": "d02",
+      "type": "MATERIAL",
+      "x": 0.25,
+      "y": 0.9,
+      "label": "Island cladding",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl04b"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-floor",
+      "sceneId": "d02",
+      "type": "MATERIAL",
+      "x": 0.92,
+      "y": 0.95,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d02-nav-kitchen",
+      "sceneId": "d02",
+      "type": "NAVIGATION",
+      "x": 0.07,
+      "y": 0.6,
+      "label": "Go to Dry Kitchen",
+      "target": {
+        "kind": "scene",
+        "id": "k01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-tall",
+      "sceneId": "d03",
+      "type": "FURNITURE",
+      "x": 0.05,
+      "y": 0.25,
+      "label": "Tall cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-kitchen-cabinetry"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-wine",
+      "sceneId": "d03",
+      "type": "PRODUCT",
+      "x": 0.18,
+      "y": 0.3,
+      "label": "Built-in wine cabinet",
+      "target": {
+        "kind": "product",
+        "id": "prd-wine-cabinet"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-linear",
+      "sceneId": "d03",
+      "type": "LIGHTING",
+      "x": 0.35,
+      "y": 0.175,
+      "label": "Linear dining pendant",
+      "target": {
+        "kind": "product",
+        "id": "prd-pendant-linear"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-art",
+      "sceneId": "d03",
+      "type": "INFORMATION",
+      "x": 0.8,
+      "y": 0.28,
+      "label": "Framed city drawings",
+      "target": {
+        "kind": "product",
+        "id": "prd-artwork"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-tl06",
+      "sceneId": "d03",
+      "type": "MATERIAL",
+      "x": 0.5,
+      "y": 0.33,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-tl05",
+      "sceneId": "d03",
+      "type": "MATERIAL",
+      "x": 0.55,
+      "y": 0.485,
+      "label": "Table top porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl05"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-table",
+      "sceneId": "d03",
+      "type": "FURNITURE",
+      "x": 0.43,
+      "y": 0.68,
+      "label": "Dining table",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-table"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-chair",
+      "sceneId": "d03",
+      "type": "FURNITURE",
+      "x": 0.75,
+      "y": 0.6,
+      "label": "Dining chair",
+      "target": {
+        "kind": "product",
+        "id": "prd-dining-chair"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-d03-floor",
+      "sceneId": "d03",
+      "type": "MATERIAL",
+      "x": 0.5,
+      "y": 0.9,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl07"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k02-nav-dining",
+      "sceneId": "k02",
+      "type": "NAVIGATION",
+      "x": 0.64,
+      "y": 0.8,
+      "label": "Go to Dining",
+      "target": {
+        "kind": "scene",
+        "id": "d02"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-k03-nav-dining",
+      "sceneId": "k03",
+      "type": "NAVIGATION",
+      "x": 0.47,
+      "y": 0.6,
+      "label": "Go to Dining",
+      "target": {
+        "kind": "scene",
+        "id": "d01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-tono",
+      "sceneId": "cb01",
+      "type": "PRODUCT",
+      "x": 0.3,
+      "y": 0.552,
+      "label": "Flush button",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-tono-ti"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-wc",
+      "sceneId": "cb01",
+      "type": "PRODUCT",
+      "x": 0.305,
+      "y": 0.77,
+      "label": "Wall-hung WC",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-lounge"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-roll",
+      "sceneId": "cb01",
+      "type": "PRODUCT",
+      "x": 0.415,
+      "y": 0.695,
+      "label": "Roll holder",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-hotels-roll"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-mixer",
+      "sceneId": "cb01",
+      "type": "PRODUCT",
+      "x": 0.618,
+      "y": 0.585,
+      "label": "Basin mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-lounge-fluid"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-basin",
+      "sceneId": "cb01",
+      "type": "MATERIAL",
+      "x": 0.53,
+      "y": 0.635,
+      "label": "Basin",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-wall",
+      "sceneId": "cb01",
+      "type": "MATERIAL",
+      "x": 0.37,
+      "y": 0.625,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl20"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-floor",
+      "sceneId": "cb01",
+      "type": "MATERIAL",
+      "x": 0.42,
+      "y": 0.85,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl19"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb01-nav-shower",
+      "sceneId": "cb01",
+      "type": "NAVIGATION",
+      "x": 0.56,
+      "y": 0.8,
+      "label": "Go to the shower",
+      "target": {
+        "kind": "scene",
+        "id": "cb02"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-mosaic",
+      "sceneId": "cb02",
+      "type": "MATERIAL",
+      "x": 0.32,
+      "y": 0.45,
+      "label": "Copper mosaic wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl22"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-column",
+      "sceneId": "cb02",
+      "type": "PRODUCT",
+      "x": 0.735,
+      "y": 0.4,
+      "label": "Shower column",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-lounge-column"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-drain",
+      "sceneId": "cb02",
+      "type": "MATERIAL",
+      "x": 0.62,
+      "y": 0.905,
+      "label": "Linear drain",
+      "target": {
+        "kind": "material",
+        "id": "mat-butech-drain60"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-wall",
+      "sceneId": "cb02",
+      "type": "MATERIAL",
+      "x": 0.08,
+      "y": 0.5,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl20"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-relief",
+      "sceneId": "cb02",
+      "type": "MATERIAL",
+      "x": 0.94,
+      "y": 0.86,
+      "label": "Relief wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl21"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-floor",
+      "sceneId": "cb02",
+      "type": "MATERIAL",
+      "x": 0.25,
+      "y": 0.955,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl19"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-nav-column",
+      "sceneId": "cb02",
+      "type": "NAVIGATION",
+      "x": 0.47,
+      "y": 0.74,
+      "label": "Closer to the shower column",
+      "target": {
+        "kind": "scene",
+        "id": "cb03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb02-nav-door",
+      "sceneId": "cb02",
+      "type": "NAVIGATION",
+      "x": 0.24,
+      "y": 0.62,
+      "label": "Back to the door",
+      "target": {
+        "kind": "scene",
+        "id": "cb01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb03-column",
+      "sceneId": "cb03",
+      "type": "PRODUCT",
+      "x": 0.635,
+      "y": 0.55,
+      "label": "Shower column",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-lounge-column"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb03-mosaic",
+      "sceneId": "cb03",
+      "type": "MATERIAL",
+      "x": 0.2,
+      "y": 0.55,
+      "label": "Copper mosaic wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl22"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb03-relief",
+      "sceneId": "cb03",
+      "type": "MATERIAL",
+      "x": 0.52,
+      "y": 0.86,
+      "label": "Relief wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl21"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-cb03-nav-back",
+      "sceneId": "cb03",
+      "type": "NAVIGATION",
+      "x": 0.22,
+      "y": 0.7,
+      "label": "Step back",
+      "target": {
+        "kind": "scene",
+        "id": "cb02"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd01-deco",
+      "sceneId": "bd01",
+      "type": "MATERIAL",
+      "x": 0.82,
+      "y": 0.3,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl24"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd01-wall",
+      "sceneId": "bd01",
+      "type": "MATERIAL",
+      "x": 0.12,
+      "y": 0.4,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl25"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd01-nav-wardrobes",
+      "sceneId": "bd01",
+      "type": "NAVIGATION",
+      "x": 0.1,
+      "y": 0.8,
+      "label": "Turn to the wardrobes",
+      "target": {
+        "kind": "scene",
+        "id": "bd02"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd01-nav-bedside",
+      "sceneId": "bd01",
+      "type": "NAVIGATION",
+      "x": 0.9,
+      "y": 0.52,
+      "label": "Beside the bed",
+      "target": {
+        "kind": "scene",
+        "id": "bd03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd02-deco",
+      "sceneId": "bd02",
+      "type": "MATERIAL",
+      "x": 0.22,
+      "y": 0.3,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl24"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd02-wall",
+      "sceneId": "bd02",
+      "type": "MATERIAL",
+      "x": 0.93,
+      "y": 0.4,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl25"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd02-floor",
+      "sceneId": "bd02",
+      "type": "MATERIAL",
+      "x": 0.86,
+      "y": 0.95,
+      "label": "Floor porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl11"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd02-nav-ensuite",
+      "sceneId": "bd02",
+      "type": "NAVIGATION",
+      "x": 0.8,
+      "y": 0.55,
+      "label": "Go to the en-suite bathroom",
+      "target": {
+        "kind": "scene",
+        "id": "eb01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd02-nav-window",
+      "sceneId": "bd02",
+      "type": "NAVIGATION",
+      "x": 0.08,
+      "y": 0.62,
+      "label": "Towards the window",
+      "target": {
+        "kind": "scene",
+        "id": "bd01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd03-deco",
+      "sceneId": "bd03",
+      "type": "MATERIAL",
+      "x": 0.35,
+      "y": 0.35,
+      "label": "Feature wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl24"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-bd03-nav-back",
+      "sceneId": "bd03",
+      "type": "NAVIGATION",
+      "x": 0.86,
+      "y": 0.82,
+      "label": "Step back",
+      "target": {
+        "kind": "scene",
+        "id": "bd01"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb01-basin",
+      "sceneId": "eb01",
+      "type": "PRODUCT",
+      "x": 0.39,
+      "y": 0.62,
+      "label": "Basin",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-slender"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb01-mixer",
+      "sceneId": "eb01",
+      "type": "PRODUCT",
+      "x": 0.54,
+      "y": 0.615,
+      "label": "Basin mixer",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-oxo-basin"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb01-counter",
+      "sceneId": "eb01",
+      "type": "MATERIAL",
+      "x": 0.3,
+      "y": 0.68,
+      "label": "Countertop",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl06"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb01-relief",
+      "sceneId": "eb01",
+      "type": "MATERIAL",
+      "x": 0.62,
+      "y": 0.55,
+      "label": "Relief wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl17"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb01-floor",
+      "sceneId": "eb01",
+      "type": "MATERIAL",
+      "x": 0.4,
+      "y": 0.9,
+      "label": "Bathroom floor",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl15"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb01-nav-shower",
+      "sceneId": "eb01",
+      "type": "NAVIGATION",
+      "x": 0.55,
+      "y": 0.8,
+      "label": "Go to the shower",
+      "target": {
+        "kind": "scene",
+        "id": "eb02"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb02-mosaic",
+      "sceneId": "eb02",
+      "type": "MATERIAL",
+      "x": 0.67,
+      "y": 0.45,
+      "label": "Copper mosaic wall",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl18"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb02-thermo",
+      "sceneId": "eb02",
+      "type": "PRODUCT",
+      "x": 0.38,
+      "y": 0.55,
+      "label": "Thermostatic shower control",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-oxo-thermo"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb02-head",
+      "sceneId": "eb02",
+      "type": "PRODUCT",
+      "x": 0.38,
+      "y": 0.13,
+      "label": "Rain shower head",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-oxo-cascada"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb02-hand",
+      "sceneId": "eb02",
+      "type": "PRODUCT",
+      "x": 0.52,
+      "y": 0.56,
+      "label": "Hand shower",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-minimal-black"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb02-relief",
+      "sceneId": "eb02",
+      "type": "MATERIAL",
+      "x": 0.25,
+      "y": 0.35,
+      "label": "Relief wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl17"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb02-drain",
+      "sceneId": "eb02",
+      "type": "MATERIAL",
+      "x": 0.53,
+      "y": 0.965,
+      "label": "Linear drain",
+      "target": {
+        "kind": "material",
+        "id": "mat-butech-drain60"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb02-nav-wc",
+      "sceneId": "eb02",
+      "type": "NAVIGATION",
+      "x": 0.22,
+      "y": 0.78,
+      "label": "Turn to the WC",
+      "target": {
+        "kind": "scene",
+        "id": "eb03"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-flush",
+      "sceneId": "eb03",
+      "type": "PRODUCT",
+      "x": 0.505,
+      "y": 0.55,
+      "label": "Flush button",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-glass-flush"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-wc",
+      "sceneId": "eb03",
+      "type": "PRODUCT",
+      "x": 0.5,
+      "y": 0.8,
+      "label": "Wall-hung WC",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-lounge"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-bidet",
+      "sceneId": "eb03",
+      "type": "PRODUCT",
+      "x": 0.36,
+      "y": 0.665,
+      "label": "Sanitary shower",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-square-black"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-roll",
+      "sceneId": "eb03",
+      "type": "PRODUCT",
+      "x": 0.69,
+      "y": 0.69,
+      "label": "Roll holder",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-oxo-roll"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-relief",
+      "sceneId": "eb03",
+      "type": "MATERIAL",
+      "x": 0.52,
+      "y": 0.38,
+      "label": "Relief wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl17"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-wall",
+      "sceneId": "eb03",
+      "type": "MATERIAL",
+      "x": 0.33,
+      "y": 0.45,
+      "label": "Wall porcelain",
+      "target": {
+        "kind": "material",
+        "id": "mat-tl16"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-basin",
+      "sceneId": "eb03",
+      "type": "PRODUCT",
+      "x": 0.93,
+      "y": 0.66,
+      "label": "Basin",
+      "target": {
+        "kind": "product",
+        "id": "prd-n-slender"
+      },
+      "visible": true
+    },
+    {
+      "id": "hs-eb03-nav-bedroom",
+      "sceneId": "eb03",
+      "type": "NAVIGATION",
+      "x": 0.24,
+      "y": 0.8,
+      "label": "Back to the bedroom",
+      "target": {
+        "kind": "scene",
+        "id": "bd02"
+      },
+      "visible": true
+    }
+  ],
+  "guidedTours": [
+    {
+      "id": "intro",
+      "title": "Guided tour",
+      "demo": true,
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Welcome",
+          "text": "DEMO copy. A short walk through the Dry Kitchen and the Living Area, stopping at the main finishes.",
+          "sceneId": "k02"
+        },
+        {
+          "id": "s2",
+          "title": "Dry Kitchen",
+          "text": "DEMO copy. The island and the tall units share the same dark Liem Dark surface.",
+          "sceneId": "k01"
+        },
+        {
+          "id": "s3",
+          "title": "Island worktop",
+          "text": "DEMO copy. Cooktop and controls sit flush in the worktop.",
+          "sceneId": "k04",
+          "hotspotId": "hs-k04-counter"
+        },
+        {
+          "id": "s4",
+          "title": "Floor",
+          "text": "DEMO copy. One large-format porcelain floor runs through kitchen, dining and living.",
+          "sceneId": "k02",
+          "hotspotId": "hs-k02-floor"
+        },
+        {
+          "id": "s-dining",
+          "title": "Dining",
+          "text": "DEMO copy. The custom dining table (ID-711) is topped with polished Liem Dark porcelain, set against the Navona Texture wall.",
+          "sceneId": "d01",
+          "hotspotId": "hs-d01-tl05"
+        },
+        {
+          "id": "s5",
+          "title": "Towards the Living Area",
+          "text": "DEMO copy. The feature wall closes the living room on the kitchen side.",
+          "sceneId": "l03",
+          "hotspotId": "hs-l03-tl03"
+        },
+        {
+          "id": "s6",
+          "title": "Living Area",
+          "text": "DEMO copy. A backlit porcelain wall frames the sofa.",
+          "sceneId": "l01",
+          "hotspotId": "hs-l01-led"
+        },
+        {
+          "id": "s7",
+          "title": "Furniture",
+          "text": "DEMO copy. The coffee table was detailed by the contractor (sheet ID-712).",
+          "sceneId": "l01",
+          "hotspotId": "hs-l01-coffee"
+        },
+        {
+          "id": "s8",
+          "title": "Corridor",
+          "text": "DEMO copy. Skins wallpaper lines the corridor towards the master suite.",
+          "sceneId": "c01",
+          "hotspotId": "hs-c01-wp01"
+        },
+        {
+          "id": "s9",
+          "title": "Master Bedroom",
+          "text": "DEMO copy. Herringbone oak underfoot, a Vendome bed head wall and a waved Krion Arco side wall.",
+          "sceneId": "m03",
+          "hotspotId": "hs-m03-tl23"
+        },
+        {
+          "id": "s10",
+          "title": "Master Bathroom",
+          "text": "DEMO copy. Calacatta Antico on floor and walls, with Noken brassware in brushed gold.",
+          "sceneId": "b01",
+          "hotspotId": "hs-b01-filler"
+        },
+        {
+          "id": "s11",
+          "title": "Evening",
+          "text": "DEMO copy. The same room at dusk.",
+          "sceneId": "l04"
+        }
+      ]
+    }
+  ],
+  "roadmap": {
+    "availableNow": [
+      "Photo viewpoints for Dry Kitchen, Living Area, Corridor, Master Bedroom, Master Bathroom, Common Bathroom, Bedroom and En-suite Bathroom",
+      "Interactive plan with approximate viewpoints",
+      "Hotspots with layers and Discover mode",
+      "Material and product sheets",
+      "Materials library with filters",
+      "Where is it used",
+      "My selection (this browser)",
+      "Compare",
+      "Shareable links",
+      "Guided tour (DEMO copy)",
+      "Hotspot editor"
+    ],
+    "requiresAssets": [
+      "Visual options (alternative countertop, cabinet finish, sofa, flooring): needs rendered or photographed alternatives from the same camera positions",
+      "Before / after: needs pre-works photos from matching positions",
+      "360° panoramas: needs equirectangular captures"
+    ],
+    "future": [
+      "Owner mode (manuals, warranties, invoices, maintenance, internal prices)",
+      "Annotations on elements",
+      "Accounts and shared selections",
+      "Remaining rooms of the apartment (bathrooms 1 and 2, bedroom 1, dressing, foyer)"
+    ]
+  }
+}

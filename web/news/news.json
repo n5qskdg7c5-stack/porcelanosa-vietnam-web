@@ -1,0 +1,149 @@
+{
+  "_help": "Posts of the News page (www.porcelanosavietnam.com/news/): event participation, trade fairs, product news. One entry per post, newest first. Each post gets its own URL at /news/<id>/. Photos: originals live in Marketing/News/<folder>/ on Javier's Mac; this project keeps only the resized web copies, under web/news/photos/<id>/<NN>-{640,1280,1920}.webp. cover: index (0-based) into photos used for the listing thumbnail, the home band and the Open Graph image (web/news/covers/<id>-{640,960}.webp, -og.jpg, made by hand the same way as a library cover). featured posts on the home band are always the most recent 3 (no manual picking, unlike Library).",
+  "posts": [
+    {
+      "id": "2026-12-03-h2x-summit-hanoi",
+      "date": "2026-12-03",
+      "category": {
+        "en": "Event",
+        "vi": "Sự kiện"
+      },
+      "title": {
+        "en": "Noken at the H2X Studio Summit, Hanoi",
+        "vi": "Noken tại Hội nghị thường niên H2X Studio, Hà Nội"
+      },
+      "summary": {
+        "en": "Porcelanosa Vietnam presented Noken bathroom equipment at H2X Studio's Annual Summit “Human × Longevity”, held at the Fairmont Hanoi.",
+        "vi": "Porcelanosa Việt Nam giới thiệu thiết bị phòng tắm Noken tại Hội nghị thường niên “Human × Longevity” do H2X Studio tổ chức tại Fairmont Hà Nội."
+      },
+      "location": {
+        "en": "Fairmont Hanoi",
+        "vi": "Fairmont Hà Nội"
+      },
+      "body": {
+        "en": [
+          "On 3 December, Porcelanosa Vietnam took part in H2X Studio's Annual Summit, “Human × Longevity”, at the Fairmont Hanoi — a gathering of architects, designers and wellness professionals exploring how the built environment supports long-term health and quality of life.",
+          "Noken, Porcelanosa Grupo's bathroom brand, presented a selection of its bathroom equipment to the summit's guests, continuing the conversation between design and wellbeing that runs through the brand's approach to the bathroom."
+        ],
+        "vi": [
+          "Ngày 3 tháng 12, Porcelanosa Việt Nam tham dự Hội nghị thường niên “Human × Longevity” do H2X Studio tổ chức tại khách sạn Fairmont Hà Nội — nơi quy tụ các kiến trúc sư, nhà thiết kế và chuyên gia trong lĩnh vực sức khỏe, cùng trao đổi về vai trò của không gian sống đối với sức khỏe và chất lượng cuộc sống lâu dài.",
+          "Noken, thương hiệu thiết bị phòng tắm của Porcelanosa Grupo, đã giới thiệu đến khách tham dự hội nghị một số sản phẩm phòng tắm tiêu biểu, tiếp nối triết lý kết hợp giữa thiết kế và sức khỏe mà thương hiệu theo đuổi cho không gian phòng tắm."
+        ]
+      },
+      "cover": 3,
+      "photos": [
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/01",
+          "width": 3213,
+          "height": 5712,
+          "sizes": [
+            640,
+            1280,
+            1920
+          ],
+          "alt": {
+            "en": "Arrival at the Fairmont Hanoi, entrance decorated for the summit",
+            "vi": "Lối vào Fairmont Hà Nội được trang trí cho hội nghị"
+          }
+        },
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/02",
+          "width": 3213,
+          "height": 5712,
+          "sizes": [
+            640,
+            1280,
+            1920
+          ],
+          "alt": {
+            "en": "The Noken Porcelanosa Bathrooms display at the summit",
+            "vi": "Khu trưng bày Noken Porcelanosa Bathrooms tại hội nghị"
+          }
+        },
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/03",
+          "width": 3213,
+          "height": 5712,
+          "sizes": [
+            640,
+            1280,
+            1920
+          ],
+          "alt": {
+            "en": "Guests at the Noken Porcelanosa Bathrooms display",
+            "vi": "Khách tham quan khu trưng bày Noken Porcelanosa Bathrooms"
+          }
+        },
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/08",
+          "width": 2048,
+          "height": 1365,
+          "sizes": [
+            640,
+            1280,
+            1920
+          ],
+          "alt": {
+            "en": "At the Noken Porcelanosa Bathrooms display",
+            "vi": "Tại gian trưng bày Noken Porcelanosa Bathrooms"
+          }
+        },
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/04",
+          "width": 3213,
+          "height": 5712,
+          "sizes": [
+            640,
+            1280,
+            1920
+          ],
+          "alt": {
+            "en": "Porcelanosa Vietnam's seat at the “Human × Longevity” summit",
+            "vi": "Vị trí của Porcelanosa Việt Nam tại hội nghị “Human × Longevity”"
+          }
+        },
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/05",
+          "width": 1080,
+          "height": 1920,
+          "sizes": [
+            640,
+            1080
+          ],
+          "alt": {
+            "en": "Panel discussion at the H2X Studio Annual Summit",
+            "vi": "Phiên thảo luận tại Hội nghị thường niên H2X Studio"
+          }
+        },
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/06",
+          "width": 3213,
+          "height": 5712,
+          "sizes": [
+            640,
+            1280,
+            1920
+          ],
+          "alt": {
+            "en": "The summit's main session at the Fairmont Hanoi",
+            "vi": "Phiên họp chính của hội nghị tại Fairmont Hà Nội"
+          }
+        },
+        {
+          "base": "photos/2026-12-03-h2x-summit-hanoi/07",
+          "width": 3213,
+          "height": 5712,
+          "sizes": [
+            640,
+            1280,
+            1920
+          ],
+          "alt": {
+            "en": "The Fairmont Hanoi by night",
+            "vi": "Fairmont Hà Nội về đêm"
+          }
+        }
+      ]
+    }
+  ]
+}

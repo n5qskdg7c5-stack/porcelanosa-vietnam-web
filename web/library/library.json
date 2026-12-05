@@ -1,0 +1,29 @@
+{
+  "_help": "Publications of the Library page (www.porcelanosavietnam.com/library/). One entry per publication, newest first. kind: interactive (folder with an HTML entry page, optional PDF) | pdf (PDF only) | external (link to another site). Files live in web/library/pubs/<id>/ and are copied as they are to /library/<id>/. Covers: web/library/covers/<id>-480.webp, -960.webp (portrait). featured: shown large and on the home page. Never put price lists or internal documents here: the build stops if it finds one. back: optional, for interactive publications — adds a \"Library\" link back to /library/ right after the given HTML (must appear exactly once in the entry page; the build stops otherwise). The source files are not changed.",
+  "publications": [
+    {
+      "id": "stock-catalogue-asia-2026",
+      "kind": "interactive",
+      "featured": true,
+      "publisher": "PORCELANOSA Grupo",
+      "year": 2026,
+      "title": "Stock Catalogue Asia 2026",
+      "summary": {
+        "en": "The Porcelanosa Grupo stock range for Asia: floor and wall coverings, solid surface, porcelain slabs and bathroom. Search by series, format or product code and build your own selection.",
+        "vi": "Danh mục sản phẩm có sẵn của Porcelanosa Grupo cho thị trường châu Á: gạch ốp lát, bề mặt đặc, tấm sứ khổ lớn và thiết bị phòng tắm. Tìm theo dòng sản phẩm, kích thước hoặc mã sản phẩm và tạo danh sách lựa chọn của riêng bạn."
+      },
+      "language": "en",
+      "pages": 124,
+      "cover": {
+        "base": "covers/stock-catalogue-asia-2026",
+        "width": 1473,
+        "height": 1928
+      },
+      "entry": "index.html",
+      "pdf": "PG_2026_CAT_ASIA_EN.pdf",
+      "back": {
+        "after": "<header class=\"top\" id=\"top\">\n  <div class=\"wrap\">"
+      }
+    }
+  ]
+}

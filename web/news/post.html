@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{OG_TITLE}} · News · Porcelanosa Vietnam</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{OG_DESC}}">
+<link rel="canonical" href="{{CANONICAL}}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Porcelanosa Vietnam">
+<meta property="og:title" content="{{OG_TITLE}}">
+<meta property="og:description" content="{{OG_DESC}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#24272c">
+<link rel="icon" href="../../brand/favicon.png">
+<link rel="preload" as="font" type="font/woff2" href="../../brand/lato-regular.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../brand/lato-light.woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Shared with the home page: the build copies the home page styles here (one source of truth). */
+{{HOME_CSS}}
+</style>
+</head>
+<body>
+<header class="top is-solid">
+  <div class="wrap">
+    <a class="logo" href="../../index.html" aria-label="Porcelanosa Vietnam"><img src="../../brand/logo-horizontal-slate.png" width="250" height="18" alt="PORCELANOSA Vietnam"></a>
+    <div class="lang" role="group" aria-label="Language" style="margin-left:auto">
+      <button type="button" id="lang-en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-vi" aria-pressed="false">VI</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="post-head">
+    <div class="wrap post-breadcrumb">
+      <a class="post-back u" href="../index.html"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span lang="en">News</span><span lang="vi">Tin tức</span></a>
+    </div>
+    <div class="wrap post-head-grid" data-reveal>
+      <div class="post-head-text">
+        <p class="eyebrow">{{CATEGORY}} · <time datetime="{{DATE_ISO}}"><span lang="en">{{DATE_EN}}</span><span lang="vi">{{DATE_VI}}</span></time>{{LOCATION}}</p>
+        <h1>{{TITLE}}</h1>
+        <p class="lead">{{SUMMARY}}</p>
+      </div>
+      <div class="post-stack">
+{{STACK}}
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="post-body" data-reveal>
+{{BODY}}
+    </div>
+    <div class="post-photos" data-reveal style="--d:.12s">
+{{PHOTOS}}
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="../../brand/logo-horizontal-slate.png" width="195" height="14" alt="PORCELANOSA Vietnam">
+    <span>© 2026 Porcelanosa Vietnam</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lightbox-top"><button type="button" class="lightbox-close" id="lb-close" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+  <div class="lightbox-stage">
+    <button type="button" class="lightbox-nav lightbox-prev" id="lb-prev" aria-label="Previous photo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 3L5 8l5 5"/></svg></button>
+    <img id="lb-img" src="" alt="">
+    <button type="button" class="lightbox-nav lightbox-next" id="lb-next" aria-label="Next photo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3l5 5-5 5"/></svg></button>
+  </div>
+  <p class="lightbox-caption" id="lb-caption"></p>
+</div>
+
+<script>
+{
+  const root = document.documentElement;
+  const buttons = { en: document.getElementById('lang-en'), vi: document.getElementById('lang-vi') };
+  const setLang = (lang) => {
+    root.dataset.lang = lang;
+    root.lang = lang;
+    for (const [id, b] of Object.entries(buttons)) b.setAttribute('aria-pressed', String(id === lang));
+    try { localStorage.setItem('pv.lang', lang); } catch (e) { /* storage unavailable */ }
+    document.dispatchEvent(new CustomEvent('pv-lang-changed'));
+  };
+  let start = 'en';
+  try { start = localStorage.getItem('pv.lang') || ((navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en'); } catch (e) { /* default */ }
+  setLang(start === 'vi' ? 'vi' : 'en');
+  buttons.en.addEventListener('click', () => setLang('en'));
+  buttons.vi.addEventListener('click', () => setLang('vi'));
+}
+{
+  const items = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach((el) => io.observe(el));
+  } else items.forEach((el) => el.classList.add('in'));
+}
+{
+  // lightbox: click a photo to zoom, arrow keys / buttons to move between this post's photos
+  const photos = Array.from(document.querySelectorAll('.post-photo'));
+  const box = document.getElementById('lightbox');
+  const img = document.getElementById('lb-img');
+  const caption = document.getElementById('lb-caption');
+  const closeBtn = document.getElementById('lb-close');
+  const prevBtn = document.getElementById('lb-prev');
+  const nextBtn = document.getElementById('lb-next');
+  let i = -1;
+  let lastFocus = null;
+  const captionFor = (p) => (document.documentElement.lang === 'vi' ? p.dataset.captionVi : p.dataset.captionEn) || '';
+  const show = (n) => {
+    i = (n + photos.length) % photos.length;
+    const p = photos[i];
+    img.src = p.dataset.full;
+    img.alt = p.querySelector('img').alt || '';
+    caption.textContent = captionFor(p);
+    caption.hidden = !caption.textContent;
+  };
+  document.addEventListener('pv-lang-changed', () => { if (box.classList.contains('is-open')) show(i); });
+  const open = (n) => {
+    lastFocus = document.activeElement;
+    show(n);
+    box.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  };
+  const close = () => {
+    box.classList.remove('is-open');
+    document.body.style.overflow = '';
+    img.src = '';
+    if (lastFocus) lastFocus.focus();
+  };
+  photos.forEach((p, n) => p.addEventListener('click', () => open(n)));
+  document.querySelectorAll('.post-stack-ph').forEach((b) => {
+    b.addEventListener('click', () => open(parseInt(b.dataset.stackIdx, 10) || 0));
+  });
+  closeBtn.addEventListener('click', close);
+  prevBtn.addEventListener('click', () => show(i - 1));
+  nextBtn.addEventListener('click', () => show(i + 1));
+  box.addEventListener('click', (e) => { if (e.target === box) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (!box.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(i - 1);
+    else if (e.key === 'ArrowRight') show(i + 1);
+  });
+}
+</script>
+</body>
+</html>

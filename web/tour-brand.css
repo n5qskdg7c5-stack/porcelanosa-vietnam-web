@@ -1,0 +1,39 @@
+/* Public website skin: Porcelanosa Vietnam Brand Kit v0.6 on top of the tour styles.
+   Colour: Slate #24272C · Mist #919DA6 · Pearl #D8D4D7 · Sand #CEA788 (official)
+           Mist text #6D767E · Sand text #877161 · Pearl light #F1F0F1 · Sand light #F6EFEA (derived)
+   Type:   Lato 2.015 (Light / Regular / Bold), self-hosted, with Vietnamese. */
+@font-face { font-family: "PV Lato"; src: url("../../brand/lato-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "PV Lato"; src: url("../../brand/lato-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "PV Lato Light"; src: url("../../brand/lato-light.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
+:root {
+  --paper: #ffffff;
+  --paper-2: #f1f0f1;
+  --ink: #24272c;
+  --ink-2: #6d767e;
+  --stone: #6d767e;
+  --line: rgba(36, 39, 44, 0.12);
+  --brass: #877161;
+  --tag: #877161;
+  --smoke: rgba(36, 39, 44, 0.5);
+  --smoke-2: rgba(36, 39, 44, 0.72);
+  --on-smoke: #ffffff;
+  --on-smoke-2: rgba(255, 255, 255, 0.76);
+  --shadow: 0 18px 50px rgba(36, 39, 44, 0.18);
+  --f-display: "PV Lato Light", "Lato", Arial, sans-serif;
+  --f-ui: "PV Lato", "Lato", Arial, sans-serif;
+  --f-mono: "PV Lato", "Lato", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #24272c; --paper-2: #2e3238; --ink: #ffffff; --ink-2: #c8c9ca; --stone: #a9b2b9;
+    --line: rgba(255, 255, 255, 0.14); --brass: #cea788; --tag: #cea788;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #24272c; --paper-2: #2e3238; --ink: #ffffff; --ink-2: #c8c9ca; --stone: #a9b2b9;
+  --line: rgba(255, 255, 255, 0.14); --brass: #cea788; --tag: #cea788;
+}
+html.is-tour body { background: #24272c; }
+.mono { font-variant-numeric: tabular-nums lining-nums; letter-spacing: 0.02em; }
+.landing-title { font-weight: 400; letter-spacing: -0.01em; }

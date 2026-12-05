@@ -1,0 +1,2619 @@
+{
+  "schemaVersion": 1,
+  "_legend": {
+    "verification.status": "confirmed = stated in the drawing set; observed = visible in photos, not specified in drawings; pending = needs identification; demo = placeholder data for testing",
+    "visibility": "public | owner (owner records are filtered out in public mode)",
+    "pricing": "Price data from the specification is internal (visibility owner) and is not shown in the public tour."
+  },
+  "organizations": [
+    {
+      "id": "org-aadecor",
+      "name": "AA Decor Corporation",
+      "role": "Interior contractor",
+      "source": "Drawing set cover",
+      "url": null
+    },
+    {
+      "id": "org-porcelanosa",
+      "name": "Porcelanosa Grupo",
+      "role": "Manufacturer (Porcelanosa, XTONE, XLIGHT, L'Antic Colonial lines in this project)",
+      "source": "Specification 251103 (Porcelanosa & Butech)",
+      "url": "https://www.porcelanosa.com"
+    },
+    {
+      "id": "org-noken",
+      "name": "Noken",
+      "role": "Bathroom and kitchen brassware",
+      "source": "Specification 251103 (Porcelanosa & Butech)",
+      "url": "https://www.noken.com"
+    },
+    {
+      "id": "org-butech",
+      "name": "Butech",
+      "role": "Installation systems, profiles and grouts",
+      "source": "Specification 251103 (Porcelanosa & Butech)",
+      "url": null
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-spec",
+      "title": "Material specification, Porcelanosa & Butech (03-11-2025)",
+      "sheet": "SPEC",
+      "type": "specification",
+      "file": null,
+      "visibility": "owner",
+      "note": "Excel source kept with the project files"
+    },
+    {
+      "id": "doc-id101",
+      "title": "New Layout Plan",
+      "sheet": "ID-101",
+      "type": "drawing",
+      "file": "assets/docs/id-101.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id103",
+      "title": "Floor Finished Plan",
+      "sheet": "ID-103",
+      "type": "drawing",
+      "file": "assets/docs/id-103.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id104",
+      "title": "Reflected Ceiling Plan",
+      "sheet": "ID-104",
+      "type": "drawing",
+      "file": "assets/docs/id-104.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id105",
+      "title": "Wall Finished Plan",
+      "sheet": "ID-105",
+      "type": "drawing",
+      "file": "assets/docs/id-105.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id301",
+      "title": "Decorative Wall 01 Details",
+      "sheet": "ID-301",
+      "type": "drawing",
+      "file": "assets/docs/id-301.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id301a",
+      "title": "Decorative Wall 01 Details (sections)",
+      "sheet": "ID-301a",
+      "type": "drawing",
+      "file": "assets/docs/id-301a.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id302",
+      "title": "Decorative Wall 02 Details",
+      "sheet": "ID-302",
+      "type": "drawing",
+      "file": "assets/docs/id-302.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id303",
+      "title": "Decorative Wall 03 Details",
+      "sheet": "ID-303",
+      "type": "drawing",
+      "file": "assets/docs/id-303.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id402",
+      "title": "Kitchen Sliding Door Details",
+      "sheet": "ID-402",
+      "type": "drawing",
+      "file": "assets/docs/id-402.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id700",
+      "title": "Furniture Plan",
+      "sheet": "ID-700",
+      "type": "drawing",
+      "file": "assets/docs/id-700.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id711",
+      "title": "Dining Table Details",
+      "sheet": "ID-711",
+      "type": "drawing",
+      "file": "assets/docs/id-711.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id712",
+      "title": "Coffee Table Details",
+      "sheet": "ID-712",
+      "type": "drawing",
+      "file": "assets/docs/id-712.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id304",
+      "title": "Decorative Wall 04 Details (bed head wall)",
+      "sheet": "ID-304",
+      "type": "drawing",
+      "file": "assets/docs/id-304.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id607",
+      "title": "Master Bathroom Details (plan, floor finishes)",
+      "sheet": "ID-607",
+      "type": "drawing",
+      "file": "assets/docs/id-607.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id608",
+      "title": "Master Bathroom Details (elevations)",
+      "sheet": "ID-608",
+      "type": "drawing",
+      "file": "assets/docs/id-608.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    },
+    {
+      "id": "doc-id610",
+      "title": "Master Bathroom Lavatory",
+      "sheet": "ID-610",
+      "type": "drawing",
+      "file": "assets/docs/id-610.webp",
+      "date": "2026-03-05",
+      "visibility": "public"
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-tl07",
+      "code": "TL-07",
+      "name": "Calacatta Antico",
+      "category": "Flooring",
+      "material": "Porcelain tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "XTONE",
+      "reference": "100347279",
+      "colour": "White ground with gold and grey veining",
+      "finish": "Polished",
+      "dimensions": "1600 × 3200 × 6 mm, cut to 1600 × 1600 mm",
+      "laying": "Random grain paving",
+      "description": "Large-format XTONE porcelain laid as one continuous floor through living, dining and dry kitchen, random grain paving.",
+      "images": [
+        {
+          "src": "assets/details/d-floor",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Calacatta Antico floor surface in the living room"
+        }
+      ],
+      "documentIds": [
+        "doc-id103"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-103 + Specification 251103 (Porcelanosa & Butech)"
+      },
+      "visibility": "public",
+      "alternatives": [],
+      "grout": "Butech Epotech Aqua Gris 1.5 kg (100182208)",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/calacatta_antico_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl07",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 54.66,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      }
+    },
+    {
+      "id": "mat-tl04b",
+      "code": "TL-04B",
+      "name": "Liem Dark Nature 12 mm (countertop)",
+      "category": "Countertop",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "XTONE",
+      "reference": "100342009",
+      "finish": "Nature",
+      "colour": "Dark brown-grey with fine white veining",
+      "dimensions": "1600 × 3200 × 12 mm",
+      "grout": "Butech Epotech Aqua Negro 1.5 kg (100278500)",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/liem_dark-x_g.html",
+      "description": "Kitchen island worktop.",
+      "images": [
+        {
+          "src": "assets/details/d-counter",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Island worktop with flush controls"
+        },
+        {
+          "src": "assets/details/d-edge",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Island edge detail"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/tl04b",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 68.57,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "note": "The island cladding and tall-unit fronts show the same Liem Dark look. The specification lists TL-04B as countertop and TL-04A as kitchen backsplash, so the code for the cladding is to be confirmed. Kitchen cabinets are marked 'by other' in ID-303."
+      },
+      "materialIds": [
+        "mat-tl04a"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl04a",
+      "code": "TL-04A",
+      "name": "Liem Dark Nature 6 mm (backsplash)",
+      "category": "Wall finishes",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "XTONE",
+      "reference": "100333912",
+      "finish": "Nature",
+      "dimensions": "1600 × 3200 × 6 mm",
+      "grout": "Butech Epotech Aqua Negro 1.5 kg (100278500)",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/liem_dark-x_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl04a",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 37.8,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "description": "Kitchen backsplash behind the sink run.",
+      "specLocations": "Kitchen backsplash",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech)"
+      },
+      "materialIds": [
+        "mat-tl04b"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl03",
+      "code": "TL-03",
+      "name": "Nuit",
+      "category": "Wall finishes",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "reference": "100364410 / 100364411 / 100364413 / 100364414 (book-matched set)",
+      "colour": "Grey ground with white and ochre veins",
+      "dimensions": "1200 × 2700 × 6 mm",
+      "installation": "On 20 × 40 mm steel frame @ 400 × 600 mm with 12 mm cement board; 0.5 mm joint filled with glue",
+      "edgeTrim": "Butech Pro-Part Cast Iron 7 mm (100285068)",
+      "description": "Floor-to-ceiling slabs on the TV wall (Decorative Wall 01), 3200 mm wide.",
+      "images": [
+        {
+          "src": "assets/details/d-tl03",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Close-up of the feature wall veining"
+        }
+      ],
+      "documentIds": [
+        "doc-id301",
+        "doc-id301a",
+        "doc-id105"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-301 / ID-301a + Specification 251103 (Porcelanosa & Butech)",
+        "note": "Product name and manufacturer from the specification. The specification says Matt; the project team confirmed the installed finish is Polished, as listed in Product Finder for these codes."
+      },
+      "visibility": "public",
+      "collection": "XLIGHT",
+      "finish": "Polished",
+      "grout": "Butech Epotech Aqua Cemento 1.5 kg (100278329)",
+      "materialIds": [
+        "mat-butech-propart"
+      ],
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/nuit_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl03",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "specLocations": "Living room (wall)"
+    },
+    {
+      "id": "mat-tl06",
+      "code": "TL-06",
+      "name": "Navona Texture",
+      "category": "Wall finishes",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "reference": "100373982 (×2) / 100373983 (×2) / 100373984 (×2) / 100373985",
+      "colour": "Warm beige, vein-cut travertine look",
+      "dimensions": "1600 × 3200 × 6 mm (1200 × 3600 mm on cabinet fronts per ID-301)",
+      "installation": "On 20 × 40 mm steel frame @ 400 × 600 mm with 12 mm cement board; stainless steel cap ends MT-01",
+      "description": "Long wall behind sofa and dining (Decorative Wall 02, 4800 + 4515 mm), plus the TV base cabinet and the kitchen-side wall. In the common bathroom it forms the countertop basin, and in the en-suite bathroom the vanity countertop.",
+      "images": [
+        {
+          "src": "assets/details/d-tl06",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Close-up of the travertine-look wall surface"
+        }
+      ],
+      "documentIds": [
+        "doc-id302",
+        "doc-id105",
+        "doc-id303"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-302 / ID-105 + Specification 251103 (Porcelanosa & Butech)"
+      },
+      "visibility": "public",
+      "collection": "XTONE",
+      "finish": "Texture",
+      "grout": "Butech Colorstuk Rapid Marfil 5 kg (100236794)",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/navona_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl06",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 40.89,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "specLocations": "Living room wall; Bathroom 1 and Bathroom 2 countertops"
+    },
+    {
+      "id": "mat-tl05",
+      "code": "TL-05",
+      "name": "Liem Dark Polished (table tops)",
+      "category": "Furniture surfaces",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "dimensions": "1600 × 3200 × 12 mm",
+      "description": "Top surface of the custom dining table and coffee table.",
+      "images": [
+        {
+          "src": "assets/details/d-dining",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Dining table top"
+        }
+      ],
+      "documentIds": [
+        "doc-id711",
+        "doc-id712"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-711 / ID-712 + Specification 251103 (Porcelanosa & Butech)"
+      },
+      "visibility": "public",
+      "collection": "XTONE",
+      "reference": "100339637 / 100339641",
+      "finish": "Polished",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/liem_dark-x_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl05",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 91.45,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      }
+    },
+    {
+      "id": "mat-wd03",
+      "code": "WD-03",
+      "name": "Laminate wall finish",
+      "category": "Wall finishes",
+      "material": "Laminate",
+      "colour": "Mid-tone wood (from photos)",
+      "description": "Kitchen-side walls, the kitchen sliding door leaf and the wooden ceiling strip above the tall units.",
+      "documentIds": [
+        "doc-id303",
+        "doc-id402",
+        "doc-id105"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-303 / ID-402 / ID-105",
+        "note": "Decor name not specified; not part of the Porcelanosa specification."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-mt01",
+      "code": "MT-01",
+      "name": "Stainless steel trims",
+      "category": "Accessories",
+      "material": "Stainless steel",
+      "dimensions": "10 × 6 × 1 mm and 10 × 10 × 1 mm profiles",
+      "finish": "As sample",
+      "description": "Cap ends on wall cladding, edge covers, dining table leg covers and the 150 mm skirting under the master bed head wall (ID-304).",
+      "documentIds": [
+        "doc-id301",
+        "doc-id302",
+        "doc-id711",
+        "doc-id304"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-301 / ID-302 / ID-711"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-led-u3535",
+      "code": "U3535",
+      "name": "Recessed LED profile",
+      "category": "Lighting",
+      "material": "Aluminium U profile",
+      "dimensions": "35 × 35 mm",
+      "reference": "MS: U3535",
+      "description": "Vertical light slot along Decorative Wall 02; profile shown as reference image in the drawings.",
+      "documentIds": [
+        "doc-id302",
+        "doc-id103"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-302 / ID-103",
+        "note": "LED strip and colour temperature not specified."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl23",
+      "code": "TL-23",
+      "name": "Vendome",
+      "category": "Wall finishes",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "XLIGHT",
+      "reference": "100348349 (×2) / 100348350 / 100348351 / 100348352",
+      "finish": "Nature",
+      "colour": "Pearl grey with ochre and charcoal veins",
+      "dimensions": "1200 × 2700 × 6 mm",
+      "grout": "Butech Colorstuk Rapid Perla 5 kg (100275760)",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/vendome-p_g.html",
+      "description": "Bed head wall of the master bedroom (3800 mm wide, 777 mm return, stainless steel skirting) and 6 mm cladding of the master bathroom vanity (ID-610).",
+      "images": [
+        {
+          "src": "assets/details/d-tl23",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Vendome bed head wall"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/tl23",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "specLocations": "Master bed head wall; master bathroom vanity cladding",
+      "documentIds": [
+        "doc-id304",
+        "doc-id610"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-304 / ID-610 + Specification 251103 (Porcelanosa & Butech)"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-wd01",
+      "code": "WD-01",
+      "name": "Forest Herringbone Nude",
+      "category": "Flooring",
+      "material": "Engineered wood parquet",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "L'Antic Colonial",
+      "reference": "100350164",
+      "finish": "Matt",
+      "colour": "Pale natural oak",
+      "dimensions": "127 × 635 × 15 mm",
+      "laying": "Herringbone",
+      "url": "https://www.porcelanosa.com/productfinder/en/parquet/forest_herringbone_nude_g.html",
+      "pricing": {
+        "value": 74.76,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "description": "Herringbone wood floor of the master bedroom.",
+      "images": [
+        {
+          "src": "assets/details/d-wd01",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Herringbone oak floor close-up"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/wd01",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "documentIds": [
+        "doc-id103"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-103 + Specification 251103 (Porcelanosa & Butech)"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-wp01",
+      "code": "WP-01",
+      "name": "Skins Empyreal Fizzy Marfil",
+      "category": "Wall finishes",
+      "material": "Wallpaper",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "L'Antic Colonial",
+      "reference": "100332370",
+      "dimensions": "700 mm × 10 m roll",
+      "url": "https://www.porcelanosa.com/productfinder/en/wallpaper/skins_empyreal_fizzy_marfil_g.html",
+      "swatch": {
+        "src": "assets/swatches/wp01",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 16.25,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "specLocations": "Foyer, living room, corridor, wet kitchen; bed head wall return (ID-304)",
+      "documentIds": [
+        "doc-id304"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-304 + Specification 251103 (Porcelanosa & Butech) + project team",
+        "note": "Corridor walls confirmed by the project team. The specification also lists the foyer, living room and wet kitchen."
+      },
+      "visibility": "public",
+      "description": "Textured wallpaper on the corridor walls between the living room and the master suite."
+    },
+    {
+      "id": "mat-wp02",
+      "code": "WP-02",
+      "name": "Skins Fabrics Fumes Pearl",
+      "category": "Wall finishes",
+      "material": "Wallpaper",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "L'Antic Colonial",
+      "reference": "100364874",
+      "dimensions": "700 mm × 10 m roll",
+      "url": "https://www.porcelanosa.com/productfinder/en/wallpaper/skins_fabrics_fumes_pearl_g.html",
+      "swatch": {
+        "src": "assets/swatches/wp02",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 16.25,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "specLocations": "Master bedroom, dressing room",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "note": "Specified for the master bedroom and dressing room; the walls it covers are not identifiable in the photos."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-butech-propart",
+      "code": null,
+      "name": "Pro-Part Cast Iron 7 mm",
+      "category": "Accessories",
+      "material": "Metal profile",
+      "manufacturerId": "org-butech",
+      "reference": "100285068",
+      "dimensions": "7 mm",
+      "finish": "Cast iron colour",
+      "description": "L-shaped edge profile on the TV feature wall (ID-301) and floor tile separation profile.",
+      "swatch": {
+        "src": "assets/swatches/butech-propart",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "specLocations": "Floor tile separation",
+      "documentIds": [
+        "doc-id301"
+      ],
+      "materialIds": [
+        "mat-tl03"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-301 + Specification 251103 (Porcelanosa & Butech)"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-wc01",
+      "code": "WC-01",
+      "name": "Krion Arco White Sand",
+      "category": "Wall finishes",
+      "material": "Krion solid surface, Fitwall panel",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "KRION",
+      "reference": "100293356",
+      "colour": "White Sand",
+      "dimensions": "1185 × 3290 mm",
+      "description": "Full-height wall panels with a soft wave relief along the side wall of the master bedroom.",
+      "images": [
+        {
+          "src": "assets/details/d-wave",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Krion Arco wall relief beside the armchair"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/wc01",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "url": "https://www.porcelanosa.com/productfinder/en/panels/arco_white_sand_g.html",
+      "specLocations": "Master bedroom side wall",
+      "documentIds": [
+        "doc-id304"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + project team",
+        "note": "The specification gives no room; the project team confirmed it is the waved wall in the master bedroom."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl12",
+      "code": "TL-12",
+      "name": "Calacatta Antico Nature (bathroom floor)",
+      "category": "Flooring",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "XTONE",
+      "reference": "100347293 / 100347294 / 100347295",
+      "finish": "Nature",
+      "colour": "White ground with gold and grey veining",
+      "dimensions": "1600 × 3200 × 6 mm",
+      "grout": "Butech Epotech Aqua Gris 1.5 kg (100182208)",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/calacatta_antico_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl12",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 40.89,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "description": "Floor of the master bathroom, including the walk-in shower with a linear drain. A strip of TL-07 marks the threshold (ID-607).",
+      "specLocations": "Master bathroom floor",
+      "documentIds": [
+        "doc-id607"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-607 + Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 15-11-2026",
+        "note": "In Product Finder the specified codes are Calacatta Antico Nature pieces 02, 03 and 04 (100347293/94/95)."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl13",
+      "code": "TL-13",
+      "name": "Calacatta Antico Polished (bathroom walls)",
+      "category": "Wall finishes",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "XTONE",
+      "reference": "100347287 / 100347288 / 100347289",
+      "finish": "Polished",
+      "colour": "White ground with gold and grey veining",
+      "dimensions": "1600 × 3200 × 6 mm",
+      "grout": "Butech Epotech Aqua Gris 1.5 kg (100182208)",
+      "url": "https://www.porcelanosa.com/productfinder/en/large_format/calacatta_antico_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl13",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 54.66,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "description": "Shower and vanity wall of the master bathroom, and the tile shelves on 30 × 30 mm steel frames.",
+      "specLocations": "Master bathroom walls (shower and vanity side), tile shelves",
+      "documentIds": [
+        "doc-id608"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-608 + Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 15-11-2026",
+        "note": "The drawings label the wall tile 1200 × 3200 mm. The specified codes 100347287/88/89 are Calacatta Antico Polished 01/02/03, 1600 × 3200 × 6 mm in Product Finder. Size installed on site to be confirmed."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl14",
+      "code": "TL-14",
+      "name": "Calacatta Antico Striped",
+      "category": "Wall finishes",
+      "material": "Porcelain large-format tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "XTONE",
+      "reference": "100370350 / 100370351 / 100370352",
+      "finish": "Matt, striped relief",
+      "colour": "White ground with gold and grey veining",
+      "dimensions": "1600 × 3200 × 6 mm",
+      "grout": "Butech Epotech Aqua Gris 1.5 kg (100182208)",
+      "url": "https://www.porcelanosa.com/productfinder/en/mosaics_and_decorations/calacatta_antico_striped_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl14",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 49.77,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "description": "Fine vertical stripes over the Calacatta Antico pattern, on the bath and WC wall of the master bathroom.",
+      "specLocations": "Master bathroom walls (bath and WC side)",
+      "documentIds": [
+        "doc-id607",
+        "doc-id608"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-607 / ID-608 + Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-butech-drain80",
+      "code": null,
+      "name": "Tile-in linear drain kit with frame, 80 cm",
+      "category": "Accessories",
+      "material": "Stainless steel drain with tile insert",
+      "manufacturerId": "org-butech",
+      "reference": "100148595",
+      "dimensions": "80 × 9.3 cm",
+      "description": "Linear shower drain finished with the floor tile, along the shower wall.",
+      "swatch": {
+        "src": "assets/swatches/butech-drain80",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "specLocations": "Master bathroom shower",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Butech) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "collection": "Tilable Linear Grate",
+      "url": "https://productfinder.porcelanosagrupo.com/en/kits_and_grates_for_showers/kit_montaje_rej_lin_cer_80x9.3_c-marco.html"
+    },
+    {
+      "id": "mat-tl19",
+      "code": "TL-19",
+      "name": "Taranto Bianco Antislip",
+      "category": "Flooring",
+      "material": "Ceramic floor tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100371049",
+      "finish": "Antislip",
+      "colour": "White, travertine look",
+      "dimensions": "596 × 1200 × 8.5 mm",
+      "grout": "Butech Epotech Aqua Beige 1.5 kg (100182222)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/ceramic_tiles/taranto_bianco_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl19",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Travertine-look floor with an antislip surface, laid through the common bathroom and into the shower.",
+      "specLocations": "Bathroom 2 (common bathroom) floor",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl20",
+      "code": "TL-20",
+      "name": "Taranto Bianco",
+      "category": "Wall finishes",
+      "material": "Ceramic wall tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100371218",
+      "finish": "Matt",
+      "colour": "White, travertine look",
+      "dimensions": "596 × 1500 × 10.5 mm",
+      "grout": "Butech Epotech Aqua Beige 1.5 kg (100182222)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/ceramic_tiles/taranto_bianco_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl20",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Matt travertine-look wall tile in the 59.6 × 150 cm format on the walls of the common bathroom.",
+      "specLocations": "Bathroom 2 (common bathroom) walls",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl21",
+      "code": "TL-21",
+      "name": "Deco Taranto Bianco",
+      "category": "Wall finishes",
+      "material": "Ceramic wall tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100371166",
+      "finish": "Matt, horizontal relief",
+      "colour": "White, travertine look",
+      "dimensions": "596 × 1500 × 12.5 mm",
+      "grout": "Butech Epotech Aqua Beige 1.5 kg (100182222)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/mosaics_and_decorations/deco_taranto_bianco_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl21",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "images": [
+        {
+          "src": "assets/details/d-deco-taranto",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Horizontal relief of Deco Taranto Bianco"
+        }
+      ],
+      "description": "Relief version of Taranto Bianco on the shower wall that carries the shower column.",
+      "specLocations": "Bathroom 2 (common bathroom) shower wall",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl22",
+      "code": "TL-22",
+      "name": "Gravity Aluminium Trace Copper",
+      "category": "Wall finishes",
+      "material": "Metal mosaic",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "L'Antic Colonial",
+      "reference": "100245672",
+      "finish": "Gloss",
+      "colour": "Copper tone, brushed pieces",
+      "dimensions": "221 × 281 × 3.6 mm",
+      "grout": "Butech Colorstuk Rapid Caramelo N 5 kg (100236833)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/mosaics_and_decorations/gravity_aluminium_trace_copper_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl22",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "images": [
+        {
+          "src": "assets/details/d-gravity",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Gravity Aluminium Trace Copper mosaic in the shower"
+        }
+      ],
+      "pricing": {
+        "value": 22.99,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "description": "Copper-tone mosaic of brushed rhombus pieces set in a chevron, on the back wall of the shower.",
+      "specLocations": "Bathroom 2 (common bathroom) shower back wall",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-butech-drain60",
+      "code": null,
+      "name": "Tile-in linear drain kit with frame, 59.6 cm",
+      "category": "Accessories",
+      "material": "Stainless steel drain with tile insert",
+      "manufacturerId": "org-butech",
+      "reference": "100148593",
+      "dimensions": "59.6 × 9.3 cm",
+      "swatch": {
+        "src": "assets/swatches/butech-drain60",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Linear shower drain finished with the floor tile, at the foot of the shower.",
+      "specLocations": "Bathroom 1 and Bathroom 2 (common bathroom) showers",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl11",
+      "code": "TL-11",
+      "name": "Nobu Arce",
+      "category": "Flooring",
+      "material": "Ceramic floor tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100240770",
+      "finish": "Matt",
+      "colour": "Light maple, wood look",
+      "dimensions": "193 × 1800 × 11.5 mm",
+      "grout": "Butech Epotech Aqua Elm 1.5 kg (100177513)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/ceramic_tiles/nobu_arce_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl11",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Long wood-look planks laid through the bedroom.",
+      "specLocations": "Bedroom 1 floor",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl25",
+      "code": "TL-25",
+      "name": "Treccia Natural",
+      "category": "Wall finishes",
+      "material": "Ceramic wall tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100314015",
+      "finish": "Matt, braided texture",
+      "colour": "Natural beige",
+      "dimensions": "596 × 1500 × 10.5 mm",
+      "grout": "Butech Colorstuk Rapid Caliza N 5 kg (100331788)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/mosaics_and_decorations/treccia_natural_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl25",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Wall tile with a woven, braided texture on the bedroom walls.",
+      "specLocations": "Bedroom 1 walls",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-treccia",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Braided texture of Treccia Natural"
+        }
+      ]
+    },
+    {
+      "id": "mat-tl24",
+      "code": "TL-24",
+      "name": "Deco Treccia Natural",
+      "category": "Wall finishes",
+      "material": "Ceramic wall tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100320033",
+      "finish": "Matt, braided texture with leaf decoration",
+      "colour": "Natural beige with pale leaf pattern",
+      "dimensions": "596 × 1500 × 10.5 mm",
+      "grout": "Butech Colorstuk Rapid Marfil N 5 kg (100236794)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/mosaics_and_decorations/deco_treccia_natural_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl24",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Decorated version of Treccia: a pale leaf pattern over the braided texture, on the bed head wall.",
+      "specLocations": "Bedroom 1 bed head wall",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-deco-treccia",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Leaf decoration of Deco Treccia Natural"
+        }
+      ]
+    },
+    {
+      "id": "mat-tl15",
+      "code": "TL-15",
+      "name": "Cancun Caliza Antislip",
+      "category": "Flooring",
+      "material": "Ceramic floor tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100355178",
+      "finish": "Antislip",
+      "colour": "Limestone beige",
+      "dimensions": "596 × 1200 × 8.5 mm",
+      "grout": "Butech Colorstuk Rapid Marfil N 5 kg (100236794)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/ceramic_tiles/cancun_caliza_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl15",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Limestone-look floor with an antislip surface, laid through the en-suite bathroom and into the shower.",
+      "specLocations": "Bathroom 1 (en-suite) floor",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl16",
+      "code": "TL-16",
+      "name": "Cancun Caliza",
+      "category": "Wall finishes",
+      "material": "Ceramic wall tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100354964",
+      "finish": "Matt",
+      "colour": "Limestone beige",
+      "dimensions": "450 × 1200 × 10 mm",
+      "grout": "Butech Colorstuk Rapid Marfil N 5 kg (100236794)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/ceramic_tiles/cancun_caliza_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl16",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Matt limestone-look wall tile on the walls of the en-suite bathroom.",
+      "specLocations": "Bathroom 1 (en-suite) walls",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl17",
+      "code": "TL-17",
+      "name": "Canal Cancun Caliza",
+      "category": "Wall finishes",
+      "material": "Ceramic wall tile",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "Porcelanosa",
+      "reference": "100354986",
+      "finish": "Matt, horizontal channels",
+      "colour": "Limestone beige",
+      "dimensions": "450 × 1200 × 11 mm",
+      "grout": "Butech Colorstuk Rapid Marfil N 5 kg (100236794)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/mosaics_and_decorations/canal_cancun_caliza_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl17",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Channelled relief version of Cancun Caliza behind the basin, the WC and in the shower.",
+      "specLocations": "Bathroom 1 (en-suite) feature walls",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "mat-tl18",
+      "code": "TL-18",
+      "name": "Sphere Copper",
+      "category": "Wall finishes",
+      "material": "Metal mosaic",
+      "manufacturerId": "org-porcelanosa",
+      "collection": "L'Antic Colonial",
+      "reference": "100347821",
+      "finish": "Gloss",
+      "colour": "Copper, round pieces",
+      "dimensions": "292 × 342 × 2 mm",
+      "grout": "Butech Colorstuk Rapid Caramelo N 5 kg (100236833)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/mosaics_and_decorations/sphere_copper_g.html",
+      "swatch": {
+        "src": "assets/swatches/tl18",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "description": "Copper mosaic of round pieces on one wall of the shower.",
+      "specLocations": "Bathroom 1 (en-suite) shower wall",
+      "documentIds": [],
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-sphere",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Sphere Copper mosaic"
+        }
+      ],
+      "pricing": {
+        "value": 14.07,
+        "unit": "per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "prd-dining-table",
+      "name": "Custom dining table",
+      "category": "Furniture",
+      "subcategory": "Table",
+      "brand": null,
+      "madeBy": "Detailed by the interior contractor (ID-711)",
+      "dimensions": "2600 × 1000 × 750 mm",
+      "materials": [
+        "12 mm black stone-grain tile top (TL-05)",
+        "Ash wood edge, brown painted",
+        "18 mm MDF, brown painted",
+        "Leg covers in stainless steel (MT-01)"
+      ],
+      "materialIds": [
+        "mat-tl05",
+        "mat-mt01"
+      ],
+      "images": [
+        {
+          "src": "assets/details/d-dining",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Dining table and chairs"
+        }
+      ],
+      "documentIds": [
+        "doc-id711"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-711"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-coffee-table",
+      "name": "Custom coffee table",
+      "category": "Furniture",
+      "subcategory": "Table",
+      "madeBy": "Detailed by the interior contractor (ID-712)",
+      "dimensions": "1200 × 1200 × 300 mm",
+      "materials": [
+        "12 mm black stone-grain tile top (TL-05)",
+        "Ash wood legs and edge, brown painted",
+        "18 mm MDF, brown painted"
+      ],
+      "materialIds": [
+        "mat-tl05"
+      ],
+      "documentIds": [
+        "doc-id712"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-712",
+        "note": "Match between this drawing and the table in the photos is a visual reading."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-tv-base",
+      "name": "TV base cabinet",
+      "category": "Furniture",
+      "subcategory": "Built-in",
+      "dimensions": "3200 mm long, 300 mm high (cladding 240 mm), 300 mm deep",
+      "materials": [
+        "Porcelain cladding TL-06",
+        "Stainless steel trim MT-01"
+      ],
+      "materialIds": [
+        "mat-tl06",
+        "mat-mt01"
+      ],
+      "description": "Built-in base under the feature wall with an equipment slot. Equipment specification to be given by the owner before construction.",
+      "images": [
+        {
+          "src": "assets/details/d-tvbase",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "TV base cabinet with slot"
+        }
+      ],
+      "documentIds": [
+        "doc-id301",
+        "doc-id301a"
+      ],
+      "verification": {
+        "status": "confirmed",
+        "source": "ID-301 / ID-301a"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-tv",
+      "name": "Television 72\"",
+      "category": "Appliances",
+      "description": "Wall-mounted on the feature wall. The drawings say: owner gives specification before construction.",
+      "documentIds": [
+        "doc-id301"
+      ],
+      "verification": {
+        "status": "partial",
+        "source": "ID-301",
+        "note": "Size from drawing; brand and model not specified."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-wine-cabinet",
+      "name": "Built-in wine cabinet",
+      "category": "Appliances",
+      "dimensions": "595 × 680 × 1770 mm (W × D × H)",
+      "description": "Integrated in the full-height cabinet next to the dining area.",
+      "documentIds": [
+        "doc-id303"
+      ],
+      "verification": {
+        "status": "partial",
+        "source": "ID-303",
+        "note": "Dimensions from drawing; brand not specified."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-pendant-linear",
+      "name": "Linear glass pendant",
+      "category": "Lighting",
+      "description": "Marked in the ceiling plan as 'new decorative pendant lamp' above the dining table.",
+      "documentIds": [
+        "doc-id104"
+      ],
+      "verification": {
+        "status": "partial",
+        "source": "ID-104",
+        "note": "Position from drawing; brand and model pending."
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-pendant-linear",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Linear glass pendant over the dining table"
+        }
+      ]
+    },
+    {
+      "id": "prd-pendant-copper",
+      "name": "Copper globe pendants",
+      "category": "Lighting",
+      "description": "Three mirrored copper-tone pendants above the island.",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-kitchen-cabinetry",
+      "name": "Kitchen cabinetry",
+      "category": "Furniture",
+      "subcategory": "Kitchen",
+      "description": "Island, base units and tall units with glass-fronted display. Marked 'kitchen cabinet by other' in the drawings.",
+      "materialIds": [
+        "mat-tl04b"
+      ],
+      "documentIds": [
+        "doc-id303",
+        "doc-id402"
+      ],
+      "verification": {
+        "status": "pending",
+        "source": "ID-303 (by other)"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-oven",
+      "name": "Built-in oven",
+      "category": "Appliances",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-cooktop",
+      "name": "Flush cooktop",
+      "category": "Appliances",
+      "description": "Flush slot in the island worktop with touch controls; it may include an integrated extractor (visual reading only).",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-sink-tap",
+      "name": "Round Inox kitchen mixer",
+      "category": "Taps",
+      "description": "Single-lever sink mixer with pull-out shower and swivel spout, Ø25 ceramic cartridge, 3/8\" connection. The sink itself is not in the specification.",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, kitchen) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100284536",
+      "url": "https://productfinder.porcelanosagrupo.com/en/kitchen_taps/monm_round_inox_freg_d_ext_acero_cep.html",
+      "swatch": {
+        "src": "assets/swatches/noken-round-inox",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 1708,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Round Inox",
+      "colour": "Brushed stainless steel",
+      "manufacturerUrl": "https://www.noken.com/en/products/round-inox-100284536"
+    },
+    {
+      "id": "prd-sofa",
+      "name": "Sectional sofa",
+      "category": "Furniture",
+      "subcategory": "Seating",
+      "colour": "Cream textured fabric (from photos)",
+      "description": "L-shaped modular sofa with a wood-tone side shelf.",
+      "alternativeIds": [
+        "demo-alt-sofa"
+      ],
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-armchair",
+      "name": "Lounge armchair",
+      "category": "Furniture",
+      "subcategory": "Seating",
+      "colour": "Black and grey check upholstery, dark wood frame (from photos)",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public",
+      "description": "The same armchair model appears in the living room and the master bedroom."
+    },
+    {
+      "id": "prd-dining-chair",
+      "name": "Dining chair",
+      "category": "Furniture",
+      "subcategory": "Seating",
+      "colour": "Taupe upholstery, dark wood frame (from photos)",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-chair",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Dining chair with taupe upholstery and dark wood frame"
+        }
+      ]
+    },
+    {
+      "id": "prd-side-table",
+      "name": "Brass side table",
+      "category": "Furniture",
+      "subcategory": "Table",
+      "colour": "Brushed brass (from photos)",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public",
+      "description": "Appears in the living room and the master bedroom."
+    },
+    {
+      "id": "prd-table-lamp",
+      "name": "Disc table lamp",
+      "category": "Lighting",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-artwork",
+      "name": "Framed city drawings",
+      "category": "Decoration",
+      "description": "Series of black-and-white line drawings of the city skyline.",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only",
+        "note": "Artist and edition unknown."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-corridor-art",
+      "name": "Portrait artwork",
+      "category": "Decoration",
+      "description": "Large black and white portrait artwork in a mosaic-like pattern, at the end of the corridor.",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only",
+        "note": "Artist and edition unknown."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-cross-basin",
+      "name": "Lignage N Cross 3-hole wall-mounted basin mixer",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100379592",
+      "colour": "Brushed gold",
+      "description": "Three-hole wall-mounted basin mixer with ceramic disc valves and 'Plus' aerator, 5 l/min. Fitted above the Vendome-clad vanity.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Project team (15-11-2026) + Product Finder (international), consulted 15-11-2026",
+        "note": "Installed code 100379592 confirmed by the project team. The specification lists 100379596 (Lignage N Luxe, lever handles) and drawing ID-610 lists 100311391."
+      },
+      "visibility": "public",
+      "materials": [
+        "Universal clicker basin waste (100299400)",
+        "Round bottle trap (100201538)"
+      ],
+      "images": [
+        {
+          "src": "assets/details/d-cross",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Cross basin mixer with cross handles"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-cross-basin",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 962,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner",
+        "note": "Price listed in the specification for code 100379596 (Lignage N Luxe). Price of 100379592 not checked."
+      },
+      "collection": "Lignage",
+      "url": "https://productfinder.porcelanosagrupo.com/en/bathroom_taps/bat_lignage_n_cross_lav_enc_3pz_oro_ce.html"
+    },
+    {
+      "id": "prd-n-cross-bath",
+      "name": "Cross floor-mounted bath shower mixer",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100311367",
+      "colour": "Brushed gold",
+      "description": "Floor-standing bath filler with 150 cm hose and hand shower, ceramic disc valves and automatic diverter.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-bathfiller",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Floor-mounted bath filler"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-cross-bath",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 4450,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Lignage",
+      "url": "https://productfinder.porcelanosagrupo.com/en/bathroom_taps/monb_lignage_cross_i-pav_ban_oro_cep.html"
+    },
+    {
+      "id": "prd-n-bathtub",
+      "name": "New Lounge freestanding bathtub 150 × 75",
+      "category": "Sanitaryware",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100311341",
+      "colour": "Matt white",
+      "description": "One-piece freestanding bathtub in sanitary acrylic, centre waste, without brassware.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "materials": [
+        "Bath trap NEXT D40 (100304809)"
+      ],
+      "images": [
+        {
+          "src": "assets/details/d-bathtub",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Bathtub rim with Noken logo"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-bathtub",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 2613,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Lounge",
+      "url": "https://productfinder.porcelanosagrupo.com/en/bathtubs/banera_new_lounge_150x75_b_mate.html"
+    },
+    {
+      "id": "prd-n-rondo",
+      "name": "Rondo ceiling rain shower head, Ø 30 cm",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100308056",
+      "colour": "Brushed gold",
+      "description": "Ceiling-mounted round rain shower head, 9 l/min at 3 bar.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "swatch": {
+        "src": "assets/swatches/n-rondo",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 561,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Rondo",
+      "url": "https://productfinder.porcelanosagrupo.com/en/shower/rociador_encastre_rondo_30cm_oro_cep.html"
+    },
+    {
+      "id": "prd-n-thermo",
+      "name": "Thermostatic shower control, 3 outlets",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100327526",
+      "colour": "Brushed gold",
+      "description": "Built-in thermostatic control for the rain head and hand shower: visible trim plus Smart Box Slim body.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "materials": [
+        "Thermostatic Smart Box external component (100327526)",
+        "Smart Box Slim universal body (100238318)",
+        "Smart Box Slim internal thermostatic component, 3 exits (100238407)"
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-thermo-ext",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 517,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Rondo",
+      "url": "https://productfinder.porcelanosagrupo.com/en/bathroom_taps/term_smart_box_rondo_part_ext_oro_cep.html"
+    },
+    {
+      "id": "prd-n-handshower",
+      "name": "Hand shower set",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100330776",
+      "colour": "Brushed gold",
+      "description": "Minimal single-function hand shower (13.26 l/min at 3 bar) with Lignage wall bracket, Lignage outlet elbow and 150 cm flexible hose.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "materials": [
+        "Minimal hand shower (100330776)",
+        "Lignage wall bracket (100299391)",
+        "Lignage shower outlet elbow (100299357)",
+        "150 cm flexible hose (100299356)"
+      ],
+      "images": [
+        {
+          "src": "assets/details/d-showerset",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Shower controls and hand shower"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-minimal",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 74,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Minimal",
+      "url": "https://productfinder.porcelanosagrupo.com/en/shower/maneta_ducha_minimal_1f_oro_cep.html"
+    },
+    {
+      "id": "prd-n-bidet",
+      "name": "Square sanitary shower",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100304821",
+      "colour": "Brushed gold",
+      "description": "Hand-held sanitary shower beside the WC, with single-lever control, wall bracket, outlet elbow and hose.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "materials": [
+        "Square sanitary shower (100304821)",
+        "Single lever for sanitary shower (100357087)"
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-bidet",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 101,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Square",
+      "url": "https://productfinder.porcelanosagrupo.com/en/shower/ducheta_sanitaria_square_oro_cep.html"
+    },
+    {
+      "id": "prd-n-lounge",
+      "name": "Lounge N rimless wall-hung WC",
+      "category": "Sanitaryware",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100311255",
+      "colour": "White",
+      "description": "Rimless wall-hung pan in glossy white with soft-close seat, on a concealed cistern frame for light walls.",
+      "specLocations": "Master bathroom; Bathroom 1 (en-suite); Bathroom 2 (common bathroom)",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "materials": [
+        "Lounge N wall-hung pan, glossy white (100311255)",
+        "Soft-close seat and cover, white (100283412)",
+        "Concealed cistern with frame (100159557)"
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-lounge",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 536,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Lounge",
+      "url": "https://productfinder.porcelanosagrupo.com/en/sanitaryware/inod_susp_lounge_n_rimless_blanco.html"
+    },
+    {
+      "id": "prd-n-tono",
+      "name": "Tono double flush button",
+      "category": "Accessories",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100274895",
+      "colour": "Brushed gold",
+      "description": "Double flush plate for the concealed cistern.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "swatch": {
+        "src": "assets/swatches/n-tono",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 368,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Tono",
+      "url": "https://productfinder.porcelanosagrupo.com/en/sanitaryware/puls_fr_doble_tono_oro_cepillado.html"
+    },
+    {
+      "id": "prd-n-rollholder",
+      "name": "Roll holder with cover",
+      "category": "Accessories",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100299344",
+      "colour": "Brushed gold",
+      "description": "Toilet roll holder with cover.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026"
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-rollholder",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Roll holder beside the WC"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-rollholder",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 260,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Urban-C",
+      "url": "https://productfinder.porcelanosagrupo.com/en/accessories/portapapel_con_tapa_urban_c_oro_cep.html"
+    },
+    {
+      "id": "prd-n-robehook",
+      "name": "Robe hook",
+      "category": "Accessories",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100299338",
+      "colour": "Brushed gold",
+      "description": "Robe hook specified for the master bathroom.",
+      "specLocations": "Master bathroom",
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) (Noken, Master) + Product Finder (international), consulted 15-11-2026",
+        "note": "Specified, but not identifiable in the photos, so it has no point in the tour."
+      },
+      "visibility": "public",
+      "swatch": {
+        "src": "assets/swatches/n-robehook",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 105,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "collection": "Urban-C",
+      "url": "https://productfinder.porcelanosagrupo.com/en/accessories/colgador_urban_c_oro_cep.html"
+    },
+    {
+      "id": "arc-glazing",
+      "name": "Façade glazing",
+      "category": "Architecture",
+      "description": "Full-height glazed façade. Existing building element, seen from the living room, master bedroom and master bathroom.",
+      "documentIds": [
+        "doc-id101"
+      ],
+      "verification": {
+        "status": "observed",
+        "source": "Photos / ID-101"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-bed",
+      "name": "Upholstered bed",
+      "category": "Furniture",
+      "subcategory": "Bed",
+      "colour": "Ivory leather, quilted headboard (from photos)",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-bed-bench",
+      "name": "Leather bed bench",
+      "category": "Furniture",
+      "subcategory": "Seating",
+      "colour": "Black leather on dark wood base (from photos)",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-curtains",
+      "name": "Window curtains",
+      "category": "Soft furnishings",
+      "colour": "Sand linen look (from photos)",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-bedside-lamp",
+      "name": "Bedside lamp",
+      "category": "Lighting",
+      "verification": {
+        "status": "pending",
+        "source": "Photos only"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "demo-alt-sofa",
+      "name": "Alternative sofa (DEMO)",
+      "category": "Furniture",
+      "subcategory": "Seating",
+      "brand": "DEMO Brand",
+      "model": "DEMO-01",
+      "dimensions": "DEMO 3200 × 1000 mm",
+      "price": "DEMO price",
+      "description": "Placeholder used to test the compare view. Not part of the project.",
+      "verification": {
+        "status": "demo",
+        "source": "DEMO"
+      },
+      "visibility": "public",
+      "listed": false
+    },
+    {
+      "id": "prd-n-lounge-fluid",
+      "name": "Lounge Fluid single-lever basin mixer",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100358285",
+      "collection": "Lounge Fluid",
+      "colour": "Brushed titanium",
+      "description": "Single-lever basin mixer with Ø25 mm ceramic cartridge, adjustable Plus aerator, cold-water opening and 5 l/min at 3 bar, on the Navona Texture basin.",
+      "specLocations": "Bathroom 2 (common bathroom)",
+      "materials": [
+        "Universal clicker basin waste (100291447)",
+        "Round bottle trap (100201538)"
+      ],
+      "url": "https://productfinder.porcelanosagrupo.com/en/bathroom_taps/lounge_fluid_g.html",
+      "images": [
+        {
+          "src": "assets/details/d-cb-basin",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Lounge Fluid basin mixer on the Navona Texture basin"
+        }
+      ],
+      "swatch": {
+        "src": "assets/swatches/n-lounge-fluid",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 1424,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography",
+        "note": "Code confirmed in Product Finder (Lounge Fluid); the finish is read from the specification image and matches the other brushed titanium fittings of this bathroom."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-lounge-column",
+      "name": "Lounge thermostatic shower column",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100343448",
+      "collection": "Lounge",
+      "colour": "Brushed titanium",
+      "description": "Thermostatic shower column with integrated shower head, three-function hand shower, anti-return valve and a safety stop at 38 °C.",
+      "specLocations": "Bathroom 2 (common bathroom) shower",
+      "url": "https://productfinder.porcelanosagrupo.com/en/shower_columns/lounge_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-lounge-column",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 1859,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-tono-ti",
+      "name": "Tono double flush button",
+      "category": "Accessories",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100274942",
+      "collection": "Tono",
+      "colour": "Brushed titanium",
+      "description": "Front double flush button for the concealed cistern of the wall-hung WC.",
+      "specLocations": "Bathroom 2 (common bathroom)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/sanitaryware/tono_pulsador_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-tono-ti",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 368,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-hotels-roll",
+      "name": "Hotels roll holder without cover",
+      "category": "Accessories",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100340443",
+      "collection": "Hotels",
+      "colour": "Brushed titanium",
+      "description": "Open toilet roll holder beside the WC.",
+      "specLocations": "Bathroom 2 (common bathroom)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/accessories/hotels_portapapel_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-hotels-roll",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 106,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-oxo-basin",
+      "name": "Oxo high-spout single-lever basin mixer",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100272306",
+      "collection": "Oxo",
+      "colour": "Matt black",
+      "description": "High-spout basin mixer with Ø25 mm ceramic cartridge, beside the Slender countertop basin.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/bathroom_taps/oxo_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-oxo-basin",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 894,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography",
+        "note": "Code confirmed in Product Finder; the matt black finish is read from the specification image and the photographs."
+      },
+      "visibility": "public",
+      "images": [
+        {
+          "src": "assets/details/d-eb-basin",
+          "sizes": [
+            480,
+            1200
+          ],
+          "alt": "Slender basin and Oxo mixer on the Navona Texture countertop"
+        }
+      ],
+      "materials": [
+        "Round bottle trap (100201538)"
+      ]
+    },
+    {
+      "id": "prd-n-slender",
+      "name": "Slender countertop basin 60 × 40 cm",
+      "category": "Sanitaryware",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100283407",
+      "collection": "Slender",
+      "colour": "White",
+      "description": "Oval countertop basin with overflow, clicker waste and ceramic plug, on the Navona Texture countertop.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/washbasins_and_worktops/slender_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-slender",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 429,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-oxo-thermo",
+      "name": "Oxo three-way thermostatic shower control",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100282679",
+      "collection": "Oxo",
+      "colour": "Matt black",
+      "description": "Trim kit for the concealed three-way thermostatic valve that feeds the shower head and the hand shower.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/bathroom_taps/oxo_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-oxo-thermo",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 1022,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography",
+        "note": "Code confirmed in Product Finder; the matt black finish is read from the specification image and the photographs."
+      },
+      "visibility": "public",
+      "materials": [
+        "Concealed three-way thermostatic valve (100282733)"
+      ]
+    },
+    {
+      "id": "prd-n-oxo-cascada",
+      "name": "Oxo Cascada rain and cascade shower head",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100284314",
+      "collection": "Oxo",
+      "colour": "Matt black",
+      "description": "Wall-mounted shower head with rain and cascade functions.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/shower/oxo_cascada_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-oxo-cascada",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 1133,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography",
+        "note": "Code confirmed in Product Finder; the matt black finish is read from the specification image and the photographs."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-minimal-black",
+      "name": "Minimal single-function hand shower",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100213256",
+      "collection": "Minimal",
+      "colour": "Matt black",
+      "description": "Slim hand shower on a Cota wall bracket with a 150 cm hose.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/shower/minimal_teleducha_1_funcion_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-minimal-black",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 61,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography",
+        "note": "Code confirmed in Product Finder; the matt black finish is read from the specification image and the photographs."
+      },
+      "visibility": "public",
+      "materials": [
+        "Cota wall bracket with outlet elbow (100213290)",
+        "150 cm shower hose (100362457)"
+      ]
+    },
+    {
+      "id": "prd-n-square-black",
+      "name": "Square sanitary shower",
+      "category": "Taps",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100267536",
+      "collection": "Square",
+      "colour": "Matt black",
+      "description": "Hand-held sanitary shower beside the WC, on a single-lever valve with bracket and hose.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/shower/square_g_qx1.html",
+      "swatch": {
+        "src": "assets/swatches/n-square-black",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 81,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography",
+        "note": "Code confirmed in Product Finder; the matt black finish is read from the specification image and the photographs."
+      },
+      "visibility": "public",
+      "materials": [
+        "Single-lever valve with bracket and hose (100319737)"
+      ]
+    },
+    {
+      "id": "prd-n-oxo-roll",
+      "name": "Oxo roll holder without cover",
+      "category": "Accessories",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100360514",
+      "collection": "Oxo",
+      "colour": "Matt black",
+      "description": "Open toilet roll holder beside the WC.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/accessories/oxo_portapapel_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-oxo-roll",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 142,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography",
+        "note": "Code confirmed in Product Finder; the matt black finish is read from the specification image and the photographs."
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "prd-n-glass-flush",
+      "name": "Smart Line Glass double flush button",
+      "category": "Accessories",
+      "brand": "Noken",
+      "manufacturerId": "org-noken",
+      "reference": "100303015",
+      "collection": "Smart Line Glass",
+      "colour": "Black",
+      "description": "Front double flush button in black glass for the concealed cistern.",
+      "specLocations": "Bathroom 1 (en-suite)",
+      "url": "https://productfinder.porcelanosagrupo.com/en/sanitaryware/smart_line_glass_pulsador_frontal_doble_g.html",
+      "swatch": {
+        "src": "assets/swatches/n-glass-flush",
+        "sizes": [
+          480
+        ],
+        "alt": "Manufacturer product image from the specification"
+      },
+      "pricing": {
+        "value": 367,
+        "unit": "price list, per specification",
+        "currency": null,
+        "source": "Specification 251103 (Porcelanosa & Butech)",
+        "visibility": "owner"
+      },
+      "verification": {
+        "status": "confirmed",
+        "source": "Specification 251103 (Porcelanosa & Butech) + Product Finder (international), consulted 04-12-2026 + project photography"
+      },
+      "visibility": "public"
+    }
+  ]
+}
