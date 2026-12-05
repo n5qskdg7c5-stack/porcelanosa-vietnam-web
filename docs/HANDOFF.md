@@ -216,3 +216,63 @@ paneles a los que Claude no tiene credenciales):
    para que cubra también el dominio raíz.
 Pendiente: Javier decide cuándo hacer el cambio de DNS; Claude puede preparar
 el paso 2 en aaPanel cuando se reconecte.
+
+## Resolución del apex domain (05-12-2026) — en curso
+1. DNS (P.A Vietnam): Javier cambió `@`, `mail` y `ftp` de `103.77.162.35` a
+   `27.0.15.162`. Verificado en el servidor autoritativo (`dig @dnssec1.pavietnam.vn`).
+2. aaPanel — hecho:
+   - `porcelanosavietnam.com` (sin www) añadido como dominio del sitio
+     `www.porcelanosavietnam.com` (Domain Manager).
+   - Redirección 301 creada: `porcelanosavietnam.com` → `https://www.porcelanosavietnam.com`,
+     con "Keep URI param" activado (conserva rutas como /library/, /news/...).
+     Estado: Running.
+3. aaPanel — pendiente de decisión de Javier: el certificado SSL activo
+   ("Other certificate", marca "YR1", vence 2027-02-24) solo cubre
+   `www.porcelanosavietnam.com`. Para que el dominio raíz no dé aviso de
+   certificado no seguro antes de redirigir, hace falta un certificado que
+   cubra también `porcelanosavietnam.com`. Hay una pestaña "Let's Encrypt"
+   disponible (gratuita) con un botón "Renewal SSL" — no se ha pulsado: hay
+   que confirmar si sustituye al certificado "Other certificate" actual (que
+   podría ser de pago) antes de aplicarlo.
+
+## SSL del dominio raíz: bloqueo encontrado (05-12-2026)
+Javier confirmó sustituir el certificado por uno de Let's Encrypt que cubra ambos
+dominios. Al intentarlo en aaPanel (SSL → Let's Encrypt → "Renewal SSL") el panel
+respondió: "SSL Certificate is less than 30 days, no need to renew!" — bloquea la
+renovación porque el certificado activo aún tiene 80 días de validez; no hay en esta
+versión de aaPanel una pestaña separada para "solicitar un certificado nuevo con
+otros dominios" una vez que ya hay un certificado desplegado (revisado: Current Certs,
+Business certificate, Let's Encrypt y Certificate holder — ninguna ofrece ese flujo
+sin desactivar antes el SSL actual).
+No se ha desactivado el SSL de www.porcelanosavietnam.com: eso cortaría HTTPS en el
+sitio en producción durante el tiempo que tarde en emitirse el nuevo certificado.
+Pendiente de decisión de Javier.
+
+## SSL del dominio raíz: resuelto (05-12-2026)
+Siguiendo la instrucción de Javier ("sustituye"), se desactivó temporalmente el
+certificado anterior (sin tráfico relevante en ese momento) para poder emitir uno
+nuevo con Let's Encrypt que cubriera ambos dominios: aaPanel solo permite "Renewal"
+desde la pestaña Let's Encrypt cuando el certificado activo tiene menos de 30 días
+de validez, y no ofrecía otra vía para solicitar un certificado nuevo con una lista
+de dominios distinta mientras había uno ya desplegado.
+Nuevo certificado: Let's Encrypt, dominios porcelanosavietnam.com +
+www.porcelanosavietnam.com, válido hasta 2027-03-05. Force HTTPS reactivado.
+
+Durante la verificación final se detectó un bug en la regla de redirección 301
+(apex -> www): el campo "Target URL" tenía el valor duplicado/corrupto
+"https://www.porcelanosavietnam.comhttps//www.porcelanosavietnam.com/", probablemente
+por un error de edición anterior en ese mismo campo (ver nota previa sobre el
+autocompletado de https:// -> http://). Corregido a "https://www.porcelanosavietnam.com"
+limpio.
+
+Verificación final (simulando ya la resolución DNS correcta, aún en propagación en el
+Mac de Javier en el momento de esta prueba):
+- https://porcelanosavietnam.com/            -> 301 -> https://www.porcelanosavietnam.com/
+- https://porcelanosavietnam.com/library/     -> 301 -> https://www.porcelanosavietnam.com/library/ -> 200
+- Certificado servido por el VPS para el apex: Let's Encrypt (CN=porcelanosavietnam.com), verifica OK.
+
+Pendiente solo de propagación de DNS en el resto de resolutores de Internet (no es
+una tarea, se resuelve sola). Con esto, los tres puntos de la petición original de
+Javier quedan resueltos: (1) reorganización de carpetas (Web como madre de
+Library/News/Tour), (2) visualización y enlace de porcelanosavietnam.com corregidos.
+Queda pendiente (3): pasar a Claude Code los temas de código de la web.
