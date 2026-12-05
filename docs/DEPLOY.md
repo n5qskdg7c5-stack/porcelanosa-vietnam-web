@@ -29,8 +29,8 @@ that looks internal is left in the output.
 |---|---|
 | VPS | 27.0.15.162 (PA Vietnam), aaPanel with nginx; also serves projects. and crm.porcelanosavietnam.com |
 | www.porcelanosavietnam.com | Site created in aaPanel (static), active |
-| HTTPS for www | Let's Encrypt certificate issued and deployed (expires 2027-02-24); Force HTTPS on |
-| porcelanosavietnam.com (no www) | Still points to 103.77.162.35, a suspended cPanel hosting (LiteSpeed) — step 4 below still pending |
+| HTTPS | One Let's Encrypt certificate covering porcelanosavietnam.com + www (expires 2027-03-05; checked live 06-12-2026); Force HTTPS on. Confirm in aaPanel that auto-renewal is active |
+| porcelanosavietnam.com (no www) | A record 27.0.15.162 (same VPS). 301 to https://www.porcelanosavietnam.com keeping the path (checked live 06-12-2026) |
 | Site folder (aaPanel default) | /www/wwwroot/www.porcelanosavietnam.com |
 | Deploy user | `pvdeploy` created (password locked, key-only), home = site folder, owns the site folder; confirmed via a real SSH connection that it can write there |
 
@@ -42,14 +42,17 @@ that looks internal is left in the output.
    `.user.ini`, which is immutable, and `.well-known/`, both excluded from the rsync below anyway).
    `pvdeploy` can only write in the website folder: no root, no access to Tour Studio or the CRM.
    To revoke it later: `userdel -r pvdeploy`.
-3. **HTTPS.** Done — Let's Encrypt certificate issued for www.porcelanosavietnam.com, Force HTTPS on.
-4. **Domain without www.** Still pending. In the PA Vietnam DNS panel, change the A record of `@`
-   (porcelanosavietnam.com) from 103.77.162.35 to 27.0.15.162. When it resolves, add
-   porcelanosavietnam.com to the same site in aaPanel, include it in the certificate, and add a
-   301 redirect to https://www.porcelanosavietnam.com. The suspended cPanel hosting can then be
-   cancelled with PA Vietnam.
+3. **HTTPS.** Done — Let's Encrypt certificate for porcelanosavietnam.com and www, Force HTTPS on (reissued 05-12-2026).
+4. **Domain without www.** Done 05-12-2026. DNS (PA Vietnam): `@`, `mail` and `ftp` changed from
+   103.77.162.35 to 27.0.15.162. aaPanel: the domain was added to the site and a 301 to
+   https://www.porcelanosavietnam.com created ("Keep URI param" on). The suspended cPanel hosting
+   (103.77.162.35) can be cancelled with PA Vietnam, if Javier decides so.
 
 ## Each publication (done by Claude from the shell on Javier's Mac)
+
+Set `SITE_DIR` to the local build output. On Javier's Mac (Claude Code):
+`SITE_DIR="/Users/jcarda/Javier Carda - Claude/Porcelanosa Vietnam/Marketing/Web/web/site"`.
+Always add `-n -i` for the dry run first, and publish only with Javier's explicit approval.
 
 ```
 rsync -az --delete --chmod=D755,F644 \
@@ -57,7 +60,7 @@ rsync -az --delete --chmod=D755,F644 \
   --exclude '.ssh/' --exclude '.cache/' --exclude '404.html' --exclude '502.html' \
   --exclude '.DS_Store' --exclude '/javier/' --exclude '/ngoc/' --exclude '/tarjeta-assets/' \
   -e "ssh -i ~/.ssh/pv_deploy" \
-  "$HOME/mnt/Marketing/Web/web/site/" \
+  "$SITE_DIR/" \
   pvdeploy@27.0.15.162:/www/wwwroot/www.porcelanosavietnam.com/
 ```
 
@@ -96,6 +99,9 @@ same folder and must stay excluded: without these exclusions `--delete` would re
 
 04-12-2026: Common Bathroom, Bedroom and En-suite Bathroom published (9 spaces, 35 views, 49 products).
 
-04-12-2026: Library section built (library/ + home band + menu link), previewed in the test artifact, NOT yet published.
-The first upload with it adds about 70 MB (catalogue images 23 MB + PDF 46 MB). The deploy key was not present in that
-session: a new key must be generated and installed (step 2) before the next publication.
+05-12-2026: Library (catalogue Asia 2026, about 70 MB) and News (first post, H2X Studio Summit) published and verified in
+production. The deploy key `~/.ssh/pv_deploy` was regenerated and installed that day; it does not persist between
+sessions (not present on 06-12-2026): if missing, generate a new one and install it in `pvdeploy`'s `authorized_keys`
+via aaPanel (step 2).
+
+Site map now: `/`, `/projects/the-galleria/`, `/library/`, `/news/` (+ one folder per post), `robots.txt`, `sitemap.xml`.

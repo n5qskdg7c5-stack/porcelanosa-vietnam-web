@@ -1,6 +1,6 @@
 # Galleria A11.12A — Interactive Material Experience
 
-Prototype covering the Dry Kitchen, the Dining, the Living Area, the Corridor, the Master Bedroom and the Master Bathroom.
+Prototype covering nine spaces: Dry Kitchen, Dining, Living Area, Corridor, Master Bedroom, Master Bathroom, Common Bathroom, Bedroom and En-suite Bathroom (35 views, 49 public products). The repo also holds the public website (home, Library, News) that wraps the tour: see `docs/DEPLOY.md`, §11 and §12.
 
 Project folder: `Marketing/Web/` (código y datos de la web). Las fotos originales del apartamento NO forman parte de este repo: siguen en `The GalleriaApartment/` (`Living & Kitchen/`, `Master bedroom/`, `Master Bathroom/`, `Common bathroom/`, `bedroom/`, Excel de especificación).
 
@@ -175,7 +175,7 @@ link_copied`. Register a provider with `registerProvider({ send(evt) { … } })`
 
 | Available now | Requires additional assets | Future functionality |
 |---|---|---|
-| 26 viewpoints in 6 spaces, plan with viewpoints, hotspots with layers, Discover / Clean view, Materials mode, sheets, library + filters, Where is it used, My selection (browser), Compare, deep links, guided tour (DEMO copy), editor with JSON export, EN/ES UI | Visual options (renders from the same camera), Before / after (pre-works photos), 360° (panoramic captures), manufacturer sheets and URLs | Owner mode (auth), annotations, synced selections, remaining rooms |
+| 35 viewpoints in 9 spaces, plan with viewpoints, hotspots with layers, Discover / Clean view, Materials mode, sheets, library + filters, Where is it used, My selection (browser), Compare, deep links, guided tour (DEMO copy), editor with JSON export, EN/ES UI | Visual options (renders from the same camera), Before / after (pre-works photos), 360° (panoramic captures), manufacturer sheets and URLs | Owner mode (auth), annotations, synced selections, remaining rooms |
 
 ## 9. Specification mapping (rooms in the tour)
 
@@ -310,3 +310,38 @@ To add a publication: put its files in `web/library/pubs/<id>/`, make the two co
 The home page styles are copied into the Library page at build time (paths rewritten to `../brand/`), so a design
 change on the home carries over. The privacy check allows `.pdf` only under `library/` and stops the build if a
 file name or text there looks like a price list or an internal document.
+
+## 12. Website News (events, trade fairs, product updates)
+
+Added 05-12-2026. Lives in `web/news/`, outside the tour app; `tools/build-site.mjs` renders it (same approach as Library).
+
+```
+web/news/
+  news.json                    list of posts (newest first)
+  index.html                   listing template: {{HOME_CSS}}, {{POSTS}}, {{OG_IMAGE}}
+  post.html                    single-post template: {{TITLE}}, {{SUMMARY}}, {{CATEGORY}}, {{DATE_EN}}, {{DATE_VI}},
+                               {{DATE_ISO}}, {{LOCATION}}, {{STACK}}, {{BODY}}, {{PHOTOS}}, {{CANONICAL}},
+                               {{OG_TITLE}}, {{OG_DESC}}, {{OG_IMAGE}}, {{HOME_CSS}}
+  covers/<id>-640.webp, -960.webp, -og.jpg   hand-made cover (og = 1200×630 for link previews)
+  photos/<id>/NN-{640,1280,1920}.webp        gallery photos (any sizes listed in `sizes`)
+```
+
+Output: `/news/` (listing) and `/news/<id>/` (one page per post), plus an entry per post in `sitemap.xml`.
+
+Post record (`news.json` → `posts[]`): `id` (`YYYY-MM-DD-slug`, lower-case words with hyphens; also the URL),
+`date` (ISO), `category {en, vi}`, `title {en, vi}`, `summary {en, vi}`, `location {en, vi}` (optional),
+`body {en: [paragraphs], vi: [paragraphs]}`, `cover` (index into `photos`; the build stops if out of range),
+`photos[]` = `{base, width, height, sizes, alt {en, vi}}` (`base` is the path without size suffix, e.g.
+`photos/<id>/01`). The first four photos form the header stack; all of them appear in the gallery with the lightbox.
+
+The cover is a separate hand-made file, not derived from `photos`: to change it, regenerate the three files in `covers/`
+(crop with ImageMagick) and update `cover`, which only affects alt text. The build stops if any cover, any photo size
+or the `id` format is wrong.
+
+The home shows the three latest posts (by order in the file; no manual `featured` flag) in the "Latest news" band, and
+the menu has a "News" link between Library and Contact. The listing has no pagination yet. Styles are copied from the
+home at build time (one source), as in Library.
+
+To add a post: create `web/news/photos/<id>/` with resized WebP photos, prepare the three cover files, add the record at
+the top of `posts` in `news.json` (EN and VI texts), run `node tools/build-site.mjs`, preview, publish (`docs/DEPLOY.md`).
+Source material for new posts: `Marketing/News/<date>_<slug>/` (photos and optional `notas.txt`).

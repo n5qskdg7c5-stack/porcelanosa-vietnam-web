@@ -49,9 +49,10 @@ Nota para retomar el trabajo en una conversación nueva. Leer junto con
    `web/content-public.json`, `web/i18n/*`, `web/home/index.html`.
 2. Build: `node tools/build-site.mjs` → `web/site/` (termina con el chequeo de
    privacidad FORBIDDEN; no publicar si falla).
-3. Si el build da EPERM al borrar: pedir permiso de borrado para la carpeta
-   "Marketing" (device_request_delete_permission; hay que volver a pedirlo en cada sesión).
-4. Vista previa: empaquetar `web/site` → staging al contenedor → servidor local
+3. (Solo en Cowork) Si el build da EPERM al borrar: pedir permiso de borrado para la
+   carpeta "Marketing" (device_request_delete_permission; hay que volver a pedirlo en
+   cada sesión). En Claude Code no ocurre: el build de 06-12-2026 funcionó sin ello.
+4. Vista previa (flujo de Cowork; en Claude Code habrá que definir uno): empaquetar `web/site` → staging al contenedor → servidor local
    + Playwright para capturas → artifact de prueba (publish_files, modo patch).
 5. Publicar (solo con aprobación): dry run → rsync real → verificar URLs 200
    (incluidas `/javier/` y `/ngoc/`) con Playwright contra producción.
@@ -62,7 +63,10 @@ Nota para retomar el trabajo en una conversación nueva. Leer junto con
 - Recomendación 5 (cierre y contacto): falta decidir Zalo/teléfono, dirección
   del showroom y si se ofrecen visitas con cita.
 - Fase 3 del audit de diseño: por valorar.
-- Dominio sin www (apex): corregir DNS.
+- Dominio sin www (apex): RESUELTO (ver más abajo; verificado en vivo el 06-12-2026).
+  Pendiente menor: confirmar en aaPanel que la renovación automática del certificado
+  Let's Encrypt está activa (vence 2027-03-05) y decidir si se cancela el hosting cPanel
+  suspendido (103.77.162.35) con PA Vietnam.
 - Revisión por hablante nativo de los textos en vietnamita (titular,
   "Khám phá sản phẩm", nombres de espacios y etiquetas nuevas; además de los
   textos nuevos de Library y News, ver abajo).
@@ -156,8 +160,7 @@ Pendientes de News:
   `Javier Carda - Claude/Porcelanosa Vietnam/Marketing/News/<fecha>_<slug>/` con fotos y,
   opcionalmente, un `notas.txt` (o se dicta el texto en el chat); pendiente de usarlo una
   segunda vez para confirmar que el flujo es cómodo para Javier.
-- Cómo añadir una noticia nueva: mismo patrón que Library (ver `docs/ARCHITECTURE.md` §11);
-  falta documentar una sección equivalente para News (§12).
+- Cómo añadir una noticia nueva: ver `docs/ARCHITECTURE.md` §12 (documentada el 06-12-2026).
 
 ## Reorganización: la web sale de "The GalleriaApartment" (05-12-2026)
 Hecho: todo el código y los datos de la web (home, Library, News y el tour de
@@ -291,3 +294,17 @@ Los tres puntos de la petición original de Javier quedan resueltos:
 
 A partir de aquí, los temas de código de la web se tratan en Claude Code sobre este
 mismo repositorio.
+
+## Sesión de Claude Code del 06-12-2026: revisión de documentación
+- Build local OK (exit 0): 530 archivos, 88.4 MB, 35 vistas / 180 puntos / 49 productos,
+  1 publicación en Library, 1 noticia. Git: `main` = `origin/main`, árbol limpio al empezar.
+- Verificado en vivo (solo lectura): `porcelanosavietnam.com` y `www` resuelven a 27.0.15.162
+  (también en el servidor autoritativo); el apex responde 301 a
+  `https://www.porcelanosavietnam.com/library/` conservando la ruta; certificado Let's Encrypt con
+  SAN apex + www, vence 2027-03-05; `/library/`, `/news/` y `/projects/the-galleria/` devuelven 200.
+- La clave `~/.ssh/pv_deploy` NO existe en este Mac: antes de publicar hay que generarla e
+  instalarla (paso 2 de `docs/DEPLOY.md`).
+- `docs/DEPLOY.md` actualizado (apex, certificado, Library/News publicadas, rsync con `$SITE_DIR`
+  en lugar de la ruta de Cowork) y `docs/ARCHITECTURE.md` (9 espacios / 35 vistas, nueva §12 News).
+- Regla de reparto: `DEPLOY.md` = procedimientos; estado y fechas = este fichero.
+- Los temas de código de la web se trabajan ahora en Claude Code sobre `Marketing/Web/`.
