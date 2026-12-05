@@ -58,14 +58,14 @@ Nota para retomar el trabajo en una conversación nueva. Leer junto con
    (incluidas `/javier/` y `/ngoc/`) con Playwright contra producción.
 
 ## Pendientes
-- Cuadrícula "Explore by space" de la home: sigue con 6 espacios; propuesta de
-  ampliar a 3×3 con los 9 (pendiente de decisión).
+- Cuadrícula "Explore by space" de la home: ampliada a 9 espacios (3×3; en móvil la última
+  tarjeta ocupa el ancho completo). Hecha el 06-12-2026; pendiente de publicar.
 - Recomendación 5 (cierre y contacto): falta decidir Zalo/teléfono, dirección
   del showroom y si se ofrecen visitas con cita.
 - Fase 3 del audit de diseño: por valorar.
 - Dominio sin www (apex): RESUELTO (ver más abajo; verificado en vivo el 06-12-2026).
-  Pendiente menor: confirmar en aaPanel que la renovación automática del certificado
-  Let's Encrypt está activa (vence 2027-03-05) y decidir si se cancela el hosting cPanel
+  Renovación automática del certificado verificada el 06-12-2026 (tarea cron de aaPanel diaria a
+  las 05:51, lista apex y www). Pendiente menor: decidir si se cancela el hosting cPanel
   suspendido (103.77.162.35) con PA Vietnam.
 - Revisión por hablante nativo de los textos en vietnamita (titular,
   "Khám phá sản phẩm", nombres de espacios y etiquetas nuevas; además de los
@@ -315,3 +315,7 @@ mismo repositorio.
   clave antigua del 05-12 (su privada ya no existe): se puede eliminar.
 - `openrsync` de macOS no admite `--chmod`: normalizar permisos de `web/site/` antes de subir (ver `DEPLOY.md`).
 - Pendiente: la ficha de noticia no tiene menú por diseño (solo logo, idioma y "← News").
+- 06-12-2026: `tools/build-site.mjs` normaliza ya los permisos de `web/site/` (dirs 755, ficheros 644):
+  no hace falta `chmod` manual ni `--chmod` en el rsync.
+- 06-12-2026: al ejecutar a mano la tarea de renovación SSL de aaPanel, también procesó la
+  renovación del certificado IP del propio panel (27.0.15.162); es su comportamiento normal.

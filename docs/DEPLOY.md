@@ -29,7 +29,7 @@ that looks internal is left in the output.
 |---|---|
 | VPS | 27.0.15.162 (PA Vietnam), aaPanel with nginx; also serves projects. and crm.porcelanosavietnam.com |
 | www.porcelanosavietnam.com | Site created in aaPanel (static), active |
-| HTTPS | One Let's Encrypt certificate covering porcelanosavietnam.com + www (expires 2027-03-05; checked live 06-12-2026); Force HTTPS on. Confirm in aaPanel that auto-renewal is active |
+| HTTPS | One Let's Encrypt certificate covering porcelanosavietnam.com + www (expires 2027-03-05; checked live 06-12-2026); Force HTTPS on. Auto-renewal: aaPanel cron task "Domain SSL Renew Let's Encrypt Certificate", daily 05:51, Running; run manually on 06-12-2026 and it lists both domains (skips while >31 days remain) |
 | porcelanosavietnam.com (no www) | A record 27.0.15.162 (same VPS). 301 to https://www.porcelanosavietnam.com keeping the path (checked live 06-12-2026) |
 | Site folder (aaPanel default) | /www/wwwroot/www.porcelanosavietnam.com |
 | Deploy user | `pvdeploy` created (password locked, key-only), home = site folder, owns the site folder; confirmed via a real SSH connection that it can write there |
@@ -54,13 +54,13 @@ Set `SITE_DIR` to the local build output. On Javier's Mac (Claude Code):
 `SITE_DIR="/Users/jcarda/Javier Carda - Claude/Porcelanosa Vietnam/Marketing/Web/web/site"`.
 Always add `-n -i` for the dry run first, and publish only with Javier's explicit approval.
 
-macOS ships `openrsync`, which does NOT support `--chmod`. Instead, before every upload normalise the build
-output (it is regenerated, not in git): `chmod -R u=rwX,go=rX "$SITE_DIR"`. Without it, files copied from the
-Cowork folder are `600` and nginx could no longer read them on the server. Use `-azc -i` (drop `--chmod=...` below)
-so only files whose content really changed are listed; the rest differ just in modification time.
+macOS ships `openrsync`, which does NOT support `--chmod`. `tools/build-site.mjs` therefore normalises the build
+output itself (dirs 755, files 644; sources synced from other folders can be 600, which nginx could not read on the
+server), so the command below does not use `--chmod`. Use `-azc -i` for the dry run so only files whose content
+really changed are listed; the rest differ just in modification time.
 
 ```
-rsync -az --delete --chmod=D755,F644 \
+rsync -az --delete \
   --exclude '.user.ini' --exclude '.htaccess' --exclude '.well-known/' \
   --exclude '.ssh/' --exclude '.cache/' --exclude '404.html' --exclude '502.html' \
   --exclude '.DS_Store' --exclude '/javier/' --exclude '/ngoc/' --exclude '/tarjeta-assets/' \

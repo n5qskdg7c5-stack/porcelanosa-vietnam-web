@@ -15,7 +15,7 @@
 // or internal notes, and only Porcelanosa Grupo products confirmed for the
 // project. It stops if anything that looks internal is left in the output.
 import { execSync } from 'node:child_process';
-import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync, readdirSync, statSync, copyFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync, readdirSync, statSync, copyFileSync, chmodSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
 const SITE = 'https://www.porcelanosavietnam.com';
@@ -434,6 +434,11 @@ for (const f of textFiles) {
 const libWalk = (d) => { for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) libWalk(p); else for (const re of LIB_FORBIDDEN) if (re.test(f)) hits.push(`${p}: file name`); } };
 if (existsSync(`${OUT}/library`)) libWalk(`${OUT}/library`);
 if (hits.length) { console.error('Internal data found in the public build:\n' + hits.join('\n')); process.exit(1); }
+
+// Normalise permissions (dirs 755, files 644): sources synced from other folders can be 600 and, copied as they
+// are by rsync, nginx on the server could no longer read them. macOS openrsync has no --chmod (docs/DEPLOY.md).
+const normalisePerms = (d) => { chmodSync(d, 0o755); for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) normalisePerms(p); else chmodSync(p, 0o644); } };
+normalisePerms(OUT);
 
 let size = 0; let files = 0;
 const count = (d) => { for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) count(p); else { size += statSync(p).size; files += 1; } } };
