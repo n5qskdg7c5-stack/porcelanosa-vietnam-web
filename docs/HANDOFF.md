@@ -308,3 +308,10 @@ mismo repositorio.
   en lugar de la ruta de Cowork) y `docs/ARCHITECTURE.md` (9 espacios / 35 vistas, nueva §12 News).
 - Regla de reparto: `DEPLOY.md` = procedimientos; estado y fechas = este fichero.
 - Los temas de código de la web se trabajan ahora en Claude Code sobre `Marketing/Web/`.
+- PUBLICADO en producción el 06-12-2026: menú hamburguesa (≤900 px) en home, Library y News
+  (commit `b6f3c3e`). Dry-run previo: 0 `*deleting`, 4 ficheros con cambio de contenido; tras la
+  subida, 200 OK en home, Library, News, ficha, tour, `/javier/` y `/ngoc/`, y menú verificado en móvil.
+- Clave `~/.ssh/pv_deploy` regenerada e instalada (ver `docs/DEPLOY.md`). En `authorized_keys` sigue la
+  clave antigua del 05-12 (su privada ya no existe): se puede eliminar.
+- `openrsync` de macOS no admite `--chmod`: normalizar permisos de `web/site/` antes de subir (ver `DEPLOY.md`).
+- Pendiente: la ficha de noticia no tiene menú por diseño (solo logo, idioma y "← News").

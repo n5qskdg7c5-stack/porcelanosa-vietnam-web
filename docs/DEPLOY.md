@@ -54,6 +54,11 @@ Set `SITE_DIR` to the local build output. On Javier's Mac (Claude Code):
 `SITE_DIR="/Users/jcarda/Javier Carda - Claude/Porcelanosa Vietnam/Marketing/Web/web/site"`.
 Always add `-n -i` for the dry run first, and publish only with Javier's explicit approval.
 
+macOS ships `openrsync`, which does NOT support `--chmod`. Instead, before every upload normalise the build
+output (it is regenerated, not in git): `chmod -R u=rwX,go=rX "$SITE_DIR"`. Without it, files copied from the
+Cowork folder are `600` and nginx could no longer read them on the server. Use `-azc -i` (drop `--chmod=...` below)
+so only files whose content really changed are listed; the rest differ just in modification time.
+
 ```
 rsync -az --delete --chmod=D755,F644 \
   --exclude '.user.ini' --exclude '.htaccess' --exclude '.well-known/' \
@@ -105,3 +110,7 @@ sessions (not present on 06-12-2026): if missing, generate a new one and install
 via aaPanel (step 2).
 
 Site map now: `/`, `/projects/the-galleria/`, `/library/`, `/news/` (+ one folder per post), `robots.txt`, `sitemap.xml`.
+
+06-12-2026: hamburger menu (<=900 px) published on home, Library and News. Deploy key `~/.ssh/pv_deploy` regenerated and
+installed via the aaPanel terminal. When appending a key to `.ssh/authorized_keys`, make sure the previous line ends with
+a newline (`tail -c1 file | xxd`), otherwise the new key is glued to the old one and login fails (happened this day).
