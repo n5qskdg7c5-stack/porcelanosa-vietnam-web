@@ -276,3 +276,18 @@ una tarea, se resuelve sola). Con esto, los tres puntos de la petición original
 Javier quedan resueltos: (1) reorganización de carpetas (Web como madre de
 Library/News/Tour), (2) visualización y enlace de porcelanosavietnam.com corregidos.
 Queda pendiente (3): pasar a Claude Code los temas de código de la web.
+
+## Cierre de la reorganización y del incidente de porcelanosavietnam.com (05-12-2026)
+Los tres puntos de la petición original de Javier quedan resueltos:
+1. Reorganización de carpetas: Web es ahora la madre de Library/News/Tour, fuera de
+   The GalleriaApartment. Copia antigua en The GalleriaApartment/tour/ eliminada
+   (confirmado por Javier, verificada previamente como idéntica).
+2. Visualización y enlace de porcelanosavietnam.com: corregidos (DNS, redirección
+   301, certificado SSL cubriendo ambos dominios, bug de URL duplicada en la
+   redirección corregido).
+3. Repositorio en GitHub: creado por Javier (privado), remote "origin" configurado,
+   rama renombrada a "main" y publicada (push realizado por Javier con su propio
+   token, como corresponde). https://github.com/n5qskdg7c5-stack/porcelanosa-vietnam-web
+
+A partir de aquí, los temas de código de la web se tratan en Claude Code sobre este
+mismo repositorio.
